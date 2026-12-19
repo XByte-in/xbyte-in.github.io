@@ -14,7 +14,8 @@ export interface Game {
   name: string
   icon: string
   feature: string
-  screenshots: string[]
+  /** The game's own screens in its dark and its light theme; the site shows the set that matches its theme. */
+  screenshots: { dark: string[]; light: string[] }
   genreKey: string
   taglineKey: string
   descriptionKey: string
@@ -33,9 +34,10 @@ export const games: Game[] = [
     name: 'Block Unblock',
     icon: `${bu}/icon.webp`,
     feature: `${bu}/feature.webp`,
-    screenshots: ['01_home', '02_block', '03_unblock', '04_block_unblock', '05_memory', '07_stickers'].map(
-      (n) => `${bu}/${n}.webp`,
-    ),
+    screenshots: {
+      dark: ['01_home', '02_block', '03_unblock', '04_block_unblock', '05_memory', '07_stickers'].map((n) => `${bu}/${n}.webp`),
+      light: ['01_home', '02_block', '03_unblock', '04_block_unblock', '06_solved'].map((n) => `${bu}/light/${n}.webp`),
+    },
     genreKey: 'games.genre.puzzle',
     taglineKey: 'bu.tagline',
     descriptionKey: 'bu.description',

@@ -76,7 +76,7 @@ function structuredData(locale: string, t: Translate): object[] {
     genre: t(game.genreKey),
     inLanguage: locale,
     image: company.siteUrl + game.icon,
-    screenshot: game.screenshots.map((s) => company.siteUrl + s),
+    screenshot: game.screenshots.dark.map((s) => company.siteUrl + s),
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     publisher: { '@id': organisation['@id'] },
     ...(game.published ? { installUrl: game.playUrl, url: game.playUrl } : {}),

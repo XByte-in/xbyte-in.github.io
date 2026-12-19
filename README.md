@@ -42,7 +42,7 @@ again clears it (`src/theme.ts`; a few lines in `index.html` apply a saved choic
 
 ## Adding a game
 
-1. Put its images in `public/images/<id>/` (WebP; screenshots about 540 px wide).
+1. Put its images in `public/images/<id>/` (WebP; screenshots about 540 px wide, in the game's dark theme and, under `light/`, its light theme).
 2. Add its texts to **every** file in `src/locales/`.
 3. Add an entry to `src/data/games.ts`.
 

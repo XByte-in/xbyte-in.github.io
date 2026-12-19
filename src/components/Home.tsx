@@ -50,8 +50,13 @@ export function Home() {
             </dl>
           </div>
           <div className="hero-art" aria-hidden="true">
-            <div className="phone back"><img src={lead.screenshots[1]} alt="" width={540} height={875} /></div>
-            <div className="phone front"><img src={lead.screenshots[2]} alt="" width={540} height={875} /></div>
+            {(['back', 'front'] as const).map((place, n) => (
+              <div key={place} className={`phone ${place}`}>
+                {(['dark', 'light'] as const).map((theme) => (
+                  <img key={theme} className={`only-${theme}`} src={lead.screenshots[theme][n + 1]} alt="" width={540} height={875} loading="lazy" />
+                ))}
+              </div>
+            ))}
           </div>
         </div>
       </section>
