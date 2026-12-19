@@ -48,7 +48,7 @@ again clears it (`src/theme.ts`; a few lines in `index.html` apply a saved choic
 When a game's Google Play page goes live, set `published: true` on its entry: the card's "Coming soon" label
 becomes a "Get it on Google Play" button.
 
-Company name, contact email and GitHub link are in `src/config.ts`. The email also appears in the legal pages
+Company name, contact email and GitHub and LinkedIn links are in `src/config.ts`. The email also appears in the legal pages
 and in the no-JavaScript note in `index.html`.
 
 ## Publishing

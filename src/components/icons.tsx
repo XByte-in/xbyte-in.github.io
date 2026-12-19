@@ -47,3 +47,8 @@ export const SunIcon = (p: SVGProps<SVGSVGElement>) => (
 export const MoonIcon = (p: SVGProps<SVGSVGElement>) => (
   <Icon {...p}><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" /></Icon>
 )
+export const LinkedinIcon = (p: SVGProps<SVGSVGElement>) => (
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...p}>
+    <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zM9.5 9.75h3.8v1.55h.05c.53-1 1.83-1.85 3.75-1.85 4 0 4.4 2.5 4.4 5.75V21h-4v-5.1c0-1.25-.02-2.85-1.75-2.85s-2.25 1.35-2.25 2.75V21h-4V9.75z" />
+  </svg>
+)
