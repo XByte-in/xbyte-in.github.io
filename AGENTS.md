@@ -66,6 +66,7 @@ missed once.
 
 - **`public/app-ads.txt`** must stay and keep its content. AdMob reads it from the site's root to allow ads in
   the games. Losing it costs ad revenue.
+- **The `google-site-verification` tag in `index.html`** proves ownership to Google Search Console. Keep it.
 - **GitHub Pages source is "GitHub Actions".** It is a repository setting only an admin can change. If it is ever
   "Deploy from a branch", a push to `main` shows a blank site: stop and tell the owner.
 - **The address `/block-unblock-privacy/`** belongs to another repository (`XByte-in/block-unblock-privacy`) and

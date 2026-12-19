@@ -18,7 +18,7 @@ Things only the owner can do, or that need the owner's decision. Most important 
 
 | # | What | Why | How |
 |---|---|---|---|
-| 1 | Add the site to Google Search Console and submit the sitemap | Google finds all 54 language pages quickly, and reports problems | <https://search.google.com/search-console> → Add property → URL prefix `https://xbyte-in.github.io/` → verify with the "HTML tag" method (give the tag to the agent to add) → Sitemaps → submit `sitemap.xml` |
+| 1 | In Google Search Console, click Verify, then submit the sitemap | The verification tag is on the site. Google finds all 54 language pages quickly once it has the sitemap, and reports problems | <https://search.google.com/search-console> → the `https://xbyte-in.github.io/` property → Verify → Sitemaps → submit `sitemap.xml` |
 | 2 | Have the terms of use read by someone with legal knowledge | They were drafted for this site, not reviewed. They state: free games, no in-app purchases, ages 13+, governed by the laws of India | `src/content/legal/en/terms.md` |
 | 3 | Decide what to do with the old privacy address | `https://xbyte-in.github.io/block-unblock-privacy/` (the link given to Google Play) is a separate, older copy of the policy. Two copies will drift apart | Either point Play Console and the game at `https://xbyte-in.github.io/privacy/`, or make the old page send visitors to the new one. Keep the old repository until Play Console no longer uses it |
 | 4 | Turn on two-factor sign-in for both GitHub accounts | The repository is public and only `pranshugupta` and `pranshu-bst` can change it. A stolen password is the realistic way someone else could | GitHub → Settings → Password and authentication |
@@ -186,6 +186,8 @@ translated pages say so at the top. A change to a policy needs a new effective d
 
 ## Must not break
 
+- **The `google-site-verification` tag in `index.html`**: it proves ownership to Google Search Console. Removing
+  it un-verifies the site there.
 - **`public/app-ads.txt`**: AdMob reads it from `https://xbyte-in.github.io/app-ads.txt` to allow ads in the
   games. It must stay, with its content unchanged.
 - **Pages source "GitHub Actions"**: with any other setting a push to `main` shows a blank site.
