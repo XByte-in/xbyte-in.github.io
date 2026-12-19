@@ -1,8 +1,95 @@
 # XByte website
 
-The company site served at <https://xbyte-in.github.io/>: who XByte is, every published game, contact details,
-the privacy policy (`/privacy/`) and the terms of use (`/terms/`). React + Vite + TypeScript, no other runtime
-libraries, no cookies, no analytics, no third-party requests.
+The company site at <https://xbyte-in.github.io/>: who XByte is, every published game, contact details, the
+privacy policy (`/privacy/`) and the terms of use (`/terms/`).
+
+React + Vite + TypeScript with no other runtime libraries. No cookies, no analytics, no ads, and no request to
+any other company's server. Hosted on GitHub Pages; every push to `main` is published automatically.
+
+AI agents working here: read [AGENTS.md](AGENTS.md) first. It has the checklist every change must pass.
+
+**Contents:** [TODO](#todo) · [Good to have](#good-to-have) · [Go-live steps](#go-live-steps) ·
+[Commands](#commands) · [How the site works](#how-the-site-works) · [Content: where to change what](#content-where-to-change-what) ·
+[When the game changes](#when-the-game-changes) · [Must not break](#must-not-break) · [Known limits](#known-limits)
+
+## TODO
+
+Things only the owner can do, or that need the owner's decision. Most important first.
+
+| # | What | Why | How |
+|---|---|---|---|
+| 1 | Add the site to Google Search Console and submit the sitemap | Google finds all 54 language pages quickly, and reports problems | <https://search.google.com/search-console> → Add property → URL prefix `https://xbyte-in.github.io/` → verify with the "HTML tag" method (give the tag to the agent to add) → Sitemaps → submit `sitemap.xml` |
+| 2 | Have the terms of use read by someone with legal knowledge | They were drafted for this site, not reviewed. They state: free games, no in-app purchases, ages 13+, governed by the laws of India | `src/content/legal/en/terms.md` |
+| 3 | Decide what to do with the old privacy address | `https://xbyte-in.github.io/block-unblock-privacy/` (the link given to Google Play) is a separate, older copy of the policy. Two copies will drift apart | Either point Play Console and the game at `https://xbyte-in.github.io/privacy/`, or make the old page send visitors to the new one. Keep the old repository until Play Console no longer uses it |
+| 4 | Turn on two-factor sign-in for both GitHub accounts | The repository is public and only `pranshugupta` and `pranshu-bst` can change it. A stolen password is the realistic way someone else could | GitHub → Settings → Password and authentication |
+| 5 | Protect the repository | Stops accidental damage and outside noise | As admin: Settings → General → untick Issues; Settings → Rules → new branch ruleset for `main` → block force pushes and deletions |
+| 6 | When Block Unblock is live on Google Play, switch on its store button | The card says "Coming soon on Google Play" until then | Set `published: true` in `src/data/games.ts` (or ask the agent) |
+| 7 | Check the tab icon and the "Send an email" button on your own computer | Neither can be tested without a visible browser | Tab icon: correct in light and dark browser theme. Button: opens your email app, or Gmail compose if no app opens |
+| 8 | Have the translations proofread, the legal pages first | All 17 translations were written without a native-speaker review | Page text: `src/locales/`. Legal pages: `src/content/legal/` |
+| 9 | In AdMob, check the consent message and the app-ads.txt status | Not part of this site, but the site serves `app-ads.txt` for it | AdMob → Privacy & messaging (message published), and Apps → app-ads.txt (status "Authorized") |
+
+## Good to have
+
+Not needed, but each would improve the site. Ask the agent for any of them.
+
+- **Own domain** (for example `xbyte.in`) in place of `xbyte-in.github.io`. Looks more professional and survives
+  a change of host. Needs the domain bought and one DNS record; `app-ads.txt` and the store's website field must
+  then use the new address.
+- **A business email** (for example `hello@<domain>`) in place of the personal Gmail address. Change it in
+  `src/config.ts` and in both legal pages in all 18 languages.
+- **A tab icon made of the X mark alone.** At tab size the full badge's lettering is too small to read.
+- **Translated banners.** The banner's tagline "Place. Slide. Unblock." is English in every language. The game's
+  font has no Arabic, Thai, Chinese, Japanese or Korean letters, so those need other lettering.
+- **Light-theme captures of Memory and the sticker album.** The light screenshot set has five screens, the dark
+  one six. Needs two more captures in the game's screenshot tool.
+- **A link-preview picture for XByte itself.** Shared links show the Block Unblock banner (1024 × 500). A
+  1200 × 630 picture with the XByte name would suit the company's home page better.
+- **Newer versions of the GitHub Actions used for publishing.** The workflow runs with a warning that
+  `actions/checkout@v4`, `actions/setup-node@v4` and the upload step were written for Node.js 20. It works today.
+- **A speed and accessibility report** (Lighthouse) on the live site, and fixes for what it finds.
+- **Visitor numbers.** There are none by design. A privacy-friendly counter would need the privacy policy
+  updated in all 18 languages first, and possibly a consent banner.
+
+## Go-live steps
+
+### Publishing a change (every time)
+
+1. `npm test` and `npm run build` succeed.
+2. The change has been looked at on the local server (`npm run dev`) in light and dark, on a phone and a desktop
+   width, and in at least English, Arabic and Japanese.
+3. Commit on `main`.
+4. `git push origin main`. The "Deploy to GitHub Pages" workflow tests, builds and deploys; it takes about a
+   minute. Watch it under the repository's Actions tab, or with `gh run watch`.
+5. Check the live site: the changed page, one other language, and that these still answer:
+   <https://xbyte-in.github.io/app-ads.txt>, <https://xbyte-in.github.io/sitemap.xml>.
+6. Browsers keep old pictures and tab icons for a while. Use a hard refresh (Cmd+Shift+R) or a private window
+   before deciding something did not change.
+
+If the workflow fails, the live site stays as it was. Read the failed step's log, fix it, and push again.
+
+### One-time setup (done; here in case the repository is ever recreated)
+
+1. The repository must be named `xbyte-in.github.io` in the `XByte-in` organisation for the site to be at the
+   root address.
+2. Settings → Pages → Source: **GitHub Actions**. Only an admin can set it. With "Deploy from a branch" the site
+   would be blank.
+3. On a free plan the repository must be public for Pages to work.
+
+### When a game goes live on Google Play
+
+1. Open `https://play.google.com/store/apps/details?id=<package name>` and make sure the page loads.
+2. Set `published: true` for the game in `src/data/games.ts`, then publish as above.
+3. In Play Console, the store listing's website is `https://xbyte-in.github.io` and the privacy policy link works.
+4. In AdMob, link the app to its store page and wait for app-ads.txt to show "Authorized" (it can take a day).
+
+### Adding a new game to the site
+
+1. Pictures in `public/images/<id>/` (WebP): `icon.webp`, a banner for the dark theme (`feature.webp`) and for
+   the light theme (`light/feature.webp`), and its screenshots about 540 px wide in every language and both
+   themes as `screens/<language>/<dark|light>/<name>.webp`.
+2. Its texts in **every** file in `src/locales/`.
+3. An entry in `src/data/games.ts`.
+4. If it handles data differently from Block Unblock, the privacy policy in all 18 languages.
 
 ## Commands
 
@@ -12,9 +99,16 @@ libraries, no cookies, no analytics, no third-party requests.
 | Run locally at <http://localhost:5173> | `npm run dev` |
 | Tests | `npm test` |
 | Production build into `dist/` | `npm run build` |
-| Look at the production build | `npm run preview` |
+| Look at the production build at <http://localhost:4173> | `npm run preview` |
+| Remake Block Unblock's screenshots (18 languages, 2 themes) | `python3 scripts/game-screens.py <game project>` |
+| Redraw Block Unblock's light banner | `python3 scripts/feature-light.py <game project>` |
+| Remake the logo and tab icons | `python3 scripts/logo.py <game project>` |
 
-## Languages
+The three Python scripts need Pillow (`pip install pillow`) and the path to the Block Unblock game project.
+
+## How the site works
+
+### Languages
 
 The site is in the same 18 languages as the Block Unblock game. Each language has its own address, so search
 engines can index every one: English at the root (`/`, `/privacy/`, `/terms/`), the others under their code
@@ -23,43 +117,24 @@ engines can index every one: English at the root (`/`, `/privacy/`, `/terms/`), 
 A visitor who opens an address with no language in it gets, in this order: the language in `?lang=<code>`, a
 language they chose earlier with the picker (kept in the browser's local storage), the first of their browser's
 languages that is supported, and otherwise English. The address then changes to that language's page. The
-matching rules are the game's own (`src/i18n/locales.ts` mirrors `Languages.cs`).
+matching rules are the game's own (`src/i18n/locales.ts` mirrors the game's `Languages.cs`).
 
-- Page text: `src/locales/<code>.json`, one flat file per language with the same keys as `en.json`.
-- Legal pages: `src/content/legal/<code>/privacy.md` and `terms.md`. They use a small subset of Markdown
-  (`#`/`##` headings, paragraphs, `-` lists, pipe tables, `**bold**`, `*italic*`, `[text](url)`); nothing else
-  is rendered. English is the version that applies; the translated pages say so at the top.
-- `npm test` fails if a language is missing a text or a placeholder, or if a translated legal page does not have
-  the same sections, list items, table rows and links as the English one.
+`npm test` fails if a language is missing a text or a placeholder, if a translated legal page does not have the
+same sections, list items, table rows and links as the English one, or if a language is missing a screenshot.
 
-The translations were written without a native-speaker review. Have the legal pages in particular checked.
-
-## Theme
+### Theme
 
 The site is light or dark to match the browser's setting, and keeps following it. The sun/moon button in the
 header overrides that; the choice is kept in the browser's local storage, and picking the browser's own theme
 again clears it (`src/theme.ts`; a few lines in `index.html` apply a saved choice before the first paint).
 
-## Adding a game
+Pictures that exist in a dark and a light version (game screenshots, the banner, the logo) are both in the page,
+marked `only-dark` and `only-light`; the stylesheet shows one. The hidden one is never downloaded.
 
-1. Put its images in `public/images/<id>/` (WebP): `icon.webp`, a banner for the dark theme (`feature.webp`) and
-   the light theme (`light/feature.webp`), and its screenshots, about 540 px wide, in every language and both
-   themes as `screens/<language>/<dark|light>/<name>.webp`.
-   For Block Unblock, `python3 scripts/game-screens.py <game project>` makes all the screenshots from the game's
-   own captures, and `python3 scripts/feature-light.py <game project>` draws the light banner (both need Pillow).
-2. Add its texts to **every** file in `src/locales/`.
-3. Add an entry to `src/data/games.ts`.
+The tab icon follows the **browser's** theme, not the header button, because the tab bar's colour is the
+browser's: dark lettering for light tab bars, light lettering for dark ones.
 
-When a game's Google Play page goes live, set `published: true` on its entry: the card's "Coming soon" label
-becomes a "Get it on Google Play" button.
-
-The logo and tab icons (transparent, in a version for light and for dark backgrounds) are made from the game
-project's logo by `python3 scripts/logo.py <game project>` (needs Pillow).
-
-Company name, contact email and GitHub and LinkedIn links are in `src/config.ts`. The email also appears in the legal pages
-and in the no-JavaScript note in `index.html`.
-
-## Search engines
+### Search engines
 
 - The build writes real HTML for every page in every language (`scripts/prerender.mjs`, 54 pages), so crawlers
   read the text without running JavaScript. In the browser React takes that HTML over.
@@ -69,13 +144,64 @@ and in the no-JavaScript note in `index.html`.
 - `sitemap.xml` is generated by the build; `public/robots.txt` points to it.
 - The dev server (`npm run dev`) has none of this: it draws pages in the browser only. Use `npm run build` and
   `npm run preview` to see what search engines get.
-- After the first publish, add the site in Google Search Console and submit `https://xbyte-in.github.io/sitemap.xml`.
-
-## Publishing
-
-`.github/workflows/deploy.yml` tests, builds and deploys every push to `main` to GitHub Pages. In the repository's
-**Settings → Pages**, the source must be **GitHub Actions**.
-
-- `public/app-ads.txt` must stay: AdMob reads it from `https://xbyte-in.github.io/app-ads.txt`.
 - A new page address needs an entry in `ROUTES` and `parsePath` in `src/paths.ts`; the build then writes it in
-  every language. `404.html` covers any other address.
+  every language. `404.html` covers any other address and is kept out of search results.
+
+### The "Send an email" button
+
+It is a `mailto:` link, which opens the visitor's own email app. A computer with no email app set up does
+nothing with such a link, and a page cannot find that out in advance. So on a computer the page checks about a
+second after the click whether it still has the focus; if it does, nothing opened, and Gmail's compose page
+opens in a new tab. Phones use `mailto:` alone (`src/email.ts`).
+
+### Publishing
+
+`.github/workflows/deploy.yml` tests, builds and deploys every push to `main` to GitHub Pages.
+
+## Content: where to change what
+
+| What | Where |
+|---|---|
+| Company name, contact email, GitHub and LinkedIn links | `src/config.ts`. The email is also written in both legal pages, in all 18 languages |
+| Page text | `src/locales/<code>.json`: one flat file per language, same keys as `en.json` |
+| Privacy policy, terms of use | `src/content/legal/<code>/privacy.md` and `terms.md` |
+| Games, their modes, features and store link | `src/data/games.ts` |
+| Sections of the home page | `src/components/Home.tsx` |
+| Colours, spacing, layout | `src/styles.css` |
+| Titles, descriptions, link previews, structured data | `src/seo.ts` |
+
+The legal pages use a small subset of Markdown: `#`/`##` headings, paragraphs, `-` lists, pipe tables,
+`**bold**`, `*italic*` and `[text](url)`. Nothing else is rendered. English is the version that applies; the
+translated pages say so at the top. A change to a policy needs a new effective date in all 18 files.
+
+## When the game changes
+
+| The game changed in | Do this here |
+|---|---|
+| How it looks | Rerun the game's screenshot capture (`ScreenshotTool.CaptureStore`), then `python3 scripts/game-screens.py <game project>` |
+| Features or modes | Update the `bu.*` texts in all 18 languages, from the game's `StoreListing/text/` files |
+| Data it handles, ads, permissions | Update the privacy policy in all 18 languages, with a new effective date |
+| Languages | `src/i18n/locales.ts` must match the game's `Languages.cs`; a new language needs its locale file, legal pages and screenshots |
+| Store page went live | `published: true` in `src/data/games.ts` |
+
+## Must not break
+
+- **`public/app-ads.txt`**: AdMob reads it from `https://xbyte-in.github.io/app-ads.txt` to allow ads in the
+  games. It must stay, with its content unchanged.
+- **Pages source "GitHub Actions"**: with any other setting a push to `main` shows a blank site.
+- **Page addresses**: `/privacy/`, `/terms/` and the language addresses are linked from the game, the store and
+  search engines. Do not rename them.
+- **No secrets**: the repository is public. The game's repository is private because it holds the signing key;
+  only pictures and text are copied from it.
+
+## Known limits
+
+- **Translations** were written without a native-speaker review.
+- **The terms of use** were drafted for this site and have not had a legal review.
+- **Safari** uses one tab icon for light and dark tab bars.
+- **"Send an email" on a computer without Gmail** ends at Google's sign-in page when no email app opens; the
+  address is shown next to the button for that case. If an email app opens without taking the focus from the
+  browser, the Gmail tab may open as well.
+- **Banner tagline** is English in every language.
+- **Light-theme screenshots** have five screens, dark ones six.
+- **No visitor statistics**, by design.
