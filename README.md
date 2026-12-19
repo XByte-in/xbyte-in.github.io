@@ -21,11 +21,10 @@ Things only the owner can do, or that need the owner's decision. Most important 
 | 1 | In Google Search Console, check that the sitemap was read | The site was verified, the sitemap submitted and indexing of the home page requested on 19 December 2026. The sitemap showed "Couldn't fetch" at first, which is usual for a new site | <https://search.google.com/search-console> → Sitemaps: the status should become "Success" with 54 pages. If it has not after a day, remove it and submit `https://xbyte-in.github.io/sitemap.xml` again. Later, look at Pages for anything Google could not index |
 | 2 | When the Play Console account opens, create the app and fill in its forms | The US$25 registration was paid on 19 December 2026 and Google was still activating the account. Everything to enter is prepared | The game project's `golive.md`, Parts 3 to 6. Privacy policy address: `https://xbyte-in.github.io/privacy/`. Build to upload: version 1.0.15 or later (older builds open a privacy address that no longer exists). If the Console still shows the sign-up page 48 hours after payment, contact Google Play developer support with the transaction ID from <https://pay.google.com> → Activity |
 | 3 | Have the terms of use read by someone with legal knowledge | They were drafted for this site, not reviewed. They state: free games, no in-app purchases, ages 13+, governed by the laws of India | `src/content/legal/en/terms.md` |
-| 4 | Finish protecting the repository | A ruleset named `main` exists, but it has no target branch, so it protects nothing yet. It also requires a pull request, which would block publishing by a plain push. Issues are still on | As admin: Settings → Rules → Rulesets → `main` → Target branches → Add target → Include default branch; untick "Require a pull request before merging"; keep "Restrict deletions" and "Block force pushes"; Save. Then Settings → General → untick Issues |
-| 5 | When Block Unblock is live on Google Play, switch on its store button | The card says "Coming soon on Google Play" until then | Set `published: true` in `src/data/games.ts` (or ask the agent) |
-| 6 | Check the tab icon and the "Send an email" button on your own computer | Neither can be tested without a visible browser | Tab icon: correct in light and dark browser theme. Button: opens your email app, or Gmail compose if no app opens |
-| 7 | Have the translations proofread, the legal pages first | All 17 translations were written without a native-speaker review | Page text: `src/locales/`. Legal pages: `src/content/legal/` |
-| 8 | In AdMob, check the consent message and the app-ads.txt status | Not part of this site, but the site serves `app-ads.txt` for it | AdMob → Privacy & messaging (message published), and Apps → app-ads.txt (status "Authorized") |
+| 4 | When Block Unblock is live on Google Play, switch on its store button | The card says "Coming soon on Google Play" until then | Set `published: true` in `src/data/games.ts` (or ask the agent) |
+| 5 | Check the tab icon and the "Send an email" button on your own computer | Neither can be tested without a visible browser | Tab icon: correct in light and dark browser theme. Button: opens your email app, or Gmail compose if no app opens |
+| 6 | Have the translations proofread, the legal pages first | All 17 translations were written without a native-speaker review | Page text: `src/locales/`. Legal pages: `src/content/legal/` |
+| 7 | In AdMob, check the consent message and the app-ads.txt status | Not part of this site, but the site serves `app-ads.txt` for it | AdMob → Privacy & messaging (message published), and Apps → app-ads.txt (status "Authorized") |
 
 ## Good to have
 
@@ -192,6 +191,9 @@ translated pages say so at the top. A change to a policy needs a new effective d
 - **Pages source "GitHub Actions"**: with any other setting a push to `main` shows a blank site.
 - **Page addresses**: `/privacy/`, `/terms/` and the language addresses are linked from the game, the store and
   search engines. Do not rename them.
+- **The `main` branch is protected**: a ruleset blocks deleting it and force pushes to it. Plain pushes, which
+  is how the site is published, are allowed. Do not add a "require a pull request" rule unless publishing is
+  changed to match. Issues are switched off.
 - **No secrets**: the repository is public. The game's repository is private because it holds the signing key;
   only pictures and text are copied from it.
 
