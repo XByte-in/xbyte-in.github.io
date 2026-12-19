@@ -1,5 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { localeInfo, resolveLocale } from './locales'
+import { navigate, useLocation } from '../location'
+import { buildPath, parsePath } from '../paths'
+import { FALLBACK, localeInfo, resolveLocale } from './locales'
 import { loadMessages, translate, type Messages } from './messages'
 
 const STORAGE_KEY = 'xbyte.locale'
@@ -21,15 +23,34 @@ function readSaved(): string | null {
   }
 }
 
-/** The language for this visit: ?lang= in the address, then a saved choice, then the browser's languages. */
+/**
+ * The language for a visit that arrives at an address with no language in it: ?lang= in the address, then a
+ * choice saved earlier, then the browser's languages, then English.
+ */
 export function detectLocale(): string {
   const param = new URLSearchParams(window.location.search).get('lang')
   const tags = navigator.languages?.length ? navigator.languages : [navigator.language]
   return resolveLocale(tags, readSaved(), param)
 }
 
+/**
+ * The language shown is the one in the address ("/fr/…"; none means English). The provider holds that language's
+ * texts and loads another set when the address moves to a different language.
+ */
 export function I18nProvider(props: { initialLocale: string; initialMessages: Messages; children: ReactNode }) {
   const [state, setState] = useState({ locale: props.initialLocale, messages: props.initialMessages })
+  const addressLocale = useLocation().locale ?? FALLBACK
+
+  useEffect(() => {
+    if (addressLocale === state.locale) return
+    let current = true
+    void loadMessages(addressLocale).then((messages) => {
+      if (current) setState({ locale: addressLocale, messages })
+    })
+    return () => {
+      current = false
+    }
+  }, [addressLocale, state.locale])
 
   const setLocale = useCallback((code: string) => {
     try {
@@ -37,13 +58,8 @@ export function I18nProvider(props: { initialLocale: string; initialMessages: Me
     } catch {
       /* not saved; the choice still applies to this visit */
     }
-    // A ?lang= in the address would win over the choice on the next load, so drop it.
-    const url = new URL(window.location.href)
-    if (url.searchParams.has('lang')) {
-      url.searchParams.delete('lang')
-      window.history.replaceState(null, '', url)
-    }
-    void loadMessages(code).then((messages) => setState({ locale: code, messages }))
+    const { route } = parsePath(window.location.pathname)
+    navigate(buildPath(code, route === 'notFound' ? 'home' : route) + window.location.hash, { replace: true })
   }, [])
 
   const value = useMemo<I18n>(

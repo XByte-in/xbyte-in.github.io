@@ -1,40 +1,28 @@
 import { useEffect, useState } from 'react'
+import { loadDocument, type LegalDocument, type LegalName } from '../content/legal'
 import { FALLBACK } from '../i18n/locales'
 import { useI18n } from '../i18n/I18nProvider'
-import { firstHeading, Markdown } from '../markdown'
+import { Markdown } from '../markdown'
 import { Link } from '../router'
 import { ArrowIcon } from './icons'
 
-const documents = import.meta.glob<string>('../content/legal/*/*.md', { query: '?raw', import: 'default' })
-
-/** Loads a legal page in the given language; a language without one gets the English page. */
-async function loadDocument(name: string, locale: string): Promise<{ source: string; locale: string }> {
-  const own = documents[`../content/legal/${locale}/${name}.md`]
-  if (own) {
-    try {
-      return { source: await own(), locale }
-    } catch {
-      /* fall through to English */
-    }
-  }
-  return { source: await documents[`../content/legal/${FALLBACK}/${name}.md`](), locale: FALLBACK }
-}
-
-export function LegalPage({ name, onTitle }: { name: 'privacy' | 'terms'; onTitle: (title: string | null) => void }) {
+/** `initial` is the page's text when it is already known at first paint (it was built into the HTML). */
+export function LegalPage(props: { name: LegalName; initial?: LegalDocument; onDocument: (doc: LegalDocument) => void }) {
+  const { name, onDocument } = props
   const { locale, t } = useI18n()
-  const [doc, setDoc] = useState<{ source: string; locale: string; name: string } | null>(null)
+  const [doc, setDoc] = useState<LegalDocument | null>(props.initial?.name === name ? props.initial : null)
 
   useEffect(() => {
     let current = true
     void loadDocument(name, locale).then((loaded) => {
       if (!current) return
-      setDoc({ ...loaded, name })
-      onTitle(firstHeading(loaded.source))
+      setDoc(loaded)
+      onDocument(loaded)
     })
     return () => {
       current = false
     }
-  }, [name, locale, onTitle])
+  }, [name, locale, onDocument])
 
   const ready = doc && doc.name === name
   return (

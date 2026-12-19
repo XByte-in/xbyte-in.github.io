@@ -50,7 +50,8 @@ function pick(theme: Theme) {
 }
 
 export function useTheme(): { theme: Theme; toggle: () => void } {
-  const theme = useSyncExternalStore(subscribe, current)
+  // The HTML built ahead of time cannot know the visitor's theme; it is drawn as light and corrected at once.
+  const theme = useSyncExternalStore<Theme>(subscribe, current, () => 'light')
   const toggle = useCallback(() => pick(current() === 'dark' ? 'light' : 'dark'), [])
   return { theme, toggle }
 }

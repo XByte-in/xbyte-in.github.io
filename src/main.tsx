@@ -1,18 +1,41 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App } from './App'
+import { loadDocument } from './content/legal'
 import { detectLocale, I18nProvider } from './i18n/I18nProvider'
+import { FALLBACK } from './i18n/locales'
 import { loadMessages } from './i18n/messages'
+import { buildPath, parsePath } from './paths'
 import './styles.css'
 
-// The language's texts are loaded before the first paint, so the page never flashes in English first.
-const locale = detectLocale()
-const messages = await loadMessages(locale)
+// Which language? An address with a language in it ("/fr/…") says so itself. An address without one is the
+// English page, unless this visitor reads another supported language (their saved choice, or their browser's
+// languages): then the address is changed to that language's page, so the address always matches the text.
+const { locale: addressLocale, route } = parsePath(window.location.pathname)
+let locale = addressLocale ?? FALLBACK
+if (!addressLocale && route !== 'notFound') {
+  locale = detectLocale()
+  if (locale !== FALLBACK || window.location.search)
+    window.history.replaceState(null, '', buildPath(locale, route) + window.location.hash)
+}
 
-createRoot(document.getElementById('root')!).render(
+// Everything the first paint needs is loaded before it, so the page never flashes in English or half-empty.
+const messages = await loadMessages(locale)
+const initialDocument = route === 'privacy' || route === 'terms' ? await loadDocument(route, locale) : undefined
+
+const app = (
   <StrictMode>
     <I18nProvider initialLocale={locale} initialMessages={messages}>
-      <App />
+      <App initialDocument={initialDocument} />
     </I18nProvider>
-  </StrictMode>,
+  </StrictMode>
 )
+
+// The build writes each page's HTML into its file. When that HTML is this very page, React takes it over as it
+// is; otherwise (another language was chosen, or the dev server, which has no built HTML) it draws the page.
+const root = document.getElementById('root')!
+if (root.hasChildNodes() && document.documentElement.dataset.prerendered === `${locale}:${route}`) hydrateRoot(root, app)
+else {
+  root.textContent = ''
+  createRoot(root).render(app)
+}

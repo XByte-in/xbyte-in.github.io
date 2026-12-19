@@ -3,7 +3,8 @@ import { describe, expect, it } from 'vitest'
 import { isPhone, mailtoLink, webComposeLink } from './email'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
 import { parseMarkdown } from './markdown'
-import { routeFor } from './router'
+import { buildPath, localizeHref, parsePath } from './paths'
+import { excerpt, pageMeta, sitemapXml } from './seo'
 import { choiceToSave, resolveTheme } from './theme'
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8')
@@ -68,12 +69,25 @@ describe('translations', () => {
 })
 
 describe('pages', () => {
-  it('finds the page for an address', () => {
-    expect(routeFor('/')).toBe('home')
-    expect(routeFor('/index.html')).toBe('home')
-    expect(routeFor('/privacy/')).toBe('privacy')
-    expect(routeFor('/terms')).toBe('terms')
-    expect(routeFor('/nope')).toBe('notFound')
+  it('finds the page and language for an address', () => {
+    expect(parsePath('/')).toEqual({ locale: null, route: 'home' })
+    expect(parsePath('/index.html')).toEqual({ locale: null, route: 'home' })
+    expect(parsePath('/privacy/')).toEqual({ locale: null, route: 'privacy' })
+    expect(parsePath('/terms')).toEqual({ locale: null, route: 'terms' })
+    expect(parsePath('/fr/')).toEqual({ locale: 'fr', route: 'home' })
+    expect(parsePath('/zh-Hant/privacy/')).toEqual({ locale: 'zh-Hant', route: 'privacy' })
+    expect(parsePath('/nope')).toEqual({ locale: null, route: 'notFound' })
+    expect(parsePath('/fr/nope/')).toEqual({ locale: 'fr', route: 'notFound' })
+    expect(parsePath('/en/').route).toBe('notFound') // English lives at the root only, so it has one address
+  })
+
+  it('gives every language its own address, with English at the root', () => {
+    expect(buildPath('en', 'home')).toBe('/')
+    expect(buildPath('en', 'terms')).toBe('/terms/')
+    expect(buildPath('ar', 'home')).toBe('/ar/')
+    expect(buildPath('zh-Hans', 'privacy')).toBe('/zh-Hans/privacy/')
+    expect(localizeHref('ja', '/#games')).toBe('/ja/#games')
+    for (const l of LOCALES) expect(parsePath(buildPath(l.code, 'privacy'))).toEqual({ locale: l.code === 'en' ? null : l.code, route: 'privacy' })
   })
 
   it('reads the parts of a legal page', () => {
@@ -116,5 +130,45 @@ describe('the "Send an email" button', () => {
     expect(isPhone('Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/131.0 Mobile Safari/537.36')).toBe(true)
     expect(isPhone('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)')).toBe(true)
     expect(isPhone('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')).toBe(false)
+  })
+})
+
+describe('what search engines read', () => {
+  const t = (code: string) => (key: string) => messages(code)[key] ?? key
+
+  it('gives each page its own address and names the same page in every language', () => {
+    const meta = pageMeta('fr', 'privacy', t('fr'), read('./content/legal/fr/privacy.md'))
+    expect(meta.canonical).toBe('https://xbyte-in.github.io/fr/privacy/')
+    expect(meta.alternates).toHaveLength(LOCALES.length + 1)
+    expect(meta.alternates).toContainEqual({ hreflang: 'en', href: 'https://xbyte-in.github.io/privacy/' })
+    expect(meta.alternates).toContainEqual({ hreflang: 'zh-Hant', href: 'https://xbyte-in.github.io/zh-Hant/privacy/' })
+    expect(meta.alternates).toContainEqual({ hreflang: 'x-default', href: 'https://xbyte-in.github.io/privacy/' })
+    expect(meta.title).toMatch(/ – XByte$/)
+  })
+
+  it.each(LOCALES.map((l) => l.code))('%s pages have a title and a description of a sensible length', (code) => {
+    for (const route of ['home', 'privacy', 'terms'] as const) {
+      const source = route === 'home' ? undefined : read(`./content/legal/${code}/${route}.md`)
+      const meta = pageMeta(code, route, t(code), source)
+      expect(meta.title.length, `${route} title`).toBeGreaterThan(5)
+      expect(meta.description.length, `${route} description`).toBeGreaterThan(20)
+      expect(meta.description.length, `${route} description`).toBeLessThanOrEqual(200)
+      expect(meta.description, route).not.toMatch(/\*\*|\]\(/)
+    }
+  })
+
+  it('keeps the "not found" page out of the index', () => {
+    expect(pageMeta('en', 'notFound', t('en'))).toMatchObject({ canonical: null, alternates: [] })
+  })
+
+  it('shortens a long first paragraph at a word', () => {
+    expect(excerpt('# T\n\n*meta*\n\n' + 'word '.repeat(60))).toMatch(/^(word )+word…$/)
+    expect(excerpt('# T\n\nShort **bold** [link](https://x.y).')).toBe('Short bold link.')
+  })
+
+  it('lists every page in every language in the sitemap', () => {
+    const xml = sitemapXml('2026-12-19')
+    expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * 3)
+    expect(xml).toContain('<loc>https://xbyte-in.github.io/ko/terms/</loc>')
   })
 })

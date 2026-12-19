@@ -95,9 +95,3 @@ export function Markdown({ source }: { source: string }) {
     </>
   )
 }
-
-/** The text of the first "# " heading, for the browser tab. */
-export function firstHeading(source: string): string | null {
-  const block = parseMarkdown(source).find((b) => b.type === 'h1')
-  return block && block.type === 'h1' ? block.text : null
-}
