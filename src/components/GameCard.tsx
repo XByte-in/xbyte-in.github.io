@@ -55,7 +55,9 @@ export function GameCard({ game }: { game: Game }) {
 
       {/* The pictures show the game's own (left-to-right) screens, so the strip keeps that order in every language. */}
       <div className="game-media" dir="ltr">
-        <img className="game-feature" src={game.feature} alt="" width={1024} height={500} loading="lazy" />
+        {(['dark', 'light'] as const).map((theme) => (
+          <img key={theme} className={`game-feature only-${theme}`} src={game.feature[theme]} alt="" width={1024} height={500} loading="lazy" />
+        ))}
         <div className="shots" role="group" aria-label={t('games.screenshots')} tabIndex={0}>
           {/* Both sets are in the page and the stylesheet shows the one for the current theme; a hidden lazy
               image is never downloaded. */}

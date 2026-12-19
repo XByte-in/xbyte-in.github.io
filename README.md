@@ -43,11 +43,15 @@ again clears it (`src/theme.ts`; a few lines in `index.html` apply a saved choic
 ## Adding a game
 
 1. Put its images in `public/images/<id>/` (WebP; screenshots about 540 px wide, in the game's dark theme and, under `light/`, its light theme).
+   Block Unblock's light banner is drawn by `python3 scripts/feature-light.py <game project>` (needs Pillow).
 2. Add its texts to **every** file in `src/locales/`.
 3. Add an entry to `src/data/games.ts`.
 
 When a game's Google Play page goes live, set `published: true` on its entry: the card's "Coming soon" label
 becomes a "Get it on Google Play" button.
+
+The logo and tab icons (transparent, in a version for light and for dark backgrounds) are made from the game
+project's logo by `python3 scripts/logo.py <game project>` (needs Pillow).
 
 Company name, contact email and GitHub and LinkedIn links are in `src/config.ts`. The email also appears in the legal pages
 and in the no-JavaScript note in `index.html`.

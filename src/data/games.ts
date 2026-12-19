@@ -13,7 +13,8 @@ export interface Game {
   id: string
   name: string
   icon: string
-  feature: string
+  /** The banner, for the site's dark and light theme. */
+  feature: { dark: string; light: string }
   /** The game's own screens in its dark and its light theme; the site shows the set that matches its theme. */
   screenshots: { dark: string[]; light: string[] }
   genreKey: string
@@ -33,7 +34,7 @@ export const games: Game[] = [
     id: 'block-unblock',
     name: 'Block Unblock',
     icon: `${bu}/icon.webp`,
-    feature: `${bu}/feature.webp`,
+    feature: { dark: `${bu}/feature.webp`, light: `${bu}/light/feature.webp` },
     screenshots: {
       dark: ['01_home', '02_block', '03_unblock', '04_block_unblock', '05_memory', '07_stickers'].map((n) => `${bu}/${n}.webp`),
       light: ['01_home', '02_block', '03_unblock', '04_block_unblock', '06_solved'].map((n) => `${bu}/light/${n}.webp`),

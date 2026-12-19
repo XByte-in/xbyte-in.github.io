@@ -107,7 +107,7 @@ p { text-wrap: pretty; }
 .header-row { display: flex; align-items: center; gap: 24px; min-height: 64px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 750; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
 .brand { flex: none; }
-.brand img { border-radius: 50%; }
+.brand img { width: 38px; height: 38px; }
 .nav { display: flex; gap: 4px; margin-inline-start: auto; }
 .nav a { padding: 8px 12px; border-radius: 10px; color: var(--muted); font-weight: 550; font-size: 0.95rem; text-decoration: none; white-space: nowrap; }
 .nav a:hover { color: var(--ink); background: var(--tint); }

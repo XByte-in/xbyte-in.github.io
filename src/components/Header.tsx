@@ -29,7 +29,8 @@ export function Header() {
       <div className="brand-stripe" aria-hidden="true"><i /><i /><i /><i /></div>
       <div className="container header-row">
         <Link href="/" className="brand" aria-label={t('nav.home')} onClick={() => setOpen(false)}>
-          <img src="/images/logo.png" alt="" width={36} height={36} />
+          <img className="only-light" src="/images/logo.png" alt="" width={36} height={36} loading="lazy" />
+          <img className="only-dark" src="/images/logo-dark.png" alt="" width={36} height={36} loading="lazy" />
           <span>{company.name}</span>
         </Link>
         <nav id="site-nav" className={open ? 'nav open' : 'nav'} aria-label={t('nav.menu')}>
