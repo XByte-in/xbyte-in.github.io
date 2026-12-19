@@ -5,6 +5,9 @@ The source logo is black and four colours on solid white. White becomes transpar
 lettering and the X. Black on transparent cannot be seen on a dark background, so a second version is made for
 dark browser tab bars and the site's dark theme, with the black parts turned white and the colours kept.
 
+The header logo is the whole badge. The tab icon is the X mark alone: at 16 px the badge's ring and lettering
+are too small to read, and the mark fills the square.
+
     python3 scripts/logo.py <path to the Block-UnBlock project>
 """
 import sys
@@ -32,8 +35,22 @@ def cut_out(image, for_dark):
             dst[x, y] = (r, g, b, round(alpha * 255))
     return out
 
+# Where the X mark sits in the 1024 px logo (the ink between the ring and the lettering), as a centred square
+# with a little air around it.
+MARK = (386, 261, 636, 534)
+side = max(MARK[2] - MARK[0], MARK[3] - MARK[1]) + 1 + 20
+cx, cy = (MARK[0] + MARK[2] + 1) // 2, (MARK[1] + MARK[3] + 1) // 2
+mark_box = (cx - side // 2, cy - side // 2, cx - side // 2 + side, cy - side // 2 + side)
+
 for name, image in (('', cut_out(source, False)), ('-dark', cut_out(source, True))):
     image.resize((256, 256), Image.LANCZOS).save(public / f'images/logo{name}.png', optimize=True)
-    image.resize((192, 192), Image.LANCZOS).save(public / f'favicon{name}.png', optimize=True)
-    image.save(public / f'favicon{name}.ico', sizes=[(16, 16), (32, 32), (48, 48), (64, 64)])
-print('wrote logo, favicon .png and .ico, each in a version for light and for dark backgrounds')
+    mark = image.crop(mark_box)
+    mark.resize((192, 192), Image.LANCZOS).save(public / f'favicon{name}.png', optimize=True)
+    mark.resize((256, 256), Image.LANCZOS).save(public / f'favicon{name}.ico', sizes=[(16, 16), (32, 32), (48, 48), (64, 64)])
+
+# Phones put the home-screen icon on their own background and do not keep transparency: the mark on white.
+touch = Image.new('RGB', (180, 180), 'white')
+small = cut_out(source, False).crop(mark_box).resize((132, 132), Image.LANCZOS)
+touch.paste(small, (24, 24), small)
+touch.save(public / 'apple-touch-icon.png', optimize=True)
+print('wrote the logo (whole badge) and the tab icons (X mark), each for light and for dark backgrounds')

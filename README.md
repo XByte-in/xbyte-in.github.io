@@ -37,7 +37,6 @@ Not needed, but each would improve the site. Ask the agent for any of them.
   then use the new address.
 - **A business email** (for example `hello@<domain>`) in place of the personal Gmail address. Change it in
   `src/config.ts` and in both legal pages in all 18 languages.
-- **A tab icon made of the X mark alone.** At tab size the full badge's lettering is too small to read.
 - **Translated banners.** The banner's tagline "Place. Slide. Unblock." is English in every language. The game's
   font has no Arabic, Thai, Chinese, Japanese or Korean letters, so those need other lettering.
 - **Light-theme captures of Memory and the sticker album.** The light screenshot set has five screens, the dark
@@ -131,8 +130,9 @@ again clears it (`src/theme.ts`; a few lines in `index.html` apply a saved choic
 Pictures that exist in a dark and a light version (game screenshots, the banner, the logo) are both in the page,
 marked `only-dark` and `only-light`; the stylesheet shows one. The hidden one is never downloaded.
 
-The tab icon follows the **browser's** theme, not the header button, because the tab bar's colour is the
-browser's: dark lettering for light tab bars, light lettering for dark ones.
+The tab icon is the logo's X mark alone, because the whole badge is unreadable at tab size. It follows the
+**browser's** theme, not the header button, because the tab bar's colour is the browser's: a dark X for light
+tab bars, a light X for dark ones. The header shows the whole badge.
 
 ### Search engines
 
