@@ -10,6 +10,8 @@
   "nav.home": "Beranda XByte",
   "nav.skip": "Langsung ke konten",
   "lang.label": "Bahasa",
+  "theme.toLight": "Ganti ke tema terang",
+  "theme.toDark": "Ganti ke tema gelap",
 
   "hero.eyebrow": "Studio perangkat lunak independen",
   "hero.title": "Solusi perangkat lunak dan game, dibuat dengan sepenuh hati.",

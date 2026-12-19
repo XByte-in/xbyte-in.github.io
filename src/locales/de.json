@@ -10,6 +10,8 @@
   "nav.home": "XByte-Startseite",
   "nav.skip": "Zum Inhalt springen",
   "lang.label": "Sprache",
+  "theme.toLight": "Zum hellen Design wechseln",
+  "theme.toDark": "Zum dunklen Design wechseln",
 
   "hero.eyebrow": "Unabhängiges Softwarestudio",
   "hero.title": "Softwarelösungen und Spiele, mit Sorgfalt entwickelt.",

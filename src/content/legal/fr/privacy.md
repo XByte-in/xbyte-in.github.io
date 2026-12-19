@@ -45,7 +45,7 @@ Ces données sont collectées par Google, et non par nous, et sont traitées con
 
 ## Ce site web
 
-Le site web de XByte n'affiche aucune publicité et n'utilise ni cookies ni outils d'analyse d'audience. Si vous choisissez une langue, ce choix est enregistré dans le stockage local de votre navigateur afin que le site puisse le mémoriser ; il ne nous est pas transmis. Le site est hébergé sur GitHub Pages, et GitHub peut enregistrer des données techniques, telles que votre adresse IP, dans les journaux de ses serveurs, conformément à la [Déclaration de confidentialité de GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Si vous nous envoyez un e-mail, nous utilisons votre adresse et votre message uniquement pour vous répondre.
+Le site web de XByte n'affiche aucune publicité et n'utilise ni cookies ni outils d'analyse d'audience. Si vous choisissez une langue ou un thème clair ou sombre, ce choix est enregistré dans le stockage local de votre navigateur afin que le site puisse le mémoriser ; il ne nous est pas transmis. Le site est hébergé sur GitHub Pages, et GitHub peut enregistrer des données techniques, telles que votre adresse IP, dans les journaux de ses serveurs, conformément à la [Déclaration de confidentialité de GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Si vous nous envoyez un e-mail, nous utilisons votre adresse et votre message uniquement pour vous répondre.
 
 ## Enfants
 

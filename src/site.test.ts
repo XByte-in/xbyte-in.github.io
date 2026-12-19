@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
 import { parseMarkdown } from './markdown'
 import { routeFor } from './router'
+import { choiceToSave, resolveTheme } from './theme'
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8')
 const messages = (code: string): Record<string, string> => JSON.parse(read(`./locales/${code}.json`))
@@ -82,5 +83,24 @@ describe('pages', () => {
       { type: 'ul', items: ['a', 'b'] },
       { type: 'table', head: ['x', 'y'], rows: [['1', '2']] },
     ])
+  })
+})
+
+describe('choosing a theme', () => {
+  it('follows the browser when the visitor has not picked one', () => {
+    expect(resolveTheme(null, true)).toBe('dark')
+    expect(resolveTheme(undefined, false)).toBe('light')
+    expect(resolveTheme('purple', false)).toBe('light')
+  })
+
+  it('lets the visitor’s choice beat the browser', () => {
+    expect(resolveTheme('light', true)).toBe('light')
+    expect(resolveTheme('dark', false)).toBe('dark')
+  })
+
+  it('saves a choice only when it differs from the browser, so picking the browser’s theme follows it again', () => {
+    expect(choiceToSave('light', true)).toBe('light')
+    expect(choiceToSave('dark', true)).toBeNull()
+    expect(choiceToSave('light', false)).toBeNull()
   })
 })

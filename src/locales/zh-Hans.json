@@ -10,6 +10,8 @@
   "nav.home": "XByte 首页",
   "nav.skip": "跳到正文",
   "lang.label": "语言",
+  "theme.toLight": "切换到浅色主题",
+  "theme.toDark": "切换到深色主题",
 
   "hero.eyebrow": "独立软件工作室",
   "hero.title": "用心打造软件解决方案与游戏。",

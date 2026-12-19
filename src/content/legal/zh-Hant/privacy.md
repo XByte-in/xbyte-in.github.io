@@ -45,7 +45,7 @@
 
 ## 本網站
 
-XByte 網站不顯示廣告，也不使用 Cookie 或分析工具。如果你選擇了語言，該選擇會儲存在瀏覽器的本機儲存空間中，讓網站能夠記住它；它不會傳送給我們。本網站代管於 GitHub Pages，GitHub 可能會依據 [GitHub 隱私權聲明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)在其伺服器記錄中記錄你的 IP 位址等技術資料。如果你寄電子郵件給我們，我們只會將你的地址和訊息用於回覆你。
+XByte 網站不顯示廣告，也不使用 Cookie 或分析工具。如果你選擇了語言或淺色／深色主題，該選擇會儲存在瀏覽器的本機儲存空間中，讓網站能夠記住它；它不會傳送給我們。本網站代管於 GitHub Pages，GitHub 可能會依據 [GitHub 隱私權聲明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)在其伺服器記錄中記錄你的 IP 位址等技術資料。如果你寄電子郵件給我們，我們只會將你的地址和訊息用於回覆你。
 
 ## 兒童
 

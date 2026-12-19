@@ -45,7 +45,7 @@ Deze gegevens worden door Google verzameld, niet door ons, en worden verwerkt vo
 
 ## Deze website
 
-De website van XByte toont geen advertenties en gebruikt geen cookies of analytics. Als u een taal kiest, wordt die keuze opgeslagen in de lokale opslag van uw browser zodat de site haar kan onthouden; ze wordt niet naar ons verzonden. De site wordt gehost op GitHub Pages, en GitHub kan technische gegevens zoals uw IP-adres vastleggen in zijn serverlogboeken, volgens de [privacyverklaring van GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Als u ons een e-mail stuurt, gebruiken wij uw adres en bericht alleen om u te antwoorden.
+De website van XByte toont geen advertenties en gebruikt geen cookies of analytics. Als u een taal of een licht of donker thema kiest, wordt die keuze opgeslagen in de lokale opslag van uw browser zodat de site haar kan onthouden; ze wordt niet naar ons verzonden. De site wordt gehost op GitHub Pages, en GitHub kan technische gegevens zoals uw IP-adres vastleggen in zijn serverlogboeken, volgens de [privacyverklaring van GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Als u ons een e-mail stuurt, gebruiken wij uw adres en bericht alleen om u te antwoorden.
 
 ## Kinderen
 

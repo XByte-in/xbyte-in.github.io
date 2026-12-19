@@ -10,6 +10,8 @@
   "nav.home": "XByte 首頁",
   "nav.skip": "跳至主要內容",
   "lang.label": "語言",
+  "theme.toLight": "切換至淺色主題",
+  "theme.toDark": "切換至深色主題",
 
   "hero.eyebrow": "獨立軟體工作室",
   "hero.title": "用心打造軟體解決方案與遊戲。",

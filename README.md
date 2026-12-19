@@ -33,6 +33,12 @@ The site is in the same 18 languages as the Block Unblock game and picks one the
 
 The translations were written without a native-speaker review. Have the legal pages in particular checked.
 
+## Theme
+
+The site is light or dark to match the browser's setting, and keeps following it. The sun/moon button in the
+header overrides that; the choice is kept in the browser's local storage, and picking the browser's own theme
+again clears it (`src/theme.ts`; a few lines in `index.html` apply a saved choice before the first paint).
+
 ## Adding a game
 
 1. Put its images in `public/images/<id>/` (WebP; screenshots about 540 px wide).

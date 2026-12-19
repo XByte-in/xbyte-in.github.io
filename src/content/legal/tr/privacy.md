@@ -45,7 +45,7 @@ Bu veriler bizim tarafımızdan değil, Google tarafından toplanır ve Google'�
 
 ## Bu web sitesi
 
-XByte web sitesi reklam göstermez, çerez veya analiz aracı kullanmaz. Bir dil seçerseniz bu seçim, sitenin hatırlayabilmesi için tarayıcınızın yerel depolama alanına kaydedilir; bize gönderilmez. Site GitHub Pages üzerinde barındırılır ve GitHub, [GitHub Gizlilik Bildirimi](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) kapsamında IP adresiniz gibi teknik verileri sunucu günlüklerine kaydedebilir. Bize e-posta gönderirseniz adresinizi ve mesajınızı yalnızca size yanıt vermek için kullanırız.
+XByte web sitesi reklam göstermez, çerez veya analiz aracı kullanmaz. Bir dil ya da açık veya koyu tema seçerseniz bu seçim, sitenin hatırlayabilmesi için tarayıcınızın yerel depolama alanına kaydedilir; bize gönderilmez. Site GitHub Pages üzerinde barındırılır ve GitHub, [GitHub Gizlilik Bildirimi](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) kapsamında IP adresiniz gibi teknik verileri sunucu günlüklerine kaydedebilir. Bize e-posta gönderirseniz adresinizi ve mesajınızı yalnızca size yanıt vermek için kullanırız.
 
 ## Çocuklar
 

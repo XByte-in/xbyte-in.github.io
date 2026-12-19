@@ -45,7 +45,7 @@ This data is collected by Google, not by us, and is handled under Google's own p
 
 ## This website
 
-The XByte website shows no ads and uses no cookies or analytics. If you choose a language, that choice is saved in your browser's local storage so the site can remember it; it is not sent to us. The site is hosted on GitHub Pages, and GitHub may record technical data such as your IP address in its server logs, under the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). If you send us an email, we use your address and message only to reply to you.
+The XByte website shows no ads and uses no cookies or analytics. If you choose a language or a light or dark theme, that choice is saved in your browser's local storage so the site can remember it; it is not sent to us. The site is hosted on GitHub Pages, and GitHub may record technical data such as your IP address in its server logs, under the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). If you send us an email, we use your address and message only to reply to you.
 
 ## Children
 

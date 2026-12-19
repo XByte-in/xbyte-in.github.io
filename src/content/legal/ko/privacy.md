@@ -45,7 +45,7 @@
 
 ## 이 웹사이트
 
-XByte 웹사이트는 광고를 표시하지 않으며 쿠키나 분석 도구를 사용하지 않습니다. 언어를 선택하면 사이트가 기억할 수 있도록 그 선택이 브라우저의 로컬 저장소에 저장되며, 당사로 전송되지 않습니다. 이 사이트는 GitHub Pages에서 호스팅되며, GitHub는 [GitHub 개인정보 보호 정책](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)에 따라 IP 주소와 같은 기술 데이터를 서버 로그에 기록할 수 있습니다. 당사에 이메일을 보내시는 경우, 당사는 사용자의 주소와 메시지를 회신하는 용도로만 사용합니다.
+XByte 웹사이트는 광고를 표시하지 않으며 쿠키나 분석 도구를 사용하지 않습니다. 언어 또는 라이트/다크 테마를 선택하면 사이트가 기억할 수 있도록 그 선택이 브라우저의 로컬 저장소에 저장되며, 당사로 전송되지 않습니다. 이 사이트는 GitHub Pages에서 호스팅되며, GitHub는 [GitHub 개인정보 보호 정책](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)에 따라 IP 주소와 같은 기술 데이터를 서버 로그에 기록할 수 있습니다. 당사에 이메일을 보내시는 경우, 당사는 사용자의 주소와 메시지를 회신하는 용도로만 사용합니다.
 
 ## 아동
 

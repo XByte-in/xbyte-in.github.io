@@ -12,6 +12,14 @@
     <meta property="og:description" content="An independent software studio building mobile games and apps." />
     <meta property="og:url" content="https://xbyte-in.github.io/" />
     <meta property="og:image" content="https://xbyte-in.github.io/images/block-unblock/feature.webp" />
+    <script>
+      // A theme picked earlier with the header switch is applied before the first paint; without one the
+      // page follows the browser's light or dark setting (see src/theme.ts).
+      try {
+        var theme = localStorage.getItem('xbyte.theme')
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme
+      } catch (e) {}
+    </script>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   </head>

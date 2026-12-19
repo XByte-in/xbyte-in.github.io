@@ -10,6 +10,8 @@
   "nav.home": "XByte home",
   "nav.skip": "Skip to content",
   "lang.label": "Language",
+  "theme.toLight": "Switch to light theme",
+  "theme.toDark": "Switch to dark theme",
 
   "hero.eyebrow": "Independent software studio",
   "hero.title": "Software solutions and games, built with care.",

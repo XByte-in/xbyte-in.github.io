@@ -45,7 +45,7 @@ Dữ liệu này do Google thu thập, không phải chúng tôi, và được x
 
 ## Trang web này
 
-Trang web XByte không hiển thị quảng cáo và không dùng cookie hay công cụ phân tích. Nếu bạn chọn một ngôn ngữ, lựa chọn đó được lưu trong bộ nhớ cục bộ của trình duyệt để trang web có thể ghi nhớ; lựa chọn đó không được gửi cho chúng tôi. Trang web được lưu trữ trên GitHub Pages, và GitHub có thể ghi lại dữ liệu kỹ thuật như địa chỉ IP của bạn trong nhật ký máy chủ của họ, theo [Tuyên bố về quyền riêng tư của GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Nếu bạn gửi email cho chúng tôi, chúng tôi chỉ dùng địa chỉ và nội dung thư của bạn để trả lời bạn.
+Trang web XByte không hiển thị quảng cáo và không dùng cookie hay công cụ phân tích. Nếu bạn chọn một ngôn ngữ hoặc giao diện sáng hay tối, lựa chọn đó được lưu trong bộ nhớ cục bộ của trình duyệt để trang web có thể ghi nhớ; lựa chọn đó không được gửi cho chúng tôi. Trang web được lưu trữ trên GitHub Pages, và GitHub có thể ghi lại dữ liệu kỹ thuật như địa chỉ IP của bạn trong nhật ký máy chủ của họ, theo [Tuyên bố về quyền riêng tư của GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Nếu bạn gửi email cho chúng tôi, chúng tôi chỉ dùng địa chỉ và nội dung thư của bạn để trả lời bạn.
 
 ## Trẻ em
 

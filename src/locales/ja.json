@@ -10,6 +10,8 @@
   "nav.home": "XByte ホーム",
   "nav.skip": "本文へスキップ",
   "lang.label": "言語",
+  "theme.toLight": "ライトテーマに切り替える",
+  "theme.toDark": "ダークテーマに切り替える",
 
   "hero.eyebrow": "独立系ソフトウェアスタジオ",
   "hero.title": "ソフトウェアソリューションとゲームを、ていねいに。",

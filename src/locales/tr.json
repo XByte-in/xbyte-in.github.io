@@ -10,6 +10,8 @@
   "nav.home": "XByte ana sayfası",
   "nav.skip": "İçeriğe geç",
   "lang.label": "Dil",
+  "theme.toLight": "Açık temaya geç",
+  "theme.toDark": "Koyu temaya geç",
 
   "hero.eyebrow": "Bağımsız yazılım stüdyosu",
   "hero.title": "Özenle geliştirilen yazılım çözümleri ve oyunlar.",

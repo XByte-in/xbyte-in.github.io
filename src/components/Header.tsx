@@ -4,6 +4,7 @@ import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { CloseIcon, MenuIcon } from './icons'
 import { LanguageSelect } from './LanguageSelect'
+import { ThemeToggle } from './ThemeToggle'
 
 export const SECTIONS = [
   { id: 'games', key: 'nav.games' },
@@ -38,6 +39,7 @@ export function Header() {
         </nav>
         <div className="header-tools">
           <LanguageSelect id="lang-header" />
+          <ThemeToggle />
           <button type="button" className="menu-button" aria-expanded={open} aria-controls="site-nav"
             aria-label={t('nav.menu')} onClick={() => setOpen(!open)}>
             {open ? <CloseIcon /> : <MenuIcon />}

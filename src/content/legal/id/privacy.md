@@ -45,7 +45,7 @@ Data ini dikumpulkan oleh Google, bukan oleh kami, dan ditangani berdasarkan keb
 
 ## Situs web ini
 
-Situs web XByte tidak menampilkan iklan dan tidak menggunakan cookie maupun analitik. Jika Anda memilih bahasa, pilihan itu disimpan di penyimpanan lokal browser Anda agar situs dapat mengingatnya; pilihan itu tidak dikirim kepada kami. Situs ini dihosting di GitHub Pages, dan GitHub dapat mencatat data teknis seperti alamat IP Anda dalam log servernya, berdasarkan [Pernyataan Privasi GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Jika Anda mengirim email kepada kami, kami menggunakan alamat dan pesan Anda hanya untuk membalas Anda.
+Situs web XByte tidak menampilkan iklan dan tidak menggunakan cookie maupun analitik. Jika Anda memilih bahasa atau tema terang atau gelap, pilihan itu disimpan di penyimpanan lokal browser Anda agar situs dapat mengingatnya; pilihan itu tidak dikirim kepada kami. Situs ini dihosting di GitHub Pages, dan GitHub dapat mencatat data teknis seperti alamat IP Anda dalam log servernya, berdasarkan [Pernyataan Privasi GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Jika Anda mengirim email kepada kami, kami menggunakan alamat dan pesan Anda hanya untuk membalas Anda.
 
 ## Anak-anak
 

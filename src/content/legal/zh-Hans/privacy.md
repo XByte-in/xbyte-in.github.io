@@ -45,7 +45,7 @@
 
 ## 本网站
 
-XByte 网站不展示广告，也不使用 Cookie 或分析工具。如果你选择了语言，该选择会保存在浏览器的本地存储中，以便网站记住它；它不会发送给我们。本网站托管在 GitHub Pages 上，GitHub 可能会根据 [GitHub 隐私声明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)在其服务器日志中记录你的 IP 地址等技术数据。如果你给我们发送电子邮件，我们只会把你的地址和邮件内容用于回复你。
+XByte 网站不展示广告，也不使用 Cookie 或分析工具。如果你选择了语言或浅色／深色主题，该选择会保存在浏览器的本地存储中，以便网站记住它；它不会发送给我们。本网站托管在 GitHub Pages 上，GitHub 可能会根据 [GitHub 隐私声明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)在其服务器日志中记录你的 IP 地址等技术数据。如果你给我们发送电子邮件，我们只会把你的地址和邮件内容用于回复你。
 
 ## 儿童
 

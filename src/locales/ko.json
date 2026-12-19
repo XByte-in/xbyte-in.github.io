@@ -10,6 +10,8 @@
   "nav.home": "XByte 홈",
   "nav.skip": "본문으로 건너뛰기",
   "lang.label": "언어",
+  "theme.toLight": "라이트 테마로 전환",
+  "theme.toDark": "다크 테마로 전환",
 
   "hero.eyebrow": "독립 소프트웨어 스튜디오",
   "hero.title": "정성껏 만드는 소프트웨어 솔루션과 게임.",
