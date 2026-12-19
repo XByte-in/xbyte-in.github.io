@@ -1,0 +1,68 @@
+import type { Game } from '../data/games'
+import { useI18n } from '../i18n/I18nProvider'
+import { Link } from '../router'
+import { CheckIcon, PlayIcon } from './icons'
+
+export function GameCard({ game }: { game: Game }) {
+  const { t } = useI18n()
+  return (
+    <article className="game" id={game.id}>
+      <div className="game-main">
+        <div className="game-head">
+          <img className="game-icon" src={game.icon} alt="" width={88} height={88} loading="lazy" />
+          <div>
+            <h3>{game.name}</h3>
+            <ul className="chips">
+              <li>{t('games.platform')}</li>
+              <li>{t(game.genreKey)}</li>
+              <li>{t('games.free')}</li>
+            </ul>
+          </div>
+        </div>
+        <p className="game-tagline">{t(game.taglineKey)}</p>
+        <p className="game-text">{t(game.descriptionKey)}</p>
+
+        <h4>{t('games.modesTitle')}</h4>
+        <dl className="modes">
+          {game.modes.map((mode) => (
+            <div key={mode.name}>
+              <dt><i style={{ background: mode.color }} aria-hidden="true" /><bdi>{mode.name}</bdi></dt>
+              <dd>{t(mode.textKey)}</dd>
+            </div>
+          ))}
+        </dl>
+
+        <ul className="checks">
+          {game.featureKeys.map((key) => (
+            <li key={key}><CheckIcon width={18} height={18} />{t(key)}</li>
+          ))}
+        </ul>
+
+        <div className="game-actions">
+          {game.published ? (
+            <a className="button primary" href={game.playUrl} target="_blank" rel="noopener noreferrer">
+              <PlayIcon width={18} height={18} />{t('games.getOnPlay')}
+            </a>
+          ) : (
+            <span className="button soon"><PlayIcon width={18} height={18} />{t('games.comingSoon')}</span>
+          )}
+          <span className="game-links">
+            <Link href="/privacy/">{t('games.privacy')}</Link>
+            <Link href="/terms/">{t('games.terms')}</Link>
+          </span>
+        </div>
+      </div>
+
+      {/* The pictures show the game's own (left-to-right) screens, so the strip keeps that order in every language. */}
+      <div className="game-media" dir="ltr">
+        <img className="game-feature" src={game.feature} alt="" width={1024} height={500} loading="lazy" />
+        <div className="shots" role="group" aria-label={t('games.screenshots')} tabIndex={0}>
+          {game.screenshots.map((src, index) => (
+            <img key={src} src={src} width={540} height={875} loading="lazy"
+              alt={t('games.screenshotAlt', { game: game.name, n: index + 1 })} />
+          ))}
+        </div>
+      </div>
+    </article>
+  )
+}

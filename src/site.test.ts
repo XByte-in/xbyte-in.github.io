@@ -1,0 +1,86 @@
+import { readdirSync, readFileSync } from 'node:fs'
+import { describe, expect, it } from 'vitest'
+import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
+import { parseMarkdown } from './markdown'
+import { routeFor } from './router'
+
+const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8')
+const messages = (code: string): Record<string, string> => JSON.parse(read(`./locales/${code}.json`))
+const placeholders = (text: string) => (text.match(/\{[a-z]+\}/g) ?? []).sort().join()
+
+describe('choosing a language', () => {
+  it('matches browser tags the way the game does', () => {
+    expect(matchTag('de-AT')).toBe('de')
+    expect(matchTag('pt_BR')).toBe('pt')
+    expect(matchTag('in')).toBe('id')
+    expect(matchTag('zh')).toBe('zh-Hans')
+    expect(matchTag('zh-TW')).toBe('zh-Hant')
+    expect(matchTag('zh-Hant-HK')).toBe('zh-Hant')
+    expect(matchTag('zh-SG')).toBe('zh-Hans')
+    expect(matchTag('hi-IN')).toBeNull()
+    expect(matchTag('')).toBeNull()
+  })
+
+  it('takes the first supported browser language, in the visitor’s order', () => {
+    expect(resolveLocale(['hi-IN', 'fr-CA', 'de'])).toBe('fr')
+  })
+
+  it('shows English when no browser language is supported', () => {
+    expect(resolveLocale(['hi-IN', 'he'])).toBe('en')
+    expect(resolveLocale([])).toBe('en')
+  })
+
+  it('lets a saved choice beat the browser, and ?lang= beat both', () => {
+    expect(resolveLocale(['fr'], 'ja')).toBe('ja')
+    expect(resolveLocale(['fr'], 'ja', 'ar')).toBe('ar')
+    expect(resolveLocale(['fr'], 'xx', 'yy')).toBe('fr')
+  })
+})
+
+describe('translations', () => {
+  const english = messages('en')
+
+  it('exist for exactly the supported languages', () => {
+    const files = readdirSync(new URL('./locales', import.meta.url)).map((f) => f.replace('.json', '')).sort()
+    expect(files).toEqual(LOCALES.map((l) => l.code).sort())
+  })
+
+  it.each(LOCALES.map((l) => l.code))('%s has every text, with the same placeholders', (code) => {
+    const own = messages(code)
+    expect(Object.keys(own).sort()).toEqual(Object.keys(english).sort())
+    for (const [key, text] of Object.entries(own)) {
+      expect(text.trim(), key).not.toBe('')
+      expect(placeholders(text), key).toBe(placeholders(english[key]))
+    }
+  })
+
+  // A translated legal page must keep every section, list item, table row and link of the English one.
+  const shape = (source: string) => ({
+    blocks: parseMarkdown(source).map((b) => (b.type === 'ul' ? `ul${b.items.length}` : b.type === 'table' ? `table${b.rows.length}` : b.type)),
+    links: [...source.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]),
+  })
+  const pages = LOCALES.flatMap((l) => ['privacy', 'terms'].map((name) => [l.code, name] as const))
+  it.each(pages)('%s %s page has the same structure and links as English', (code, name) => {
+    expect(shape(read(`./content/legal/${code}/${name}.md`))).toEqual(shape(read(`./content/legal/en/${name}.md`)))
+  })
+})
+
+describe('pages', () => {
+  it('finds the page for an address', () => {
+    expect(routeFor('/')).toBe('home')
+    expect(routeFor('/index.html')).toBe('home')
+    expect(routeFor('/privacy/')).toBe('privacy')
+    expect(routeFor('/terms')).toBe('terms')
+    expect(routeFor('/nope')).toBe('notFound')
+  })
+
+  it('reads the parts of a legal page', () => {
+    const blocks = parseMarkdown('# T\n\ntext\n\n- a\n- b\n\n| x | y |\n| --- | --- |\n| 1 | 2 |\n')
+    expect(blocks).toEqual([
+      { type: 'h1', text: 'T' },
+      { type: 'p', text: 'text' },
+      { type: 'ul', items: ['a', 'b'] },
+      { type: 'table', head: ['x', 'y'], rows: [['1', '2']] },
+    ])
+  })
+})
