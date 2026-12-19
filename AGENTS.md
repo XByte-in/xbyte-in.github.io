@@ -69,8 +69,9 @@ missed once.
 - **The `google-site-verification` tag in `index.html`** proves ownership to Google Search Console. Keep it.
 - **GitHub Pages source is "GitHub Actions".** It is a repository setting only an admin can change. If it is ever
   "Deploy from a branch", a push to `main` shows a blank site: stop and tell the owner.
-- **The address `/block-unblock-privacy/`** belongs to another repository (`XByte-in/block-unblock-privacy`) and
-  is the privacy link given to Google Play. Do not create a folder of that name here.
+- **The address `/block-unblock-privacy/`** belongs to another repository (`XByte-in/block-unblock-privacy`). It
+  was the first privacy link given to Google Play and is the one the game opens; its page redirects to `/privacy/`
+  here. Do not create a folder of that name in this repository, and do not delete that one.
 - **Page addresses are permanent.** Search engines and the game link to `/privacy/`, `/terms/` and the language
   addresses. Do not rename them; if one must move, leave a page at the old address that sends visitors on.
 - **This repository is public.** Never commit a password, key, token or private file. The game's repository is
