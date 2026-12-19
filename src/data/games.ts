@@ -15,7 +15,10 @@ export interface Game {
   icon: string
   /** The banner, for the site's dark and light theme. */
   feature: { dark: string; light: string }
-  /** The game's own screens in its dark and its light theme; the site shows the set that matches its theme. */
+  /**
+   * The game's own screens, by name, in its dark and its light theme. Each exists as a picture in every language
+   * (scripts/game-screens.py); the site shows the set for its language and theme.
+   */
   screenshots: { dark: string[]; light: string[] }
   genreKey: string
   taglineKey: string
@@ -36,8 +39,8 @@ export const games: Game[] = [
     icon: `${bu}/icon.webp`,
     feature: { dark: `${bu}/feature.webp`, light: `${bu}/light/feature.webp` },
     screenshots: {
-      dark: ['01_home', '02_block', '03_unblock', '04_block_unblock', '05_memory', '07_stickers'].map((n) => `${bu}/${n}.webp`),
-      light: ['01_home', '02_block', '03_unblock', '04_block_unblock', '06_solved'].map((n) => `${bu}/light/${n}.webp`),
+      dark: ['01_home', '02_block', '03_unblock', '04_block_unblock', '05_memory', '07_stickers'],
+      light: ['01_home', '02_block', '03_unblock', '04_block_unblock', '06_solved'],
     },
     genreKey: 'games.genre.puzzle',
     taglineKey: 'bu.tagline',
@@ -60,3 +63,8 @@ export const games: Game[] = [
     published: false,
   },
 ]
+
+/** The addresses of a game's screenshots in one language and theme. */
+export function screenshotUrls(game: Game, locale: string, theme: 'dark' | 'light'): string[] {
+  return game.screenshots[theme].map((name) => `/images/${game.id}/screens/${locale}/${theme}/${name}.webp`)
+}

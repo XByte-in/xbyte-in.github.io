@@ -1,10 +1,10 @@
-import type { Game } from '../data/games'
+import { screenshotUrls, type Game } from '../data/games'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { CheckIcon, PlayIcon } from './icons'
 
 export function GameCard({ game }: { game: Game }) {
-  const { t } = useI18n()
+  const { locale, t } = useI18n()
   return (
     <article className="game" id={game.id}>
       <div className="game-main">
@@ -53,7 +53,7 @@ export function GameCard({ game }: { game: Game }) {
         </div>
       </div>
 
-      {/* The pictures show the game's own (left-to-right) screens, so the strip keeps that order in every language. */}
+      {/* The strip runs in the same order in every language, so the screens line up with the dark banner's layout. */}
       <div className="game-media" dir="ltr">
         {(['dark', 'light'] as const).map((theme) => (
           <img key={theme} className={`game-feature only-${theme}`} src={game.feature[theme]} alt="" width={1024} height={500} loading="lazy" />
@@ -62,7 +62,7 @@ export function GameCard({ game }: { game: Game }) {
           {/* Both sets are in the page and the stylesheet shows the one for the current theme; a hidden lazy
               image is never downloaded. */}
           {(['dark', 'light'] as const).flatMap((theme) =>
-            game.screenshots[theme].map((src, index) => (
+            screenshotUrls(game, locale, theme).map((src, index) => (
               <img key={src} className={`only-${theme}`} src={src} width={540} height={875} loading="lazy"
                 alt={t('games.screenshotAlt', { game: game.name, n: index + 1 })} />
             )),

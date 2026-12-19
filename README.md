@@ -42,8 +42,11 @@ again clears it (`src/theme.ts`; a few lines in `index.html` apply a saved choic
 
 ## Adding a game
 
-1. Put its images in `public/images/<id>/` (WebP; screenshots about 540 px wide, in the game's dark theme and, under `light/`, its light theme).
-   Block Unblock's light banner is drawn by `python3 scripts/feature-light.py <game project>` (needs Pillow).
+1. Put its images in `public/images/<id>/` (WebP): `icon.webp`, a banner for the dark theme (`feature.webp`) and
+   the light theme (`light/feature.webp`), and its screenshots, about 540 px wide, in every language and both
+   themes as `screens/<language>/<dark|light>/<name>.webp`.
+   For Block Unblock, `python3 scripts/game-screens.py <game project>` makes all the screenshots from the game's
+   own captures, and `python3 scripts/feature-light.py <game project>` draws the light banner (both need Pillow).
 2. Add its texts to **every** file in `src/locales/`.
 3. Add an entry to `src/data/games.ts`.
 

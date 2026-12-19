@@ -1,4 +1,5 @@
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { games, screenshotUrls } from './data/games'
 import { describe, expect, it } from 'vitest'
 import { isPhone, mailtoLink, webComposeLink } from './email'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
@@ -170,5 +171,14 @@ describe('what search engines read', () => {
     const xml = sitemapXml('2026-12-19')
     expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * 3)
     expect(xml).toContain('<loc>https://xbyte-in.github.io/ko/terms/</loc>')
+  })
+})
+
+describe('game screenshots', () => {
+  it.each(LOCALES.map((l) => l.code))('%s has every screen as a picture, in the dark and the light theme', (code) => {
+    for (const game of games)
+      for (const theme of ['dark', 'light'] as const)
+        for (const url of screenshotUrls(game, code, theme))
+          expect(existsSync(new URL(`../public${url}`, import.meta.url)), url).toBe(true)
   })
 })

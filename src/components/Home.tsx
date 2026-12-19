@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { company } from '../config'
 import { mailtoLink, openWebComposeIfNothingOpens } from '../email'
-import { games } from '../data/games'
+import { games, screenshotUrls } from '../data/games'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { GameCard } from './GameCard'
@@ -26,7 +26,7 @@ const SERVICES: { id: string; icon: ReactNode; tone: string }[] = [
 const PRINCIPLES = ['simple', 'respect', 'everyone']
 
 export function Home() {
-  const { t } = useI18n()
+  const { locale, t } = useI18n()
   const lead = games[0]
   return (
     <>
@@ -53,7 +53,7 @@ export function Home() {
             {(['back', 'front'] as const).map((place, n) => (
               <div key={place} className={`phone ${place}`}>
                 {(['dark', 'light'] as const).map((theme) => (
-                  <img key={theme} className={`only-${theme}`} src={lead.screenshots[theme][n + 1]} alt="" width={540} height={875} loading="lazy" />
+                  <img key={theme} className={`only-${theme}`} src={screenshotUrls(lead, locale, theme)[n + 1]} alt="" width={540} height={875} loading="lazy" />
                 ))}
               </div>
             ))}

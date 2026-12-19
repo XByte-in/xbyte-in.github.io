@@ -1,5 +1,5 @@
 import { company } from './config'
-import { games } from './data/games'
+import { games, screenshotUrls } from './data/games'
 import { FALLBACK, LOCALES } from './i18n/locales'
 import { parseMarkdown } from './markdown'
 import { buildPath, ROUTES, type Route } from './paths'
@@ -76,7 +76,7 @@ function structuredData(locale: string, t: Translate): object[] {
     genre: t(game.genreKey),
     inLanguage: locale,
     image: company.siteUrl + game.icon,
-    screenshot: game.screenshots.dark.map((s) => company.siteUrl + s),
+    screenshot: screenshotUrls(game, locale, 'dark').map((s) => company.siteUrl + s),
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     publisher: { '@id': organisation['@id'] },
     ...(game.published ? { installUrl: game.playUrl, url: game.playUrl } : {}),
