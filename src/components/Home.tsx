@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { company } from '../config'
-import { composeLink } from '../email'
+import { mailtoLink, openWebComposeIfNothingOpens } from '../email'
 import { games } from '../data/games'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
@@ -28,7 +28,6 @@ const PRINCIPLES = ['simple', 'respect', 'everyone']
 export function Home() {
   const { t } = useI18n()
   const lead = games[0]
-  const compose = composeLink(company.email, navigator.userAgent)
   return (
     <>
       <section className="hero">
@@ -106,7 +105,7 @@ export function Home() {
           <div className="contact-copy">
             <h2>{t('contact.title')}</h2>
             <p>{t('contact.text')}</p>
-            <a className="button primary" href={compose.href} target={compose.newTab ? '_blank' : undefined} rel={compose.newTab ? 'noopener noreferrer' : undefined}>
+            <a className="button primary" href={mailtoLink(company.email)} onClick={() => openWebComposeIfNothingOpens(company.email)}>
               <MailIcon width={18} height={18} />{t('contact.emailButton')}
             </a>
           </div>

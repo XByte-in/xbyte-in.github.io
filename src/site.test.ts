@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { composeLink } from './email'
+import { isPhone, mailtoLink, webComposeLink } from './email'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
 import { parseMarkdown } from './markdown'
 import { routeFor } from './router'
@@ -107,18 +107,14 @@ describe('choosing a theme', () => {
 })
 
 describe('the "Send an email" button', () => {
-  const phone = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/131.0 Mobile Safari/537.36'
-  const computer = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
-
-  it('opens the phone’s email app on a phone', () => {
-    expect(composeLink('a@b.co', phone)).toEqual({ href: 'mailto:a@b.co', newTab: false })
-    expect(composeLink('a@b.co', 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)').newTab).toBe(false)
+  it('is a mailto: link, with Gmail’s compose page as the fallback address', () => {
+    expect(mailtoLink('a@b.co')).toBe('mailto:a@b.co')
+    expect(webComposeLink('a+x@b.co')).toBe('https://mail.google.com/mail/?view=cm&fs=1&to=a%2Bx%40b.co')
   })
 
-  it('opens a compose window in a new tab on a computer', () => {
-    expect(composeLink('a+x@b.co', computer)).toEqual({
-      href: 'https://mail.google.com/mail/?view=cm&fs=1&to=a%2Bx%40b.co',
-      newTab: true,
-    })
+  it('uses the fallback on computers only', () => {
+    expect(isPhone('Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/131.0 Mobile Safari/537.36')).toBe(true)
+    expect(isPhone('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)')).toBe(true)
+    expect(isPhone('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')).toBe(false)
   })
 })
