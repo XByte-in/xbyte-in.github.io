@@ -7,13 +7,15 @@ Cette politique explique quelles informations sont traitées lorsque vous jouez 
 ## En bref
 
 - Le jeu ne comporte aucun compte et nous ne collectons ni votre nom, ni votre adresse e-mail, ni vos contacts, ni vos photos, ni votre position précise.
-- Votre progression et vos réglages sont enregistrés uniquement sur votre appareil.
+- Votre progression et vos réglages sont enregistrés sur votre appareil. Si vous utilisez la sauvegarde Android, votre téléphone en conserve également une copie dans votre propre compte Google ; nous ne la recevons jamais.
 - Le jeu affiche des publicités de Google AdMob. Google collecte certaines données de l'appareil pour diffuser ces publicités et en mesurer les performances.
 - Ce site web n'utilise ni cookies, ni outils d'analyse d'audience, ni publicités.
 
 ## Informations enregistrées sur votre appareil
 
-Votre meilleur score, vos niveaux en cours, vos étoiles, vos autocollants, votre série quotidienne, votre objectif hebdomadaire et vos réglages (son, volume, vibration, thème, langue, couleurs des blocs, marques de motif, mode détente, écran toujours allumé, rappel quotidien) sont enregistrés sur votre appareil afin que le jeu puisse les mémoriser. Ces données ne nous sont pas transmises. Elles sont supprimées lorsque vous utilisez « Réinitialiser la progression » dans les Réglages, que vous effacez les données de l'application ou que vous désinstallez le jeu.
+Votre meilleur score, vos niveaux en cours, vos étoiles, vos autocollants, votre série quotidienne, votre objectif hebdomadaire et vos réglages (son, volume, vibration, thème, langue, couleurs des blocs, marques de motif, mode détente, écran toujours allumé, rappel quotidien) sont enregistrés sur votre appareil afin que le jeu puisse les mémoriser. Ces données ne nous sont pas transmises. Elles sont supprimées de votre appareil lorsque vous utilisez « Réinitialiser la progression » dans les Réglages, que vous effacez les données de l'application ou que vous désinstallez le jeu.
+
+**Sauvegarde Android :** si la sauvegarde est activée dans les paramètres de votre téléphone, Android inclut ces données enregistrées dans la sauvegarde qu'il conserve dans votre propre compte Google, et les rétablit lorsque vous réinstallez le jeu ou que vous configurez un nouveau téléphone. Le jeu ne comporte aucune connexion qui lui soit propre et nous ne pouvons ni voir cette sauvegarde ni y accéder. Vous pouvez désactiver la sauvegarde, ou supprimer les données sauvegardées, dans les paramètres de votre téléphone ou dans votre compte Google.
 
 ## Rappel quotidien, vibration et partage
 
@@ -53,11 +55,11 @@ Le jeu est destiné à un public général et ne s'adresse pas aux enfants de mo
 
 ## Conservation et suppression des données
 
-Nous ne détenons aucune donnée personnelle vous concernant sur nos propres serveurs. Les données enregistrées sur votre appareil sont supprimées lorsque vous effacez les données de l'application ou que vous désinstallez le jeu. Pour les données détenues par Google, consultez les règles de Google dont les liens figurent ci-dessus.
+Nous ne détenons aucune donnée personnelle vous concernant sur nos propres serveurs. Les données enregistrées sur votre appareil sont supprimées lorsque vous effacez les données de l'application ou que vous désinstallez le jeu. Une copie présente dans la sauvegarde Android de votre téléphone, si vous l'utilisez, est gérée dans votre compte Google. Pour les données détenues par Google, consultez les règles de Google dont les liens figurent ci-dessus.
 
 ## Sécurité
 
-Les données du jeu restent dans l'espace de stockage privé de l'application, sur votre appareil. Les communications avec les services publicitaires de Google sont chiffrées pendant leur transmission.
+Les données du jeu restent dans l'espace de stockage privé de l'application, sur votre appareil, et, si vous l'utilisez, dans la sauvegarde Android de votre téléphone, que Google chiffre. Les communications avec les services publicitaires de Google sont chiffrées pendant leur transmission.
 
 ## Modifications de cette politique
 

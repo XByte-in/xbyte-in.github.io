@@ -7,13 +7,15 @@ Chính sách này giải thích những thông tin nào được xử lý khi b�
 ## Tóm tắt
 
 - Trò chơi không có tài khoản và chúng tôi không thu thập tên, địa chỉ email, danh bạ, ảnh hay vị trí chính xác của bạn.
-- Tiến độ và cài đặt của bạn chỉ được lưu trên thiết bị của bạn.
+- Tiến độ và cài đặt của bạn được lưu trên thiết bị của bạn. Nếu bạn dùng tính năng sao lưu của Android, điện thoại của bạn cũng giữ một bản sao trong Tài khoản Google của chính bạn; chúng tôi không bao giờ nhận được bản sao đó.
 - Trò chơi hiển thị quảng cáo từ Google AdMob. Google thu thập một số dữ liệu thiết bị để phân phối và đo lường các quảng cáo đó.
 - Trang web này không dùng cookie, không có công cụ phân tích và không có quảng cáo.
 
 ## Thông tin được lưu trên thiết bị của bạn
 
-Điểm cao nhất, các màn hiện tại, sao, hình dán, chuỗi ngày, mục tiêu hằng tuần và cài đặt của bạn (âm thanh, âm lượng, rung, giao diện, ngôn ngữ, màu khối, dấu hoa văn, chế độ thư giãn, luôn bật màn hình, nhắc nhở hằng ngày) được lưu trên thiết bị của bạn để trò chơi có thể ghi nhớ. Dữ liệu này không được gửi cho chúng tôi. Dữ liệu sẽ bị xóa khi bạn dùng "Đặt lại tiến trình" trong Cài đặt, xóa dữ liệu của ứng dụng hoặc gỡ cài đặt trò chơi.
+Điểm cao nhất, các màn hiện tại, sao, hình dán, chuỗi ngày, mục tiêu hằng tuần và cài đặt của bạn (âm thanh, âm lượng, rung, giao diện, ngôn ngữ, màu khối, dấu hoa văn, chế độ thư giãn, luôn bật màn hình, nhắc nhở hằng ngày) được lưu trên thiết bị của bạn để trò chơi có thể ghi nhớ. Dữ liệu này không được gửi cho chúng tôi. Dữ liệu sẽ bị xóa khỏi thiết bị của bạn khi bạn dùng "Đặt lại tiến trình" trong Cài đặt, xóa dữ liệu của ứng dụng hoặc gỡ cài đặt trò chơi.
+
+**Sao lưu Android:** nếu tính năng sao lưu được bật trong phần cài đặt của điện thoại, Android sẽ đưa dữ liệu đã lưu này vào bản sao lưu mà Android giữ trong Tài khoản Google của chính bạn, và khôi phục dữ liệu khi bạn cài đặt lại trò chơi hoặc thiết lập điện thoại mới. Trò chơi không có tính năng đăng nhập riêng và chúng tôi không thể xem hay truy cập bản sao lưu đó. Bạn có thể tắt tính năng sao lưu, hoặc xóa dữ liệu đã sao lưu, trong phần cài đặt của điện thoại hoặc trong Tài khoản Google của bạn.
 
 ## Nhắc nhở hằng ngày, rung và chia sẻ
 
@@ -53,11 +55,11 @@ Trò chơi dành cho đối tượng người dùng phổ thông và không hư�
 
 ## Lưu giữ và xóa dữ liệu
 
-Chúng tôi không lưu giữ bất kỳ dữ liệu cá nhân nào về bạn trên máy chủ của riêng mình. Dữ liệu lưu trên thiết bị của bạn sẽ bị xóa khi bạn xóa dữ liệu của ứng dụng hoặc gỡ cài đặt trò chơi. Đối với dữ liệu do Google nắm giữ, hãy xem các chính sách của Google được liên kết ở trên.
+Chúng tôi không lưu giữ bất kỳ dữ liệu cá nhân nào về bạn trên máy chủ của riêng mình. Dữ liệu lưu trên thiết bị của bạn sẽ bị xóa khi bạn xóa dữ liệu của ứng dụng hoặc gỡ cài đặt trò chơi. Bản sao trong bản sao lưu Android của điện thoại, nếu bạn dùng tính năng này, được quản lý trong Tài khoản Google của bạn. Đối với dữ liệu do Google nắm giữ, hãy xem các chính sách của Google được liên kết ở trên.
 
 ## Bảo mật
 
-Dữ liệu trò chơi nằm trong bộ nhớ riêng của ứng dụng trên thiết bị của bạn. Việc trao đổi với các dịch vụ quảng cáo của Google được mã hóa trên đường truyền.
+Dữ liệu trò chơi nằm trong bộ nhớ riêng của ứng dụng trên thiết bị của bạn và, nếu bạn dùng tính năng này, trong bản sao lưu Android của điện thoại, vốn được Google mã hóa. Việc trao đổi với các dịch vụ quảng cáo của Google được mã hóa trên đường truyền.
 
 ## Thay đổi đối với chính sách này
 

@@ -7,13 +7,15 @@ This policy explains what information is handled when you play Block Unblock (th
 ## Summary
 
 - The game has no accounts and we do not collect your name, email address, contacts, photos or precise location.
-- Your progress and settings are stored only on your device.
+- Your progress and settings are stored on your device. If you use Android's backup, your phone also keeps a copy in your own Google account; we never receive it.
 - The game shows ads from Google AdMob. Google collects some device data to deliver and measure those ads.
 - This website uses no cookies, no analytics and no ads.
 
 ## Information stored on your device
 
-Your best score, current levels, stars, stickers, daily streak, weekly goal and settings (sound, volume, vibration, theme, language, block colours, pattern marks, relax mode, keep-screen-on, daily reminder) are saved on your device so the game can remember them. This data is not sent to us. It is removed when you use "Reset progress" in Settings, clear the app's data, or uninstall the game.
+Your best score, current levels, stars, stickers, daily streak, weekly goal and settings (sound, volume, vibration, theme, language, block colours, pattern marks, relax mode, keep-screen-on, daily reminder) are saved on your device so the game can remember them. This data is not sent to us. It is removed from your device when you use "Reset progress" in Settings, clear the app's data, or uninstall the game.
+
+**Android backup:** if backup is switched on in your phone's settings, Android includes this saved data in the backup it keeps in your own Google account, and puts it back when you reinstall the game or set up a new phone. The game has no sign-in of its own and we cannot see or reach that backup. You can switch backup off, or delete the backed-up data, in your phone's settings or your Google account.
 
 ## Daily reminder, vibration and sharing
 
@@ -53,11 +55,11 @@ The game is intended for a general audience and is not directed at children unde
 
 ## Data retention and deletion
 
-We do not hold any personal data about you on our own servers. Data stored on your device is deleted when you clear the app's data or uninstall the game. For data held by Google, see Google's policies linked above.
+We do not hold any personal data about you on our own servers. Data stored on your device is deleted when you clear the app's data or uninstall the game. A copy in your phone's Android backup, if you use it, is managed in your Google account. For data held by Google, see Google's policies linked above.
 
 ## Security
 
-Game data stays in the app's private storage on your device. Communication with Google's ad services is encrypted in transit.
+Game data stays in the app's private storage on your device and, if you use it, in your phone's Android backup, which Google encrypts. Communication with Google's ad services is encrypted in transit.
 
 ## Changes to this policy
 

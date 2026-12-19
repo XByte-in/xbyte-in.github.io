@@ -7,13 +7,15 @@ Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w Blo
 ## Podsumowanie
 
 - Gra nie ma kont, a my nie zbieramy Twojego imienia i nazwiska, adresu e-mail, kontaktów, zdjęć ani dokładnej lokalizacji.
-- Twoje postępy i ustawienia są przechowywane wyłącznie na Twoim urządzeniu.
+- Twoje postępy i ustawienia są przechowywane na Twoim urządzeniu. Jeśli korzystasz z kopii zapasowej Androida, Twój telefon przechowuje także kopię na Twoim własnym koncie Google; my nigdy jej nie otrzymujemy.
 - Gra wyświetla reklamy Google AdMob. Google zbiera niektóre dane o urządzeniu, aby dostarczać te reklamy i mierzyć ich skuteczność.
 - Ta strona internetowa nie używa plików cookie, narzędzi analitycznych ani reklam.
 
 ## Informacje przechowywane na Twoim urządzeniu
 
-Twój najlepszy wynik, bieżące poziomy, gwiazdki, naklejki, codzienna seria, cel tygodnia i ustawienia (dźwięk, głośność, wibracje, motyw, język, kolory klocków, znaczki wzorów, tryb relaksu, niewygaszanie ekranu, codzienne przypomnienie) są zapisywane na Twoim urządzeniu, aby gra mogła je zapamiętać. Dane te nie są do nas wysyłane. Są usuwane, gdy użyjesz opcji „Zresetuj postęp” w Ustawieniach, wyczyścisz dane aplikacji lub odinstalujesz grę.
+Twój najlepszy wynik, bieżące poziomy, gwiazdki, naklejki, codzienna seria, cel tygodnia i ustawienia (dźwięk, głośność, wibracje, motyw, język, kolory klocków, znaczki wzorów, tryb relaksu, niewygaszanie ekranu, codzienne przypomnienie) są zapisywane na Twoim urządzeniu, aby gra mogła je zapamiętać. Dane te nie są do nas wysyłane. Są usuwane z Twojego urządzenia, gdy użyjesz opcji „Zresetuj postęp” w Ustawieniach, wyczyścisz dane aplikacji lub odinstalujesz grę.
+
+**Kopia zapasowa Androida:** jeśli w ustawieniach Twojego telefonu włączona jest kopia zapasowa, Android dołącza te zapisane dane do kopii zapasowej, którą przechowuje na Twoim własnym koncie Google, i przywraca je, gdy ponownie zainstalujesz grę lub skonfigurujesz nowy telefon. Gra nie ma własnego logowania, a my nie możemy zobaczyć tej kopii zapasowej ani uzyskać do niej dostępu. Możesz wyłączyć kopię zapasową lub usunąć dane z kopii zapasowej w ustawieniach swojego telefonu lub na swoim koncie Google.
 
 ## Codzienne przypomnienie, wibracje i udostępnianie
 
@@ -53,11 +55,11 @@ Gra jest przeznaczona dla ogółu odbiorców i nie jest skierowana do dzieci pon
 
 ## Przechowywanie i usuwanie danych
 
-Nie przechowujemy żadnych danych osobowych na Twój temat na własnych serwerach. Dane zapisane na Twoim urządzeniu są usuwane, gdy wyczyścisz dane aplikacji lub odinstalujesz grę. Informacje o danych przechowywanych przez Google znajdziesz w zasadach Google, do których linki podano powyżej.
+Nie przechowujemy żadnych danych osobowych na Twój temat na własnych serwerach. Dane zapisane na Twoim urządzeniu są usuwane, gdy wyczyścisz dane aplikacji lub odinstalujesz grę. Kopią w kopii zapasowej Androida na Twoim telefonie, jeśli z niej korzystasz, zarządza się na Twoim koncie Google. Informacje o danych przechowywanych przez Google znajdziesz w zasadach Google, do których linki podano powyżej.
 
 ## Bezpieczeństwo
 
-Dane gry pozostają w prywatnej pamięci aplikacji na Twoim urządzeniu. Komunikacja z usługami reklamowymi Google jest szyfrowana podczas przesyłania.
+Dane gry pozostają w prywatnej pamięci aplikacji na Twoim urządzeniu oraz, jeśli z niej korzystasz, w kopii zapasowej Androida na Twoim telefonie, którą Google szyfruje. Komunikacja z usługami reklamowymi Google jest szyfrowana podczas przesyłania.
 
 ## Zmiany w tej polityce
 

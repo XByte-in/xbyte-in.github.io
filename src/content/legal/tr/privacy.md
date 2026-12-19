@@ -7,13 +7,15 @@ Bu politika, Android'de Block Unblock'u ("oyun") oynadığınızda veya XByte we
 ## Özet
 
 - Oyunda hesap yoktur ve adınızı, e-posta adresinizi, kişilerinizi, fotoğraflarınızı veya kesin konumunuzu toplamayız.
-- İlerlemeniz ve ayarlarınız yalnızca cihazınızda saklanır.
+- İlerlemeniz ve ayarlarınız cihazınızda saklanır. Android'in yedekleme özelliğini kullanıyorsanız telefonunuz kendi Google Hesabınızda da bir kopya tutar; bu kopya bize hiçbir zaman ulaşmaz.
 - Oyun, Google AdMob reklamları gösterir. Google, bu reklamları sunmak ve ölçmek için bazı cihaz verilerini toplar.
 - Bu web sitesi çerez, analiz aracı veya reklam kullanmaz.
 
 ## Cihazınızda saklanan bilgiler
 
-En yüksek skorunuz, mevcut seviyeleriniz, yıldızlarınız, çıkartmalarınız, günlük seriniz, haftalık hedefiniz ve ayarlarınız (ses, ses düzeyi, titreşim, tema, dil, blok renkleri, desen işaretleri, rahat mod, ekranı açık tutma, günlük hatırlatma), oyunun bunları hatırlayabilmesi için cihazınıza kaydedilir. Bu veriler bize gönderilmez. Ayarlar'da "İlerlemeyi sıfırla" seçeneğini kullandığınızda, uygulamanın verilerini temizlediğinizde veya oyunu kaldırdığınızda silinir.
+En yüksek skorunuz, mevcut seviyeleriniz, yıldızlarınız, çıkartmalarınız, günlük seriniz, haftalık hedefiniz ve ayarlarınız (ses, ses düzeyi, titreşim, tema, dil, blok renkleri, desen işaretleri, rahat mod, ekranı açık tutma, günlük hatırlatma), oyunun bunları hatırlayabilmesi için cihazınıza kaydedilir. Bu veriler bize gönderilmez. Ayarlar'da "İlerlemeyi sıfırla" seçeneğini kullandığınızda, uygulamanın verilerini temizlediğinizde veya oyunu kaldırdığınızda cihazınızdan silinir.
+
+**Android yedeklemesi:** telefonunuzun ayarlarında yedekleme açıksa Android, kaydedilen bu verileri kendi Google Hesabınızda tuttuğu yedeğe dahil eder ve oyunu yeniden yüklediğinizde veya yeni bir telefon kurduğunuzda geri yükler. Oyunun kendine ait bir oturum açma özelliği yoktur ve biz bu yedeği göremeyiz, ona erişemeyiz. Yedeklemeyi telefonunuzun ayarlarından veya Google Hesabınızdan kapatabilir ya da yedeklenen verileri silebilirsiniz.
 
 ## Günlük hatırlatma, titreşim ve paylaşım
 
@@ -53,11 +55,11 @@ Oyun genel bir kitleye yöneliktir ve 13 yaşın (veya ülkenizdeki eşdeğer as
 
 ## Verilerin saklanması ve silinmesi
 
-Kendi sunucularımızda sizinle ilgili hiçbir kişisel veri tutmayız. Cihazınızda saklanan veriler, uygulamanın verilerini temizlediğinizde veya oyunu kaldırdığınızda silinir. Google'ın tuttuğu veriler için yukarıda bağlantısı verilen Google politikalarına bakın.
+Kendi sunucularımızda sizinle ilgili hiçbir kişisel veri tutmayız. Cihazınızda saklanan veriler, uygulamanın verilerini temizlediğinizde veya oyunu kaldırdığınızda silinir. Kullanıyorsanız, telefonunuzun Android yedeğindeki kopya Google Hesabınızdan yönetilir. Google'ın tuttuğu veriler için yukarıda bağlantısı verilen Google politikalarına bakın.
 
 ## Güvenlik
 
-Oyun verileri, cihazınızda uygulamanın özel depolama alanında kalır. Google'ın reklam hizmetleriyle iletişim, aktarım sırasında şifrelenir.
+Oyun verileri, cihazınızda uygulamanın özel depolama alanında ve kullanıyorsanız telefonunuzun Google tarafından şifrelenen Android yedeğinde kalır. Google'ın reklam hizmetleriyle iletişim, aktarım sırasında şifrelenir.
 
 ## Bu politikadaki değişiklikler
 

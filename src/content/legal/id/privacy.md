@@ -7,13 +7,15 @@ Kebijakan ini menjelaskan informasi apa saja yang ditangani saat Anda memainkan 
 ## Ringkasan
 
 - Game ini tidak memiliki akun dan kami tidak mengumpulkan nama, alamat email, kontak, foto, atau lokasi akurat Anda.
-- Kemajuan dan pengaturan Anda hanya disimpan di perangkat Anda.
+- Kemajuan dan pengaturan Anda disimpan di perangkat Anda. Jika Anda menggunakan pencadangan Android, ponsel Anda juga menyimpan salinannya di Akun Google Anda sendiri; kami tidak pernah menerimanya.
 - Game ini menampilkan iklan dari Google AdMob. Google mengumpulkan sebagian data perangkat untuk menayangkan dan mengukur iklan tersebut.
 - Situs web ini tidak menggunakan cookie, analitik, maupun iklan.
 
 ## Informasi yang disimpan di perangkat Anda
 
-Skor terbaik, level saat ini, bintang, stiker, beruntun harian, target mingguan, dan pengaturan Anda (suara, volume, getaran, tema, bahasa, warna balok, tanda pola, mode santai, layar tetap menyala, pengingat harian) disimpan di perangkat Anda agar game dapat mengingatnya. Data ini tidak dikirim kepada kami. Data ini dihapus saat Anda menggunakan "Reset kemajuan" di Pengaturan, menghapus data aplikasi, atau menghapus instalan game.
+Skor terbaik, level saat ini, bintang, stiker, beruntun harian, target mingguan, dan pengaturan Anda (suara, volume, getaran, tema, bahasa, warna balok, tanda pola, mode santai, layar tetap menyala, pengingat harian) disimpan di perangkat Anda agar game dapat mengingatnya. Data ini tidak dikirim kepada kami. Data ini dihapus dari perangkat Anda saat Anda menggunakan "Reset kemajuan" di Pengaturan, menghapus data aplikasi, atau menghapus instalan game.
+
+**Pencadangan Android:** jika pencadangan diaktifkan di setelan ponsel Anda, Android menyertakan data tersimpan ini dalam cadangan yang disimpannya di Akun Google Anda sendiri, dan memulihkannya saat Anda menginstal ulang game atau menyiapkan ponsel baru. Game ini tidak memiliki fitur login sendiri dan kami tidak dapat melihat atau mengakses cadangan tersebut. Anda dapat menonaktifkan pencadangan, atau menghapus data yang dicadangkan, di setelan ponsel Anda atau di Akun Google Anda.
 
 ## Pengingat harian, getaran, dan berbagi
 
@@ -53,11 +55,11 @@ Game ini ditujukan untuk khalayak umum dan tidak ditujukan kepada anak-anak di b
 
 ## Penyimpanan dan penghapusan data
 
-Kami tidak menyimpan data pribadi apa pun tentang Anda di server kami sendiri. Data yang disimpan di perangkat Anda dihapus saat Anda menghapus data aplikasi atau menghapus instalan game. Untuk data yang disimpan oleh Google, lihat kebijakan Google yang tautannya tercantum di atas.
+Kami tidak menyimpan data pribadi apa pun tentang Anda di server kami sendiri. Data yang disimpan di perangkat Anda dihapus saat Anda menghapus data aplikasi atau menghapus instalan game. Salinan dalam cadangan Android di ponsel Anda, jika Anda menggunakannya, dikelola di Akun Google Anda. Untuk data yang disimpan oleh Google, lihat kebijakan Google yang tautannya tercantum di atas.
 
 ## Keamanan
 
-Data game tetap berada di penyimpanan pribadi aplikasi di perangkat Anda. Komunikasi dengan layanan iklan Google dienkripsi selama pengiriman.
+Data game tetap berada di penyimpanan pribadi aplikasi di perangkat Anda dan, jika Anda menggunakannya, dalam cadangan Android di ponsel Anda, yang dienkripsi oleh Google. Komunikasi dengan layanan iklan Google dienkripsi selama pengiriman.
 
 ## Perubahan pada kebijakan ini
 

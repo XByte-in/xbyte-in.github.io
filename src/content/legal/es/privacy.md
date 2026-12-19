@@ -7,13 +7,15 @@ Esta política explica qué información se trata cuando usted juega a Block Unb
 ## Resumen
 
 - El juego no tiene cuentas y no recopilamos su nombre, dirección de correo electrónico, contactos, fotos ni ubicación precisa.
-- Su progreso y sus ajustes se guardan únicamente en su dispositivo.
+- Su progreso y sus ajustes se guardan en su dispositivo. Si usa la copia de seguridad de Android, su teléfono también conserva una copia en su propia cuenta de Google; nosotros nunca la recibimos.
 - El juego muestra anuncios de Google AdMob. Google recopila algunos datos del dispositivo para mostrar y medir esos anuncios.
 - Este sitio web no usa cookies, ni herramientas de analítica, ni anuncios.
 
 ## Información guardada en su dispositivo
 
-Su mejor puntuación, niveles actuales, estrellas, pegatinas, racha diaria, meta semanal y ajustes (sonido, volumen, vibración, tema, idioma, colores de bloques, marcas de patrón, modo relajado, mantener pantalla encendida, recordatorio diario) se guardan en su dispositivo para que el juego pueda recordarlos. Estos datos no se nos envían. Se eliminan cuando usted usa "Reiniciar progreso" en Ajustes, borra los datos de la aplicación o desinstala el juego.
+Su mejor puntuación, niveles actuales, estrellas, pegatinas, racha diaria, meta semanal y ajustes (sonido, volumen, vibración, tema, idioma, colores de bloques, marcas de patrón, modo relajado, mantener pantalla encendida, recordatorio diario) se guardan en su dispositivo para que el juego pueda recordarlos. Estos datos no se nos envían. Se eliminan de su dispositivo cuando usted usa "Reiniciar progreso" en Ajustes, borra los datos de la aplicación o desinstala el juego.
+
+**Copia de seguridad de Android:** si la copia de seguridad está activada en los ajustes de su teléfono, Android incluye estos datos guardados en la copia de seguridad que conserva en su propia cuenta de Google, y los restaura cuando usted reinstala el juego o configura un teléfono nuevo. El juego no tiene inicio de sesión propio y no podemos ver esa copia de seguridad ni acceder a ella. Puede desactivar la copia de seguridad, o eliminar los datos guardados en ella, en los ajustes de su teléfono o en su cuenta de Google.
 
 ## Recordatorio diario, vibración y compartir
 
@@ -53,11 +55,11 @@ El juego está destinado a un público general y no está dirigido a menores de 
 
 ## Conservación y eliminación de datos
 
-No conservamos ningún dato personal sobre usted en nuestros propios servidores. Los datos guardados en su dispositivo se eliminan cuando borra los datos de la aplicación o desinstala el juego. Para los datos en poder de Google, consulte las políticas de Google enlazadas más arriba.
+No conservamos ningún dato personal sobre usted en nuestros propios servidores. Los datos guardados en su dispositivo se eliminan cuando borra los datos de la aplicación o desinstala el juego. Una copia en la copia de seguridad de Android de su teléfono, si la usa, se gestiona en su cuenta de Google. Para los datos en poder de Google, consulte las políticas de Google enlazadas más arriba.
 
 ## Seguridad
 
-Los datos del juego permanecen en el almacenamiento privado de la aplicación en su dispositivo. La comunicación con los servicios de publicidad de Google se cifra en tránsito.
+Los datos del juego permanecen en el almacenamiento privado de la aplicación en su dispositivo y, si la usa, en la copia de seguridad de Android de su teléfono, que Google cifra. La comunicación con los servicios de publicidad de Google se cifra en tránsito.
 
 ## Cambios en esta política
 

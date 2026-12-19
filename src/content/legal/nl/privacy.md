@@ -7,13 +7,15 @@ Dit beleid legt uit welke informatie wordt verwerkt wanneer u Block Unblock (de 
 ## Samenvatting
 
 - De game heeft geen accounts en wij verzamelen niet uw naam, e-mailadres, contacten, foto's of exacte locatie.
-- Uw voortgang en instellingen worden alleen op uw apparaat opgeslagen.
+- Uw voortgang en instellingen worden op uw apparaat opgeslagen. Als u de back-up van Android gebruikt, bewaart uw telefoon ook een kopie in uw eigen Google-account; wij ontvangen die nooit.
 - De game toont advertenties van Google AdMob. Google verzamelt enkele apparaatgegevens om die advertenties te leveren en te meten.
 - Deze website gebruikt geen cookies, geen analytics en geen advertenties.
 
 ## Informatie die op uw apparaat wordt opgeslagen
 
-Uw beste score, huidige levels, sterren, stickers, dagelijkse reeks, weekdoel en instellingen (geluid, volume, trillen, thema, taal, blokkleuren, patroonmarkeringen, relaxmodus, scherm aan houden, dagelijkse herinnering) worden op uw apparaat opgeslagen zodat de game ze kan onthouden. Deze gegevens worden niet naar ons verzonden. Ze worden verwijderd wanneer u "Voortgang resetten" in Instellingen gebruikt, de gegevens van de app wist of de game verwijdert.
+Uw beste score, huidige levels, sterren, stickers, dagelijkse reeks, weekdoel en instellingen (geluid, volume, trillen, thema, taal, blokkleuren, patroonmarkeringen, relaxmodus, scherm aan houden, dagelijkse herinnering) worden op uw apparaat opgeslagen zodat de game ze kan onthouden. Deze gegevens worden niet naar ons verzonden. Ze worden van uw apparaat verwijderd wanneer u "Voortgang resetten" in Instellingen gebruikt, de gegevens van de app wist of de game verwijdert.
+
+**Android-back-up:** als back-up in de instellingen van uw telefoon is ingeschakeld, neemt Android deze opgeslagen gegevens op in de back-up die het in uw eigen Google-account bewaart, en zet het ze terug wanneer u de game opnieuw installeert of een nieuwe telefoon instelt. De game heeft geen eigen aanmelding en wij kunnen die back-up niet inzien of bereiken. U kunt de back-up uitschakelen, of de geback-upte gegevens verwijderen, in de instellingen van uw telefoon of in uw Google-account.
 
 ## Dagelijkse herinnering, trillen en delen
 
@@ -53,11 +55,11 @@ De game is bedoeld voor een algemeen publiek en is niet gericht op kinderen jong
 
 ## Bewaren en verwijderen van gegevens
 
-Wij bewaren geen persoonsgegevens over u op onze eigen servers. Gegevens die op uw apparaat zijn opgeslagen, worden verwijderd wanneer u de gegevens van de app wist of de game verwijdert. Zie voor gegevens die door Google worden bewaard het hierboven gelinkte beleid van Google.
+Wij bewaren geen persoonsgegevens over u op onze eigen servers. Gegevens die op uw apparaat zijn opgeslagen, worden verwijderd wanneer u de gegevens van de app wist of de game verwijdert. Een kopie in de Android-back-up van uw telefoon, als u die gebruikt, wordt in uw Google-account beheerd. Zie voor gegevens die door Google worden bewaard het hierboven gelinkte beleid van Google.
 
 ## Beveiliging
 
-Gamegegevens blijven in de privéopslag van de app op uw apparaat. De communicatie met de advertentiediensten van Google wordt tijdens het verzenden versleuteld.
+Gamegegevens blijven in de privéopslag van de app op uw apparaat en, als u die gebruikt, in de Android-back-up van uw telefoon, die door Google wordt versleuteld. De communicatie met de advertentiediensten van Google wordt tijdens het verzenden versleuteld.
 
 ## Wijzigingen in dit beleid
 

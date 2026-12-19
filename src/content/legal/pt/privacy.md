@@ -7,13 +7,15 @@ Esta política explica quais informações são tratadas quando você joga Block
 ## Resumo
 
 - O jogo não tem contas e não coletamos seu nome, endereço de e-mail, contatos, fotos nem localização precisa.
-- Seu progresso e suas configurações ficam armazenados somente no seu aparelho.
+- Seu progresso e suas configurações ficam armazenados no seu aparelho. Se você usa o backup do Android, seu celular também mantém uma cópia na sua própria Conta do Google; nós nunca a recebemos.
 - O jogo exibe anúncios do Google AdMob. O Google coleta alguns dados do aparelho para veicular e medir esses anúncios.
 - Este site não usa cookies, ferramentas de análise nem anúncios.
 
 ## Informações armazenadas no seu aparelho
 
-Seu recorde, níveis atuais, estrelas, figurinhas, sequência diária, meta semanal e configurações (som, volume, vibração, tema, idioma, cores dos blocos, marcas de padrão, modo relaxante, manter tela ligada, lembrete diário) são salvos no seu aparelho para que o jogo possa lembrá-los. Esses dados não são enviados para nós. Eles são removidos quando você usa "Redefinir progresso" nas Configurações, limpa os dados do app ou desinstala o jogo.
+Seu recorde, níveis atuais, estrelas, figurinhas, sequência diária, meta semanal e configurações (som, volume, vibração, tema, idioma, cores dos blocos, marcas de padrão, modo relaxante, manter tela ligada, lembrete diário) são salvos no seu aparelho para que o jogo possa lembrá-los. Esses dados não são enviados para nós. Eles são removidos do seu aparelho quando você usa "Redefinir progresso" nas Configurações, limpa os dados do app ou desinstala o jogo.
+
+**Backup do Android:** se o backup estiver ativado nas configurações do seu celular, o Android inclui esses dados salvos no backup que mantém na sua própria Conta do Google e os restaura quando você reinstala o jogo ou configura um celular novo. O jogo não tem login próprio e não podemos ver nem acessar esse backup. Você pode desativar o backup, ou excluir os dados salvos nele, nas configurações do seu celular ou na sua Conta do Google.
 
 ## Lembrete diário, vibração e compartilhamento
 
@@ -53,11 +55,11 @@ O jogo é destinado ao público geral e não é direcionado a crianças com meno
 
 ## Retenção e exclusão de dados
 
-Não mantemos nenhum dado pessoal sobre você em nossos próprios servidores. Os dados armazenados no seu aparelho são excluídos quando você limpa os dados do app ou desinstala o jogo. Para os dados mantidos pelo Google, consulte as políticas do Google indicadas nos links acima.
+Não mantemos nenhum dado pessoal sobre você em nossos próprios servidores. Os dados armazenados no seu aparelho são excluídos quando você limpa os dados do app ou desinstala o jogo. Uma cópia no backup do Android do seu celular, se você o usa, é gerenciada na sua Conta do Google. Para os dados mantidos pelo Google, consulte as políticas do Google indicadas nos links acima.
 
 ## Segurança
 
-Os dados do jogo permanecem no armazenamento privado do app no seu aparelho. A comunicação com os serviços de anúncios do Google é criptografada em trânsito.
+Os dados do jogo permanecem no armazenamento privado do app no seu aparelho e, se você o usa, no backup do Android do seu celular, que o Google criptografa. A comunicação com os serviços de anúncios do Google é criptografada em trânsito.
 
 ## Alterações nesta política
 

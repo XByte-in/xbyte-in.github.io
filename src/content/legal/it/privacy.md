@@ -7,13 +7,15 @@ La presente informativa spiega quali informazioni vengono trattate quando l'uten
 ## In sintesi
 
 - Il gioco non prevede account e non raccogliamo nome, indirizzo email, contatti, foto o posizione esatta dell'utente.
-- I progressi e le impostazioni dell'utente sono memorizzati solo sul suo dispositivo.
+- I progressi e le impostazioni dell'utente sono memorizzati sul suo dispositivo. Se l'utente usa il backup di Android, il suo telefono ne conserva anche una copia nel suo Account Google; noi non la riceviamo mai.
 - Il gioco mostra annunci di Google AdMob. Google raccoglie alcuni dati del dispositivo per pubblicare e misurare tali annunci.
 - Questo sito web non utilizza cookie, strumenti di analisi né annunci.
 
 ## Informazioni memorizzate sul dispositivo dell'utente
 
-Il miglior punteggio, i livelli attuali, le stelle, le figurine, la serie giornaliera, l'obiettivo settimanale e le impostazioni (suono, volume, vibrazione, tema, lingua, colori dei blocchi, segni a motivo, modalità relax, schermo sempre acceso, promemoria giornaliero) vengono salvati sul dispositivo dell'utente affinché il gioco possa ricordarli. Questi dati non ci vengono inviati. Vengono rimossi quando l'utente usa "Azzera i progressi" nelle Impostazioni, cancella i dati dell'app o disinstalla il gioco.
+Il miglior punteggio, i livelli attuali, le stelle, le figurine, la serie giornaliera, l'obiettivo settimanale e le impostazioni (suono, volume, vibrazione, tema, lingua, colori dei blocchi, segni a motivo, modalità relax, schermo sempre acceso, promemoria giornaliero) vengono salvati sul dispositivo dell'utente affinché il gioco possa ricordarli. Questi dati non ci vengono inviati. Vengono rimossi dal dispositivo dell'utente quando l'utente usa "Azzera i progressi" nelle Impostazioni, cancella i dati dell'app o disinstalla il gioco.
+
+**Backup di Android:** se il backup è attivato nelle impostazioni del telefono dell'utente, Android include questi dati salvati nel backup che conserva nell'Account Google dell'utente e li ripristina quando l'utente reinstalla il gioco o configura un nuovo telefono. Il gioco non ha un proprio accesso e noi non possiamo vedere quel backup né accedervi. L'utente può disattivare il backup, o eliminare i dati salvati nel backup, nelle impostazioni del telefono o nel proprio Account Google.
 
 ## Promemoria giornaliero, vibrazione e condivisione
 
@@ -53,11 +55,11 @@ Il gioco è destinato a un pubblico generico e non è rivolto ai minori di 13 an
 
 ## Conservazione ed eliminazione dei dati
 
-Non conserviamo alcun dato personale dell'utente sui nostri server. I dati memorizzati sul dispositivo dell'utente vengono eliminati quando l'utente cancella i dati dell'app o disinstalla il gioco. Per i dati in possesso di Google, si rimanda alle norme di Google indicate nei link qui sopra.
+Non conserviamo alcun dato personale dell'utente sui nostri server. I dati memorizzati sul dispositivo dell'utente vengono eliminati quando l'utente cancella i dati dell'app o disinstalla il gioco. Una copia nel backup di Android del telefono dell'utente, se l'utente lo usa, viene gestita nel suo Account Google. Per i dati in possesso di Google, si rimanda alle norme di Google indicate nei link qui sopra.
 
 ## Sicurezza
 
-I dati del gioco restano nello spazio di archiviazione privato dell'app sul dispositivo dell'utente. Le comunicazioni con i servizi pubblicitari di Google sono crittografate durante il trasferimento.
+I dati del gioco restano nello spazio di archiviazione privato dell'app sul dispositivo dell'utente e, se l'utente lo usa, nel backup di Android del suo telefono, che Google crittografa. Le comunicazioni con i servizi pubblicitari di Google sono crittografate durante il trasferimento.
 
 ## Modifiche alla presente informativa
 

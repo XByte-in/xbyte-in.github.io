@@ -7,13 +7,15 @@ Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie B
 ## Zusammenfassung
 
 - Das Spiel hat keine Konten, und wir erfassen weder Ihren Namen noch Ihre E-Mail-Adresse, Ihre Kontakte, Ihre Fotos oder Ihren genauen Standort.
-- Ihr Fortschritt und Ihre Einstellungen werden nur auf Ihrem Gerät gespeichert.
+- Ihr Fortschritt und Ihre Einstellungen werden auf Ihrem Gerät gespeichert. Wenn Sie die Android-Sicherung verwenden, bewahrt Ihr Handy zusätzlich eine Kopie in Ihrem eigenen Google-Konto auf; wir erhalten sie nie.
 - Das Spiel zeigt Werbung von Google AdMob. Google erfasst einige Gerätedaten, um diese Werbung auszuliefern und zu messen.
 - Diese Website verwendet keine Cookies, keine Analysedienste und keine Werbung.
 
 ## Auf Ihrem Gerät gespeicherte Informationen
 
-Ihr Highscore, Ihre aktuellen Level, Sterne, Sticker, Ihre tägliche Serie, Ihr Wochenziel und Ihre Einstellungen (Ton, Lautstärke, Vibration, Design, Sprache, Blockfarben, Musterzeichen, Entspannt-Modus, Display anlassen, tägliche Erinnerung) werden auf Ihrem Gerät gespeichert, damit das Spiel sie sich merken kann. Diese Daten werden nicht an uns gesendet. Sie werden entfernt, wenn Sie in den Einstellungen „Fortschritt zurücksetzen“ verwenden, die Daten der App löschen oder das Spiel deinstallieren.
+Ihr Highscore, Ihre aktuellen Level, Sterne, Sticker, Ihre tägliche Serie, Ihr Wochenziel und Ihre Einstellungen (Ton, Lautstärke, Vibration, Design, Sprache, Blockfarben, Musterzeichen, Entspannt-Modus, Display anlassen, tägliche Erinnerung) werden auf Ihrem Gerät gespeichert, damit das Spiel sie sich merken kann. Diese Daten werden nicht an uns gesendet. Sie werden von Ihrem Gerät entfernt, wenn Sie in den Einstellungen „Fortschritt zurücksetzen“ verwenden, die Daten der App löschen oder das Spiel deinstallieren.
+
+**Android-Sicherung:** Wenn die Sicherung in den Einstellungen Ihres Handys eingeschaltet ist, nimmt Android diese gespeicherten Daten in die Sicherung auf, die es in Ihrem eigenen Google-Konto aufbewahrt, und stellt sie wieder her, wenn Sie das Spiel neu installieren oder ein neues Handy einrichten. Das Spiel hat keine eigene Anmeldung, und wir können diese Sicherung weder einsehen noch darauf zugreifen. Sie können die Sicherung in den Einstellungen Ihres Handys oder in Ihrem Google-Konto ausschalten oder die gesicherten Daten dort löschen.
 
 ## Tägliche Erinnerung, Vibration und Teilen
 
@@ -53,11 +55,11 @@ Das Spiel ist für ein allgemeines Publikum bestimmt und richtet sich nicht an K
 
 ## Speicherdauer und Löschung von Daten
 
-Wir speichern keine personenbezogenen Daten über Sie auf eigenen Servern. Auf Ihrem Gerät gespeicherte Daten werden gelöscht, wenn Sie die Daten der App löschen oder das Spiel deinstallieren. Informationen zu den bei Google gespeicherten Daten finden Sie in den oben verlinkten Richtlinien von Google.
+Wir speichern keine personenbezogenen Daten über Sie auf eigenen Servern. Auf Ihrem Gerät gespeicherte Daten werden gelöscht, wenn Sie die Daten der App löschen oder das Spiel deinstallieren. Eine Kopie in der Android-Sicherung Ihres Handys, sofern Sie diese verwenden, wird in Ihrem Google-Konto verwaltet. Informationen zu den bei Google gespeicherten Daten finden Sie in den oben verlinkten Richtlinien von Google.
 
 ## Sicherheit
 
-Die Spieldaten bleiben im privaten Speicher der App auf Ihrem Gerät. Die Kommunikation mit den Werbediensten von Google wird bei der Übertragung verschlüsselt.
+Die Spieldaten bleiben im privaten Speicher der App auf Ihrem Gerät und, sofern Sie diese verwenden, in der Android-Sicherung Ihres Handys, die Google verschlüsselt. Die Kommunikation mit den Werbediensten von Google wird bei der Übertragung verschlüsselt.
 
 ## Änderungen dieser Erklärung
 
