@@ -5,7 +5,7 @@ import { games, screenshotUrls } from '../data/games'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { GameCard } from './GameCard'
-import { ArrowIcon, DevicesIcon, GamepadIcon, GithubIcon, LanguagesIcon, LinkedinIcon, MailIcon, ShieldIcon } from './icons'
+import { ArrowIcon, DevicesIcon, GamepadIcon, LanguagesIcon, LinkedinIcon, MailIcon, ShieldIcon } from './icons'
 
 function SectionHead({ title, subtitle }: { title: string; subtitle: string }) {
   return (
@@ -127,13 +127,6 @@ export function Home() {
               <div>
                 <h3>{t('contact.supportTitle')}</h3>
                 <p>{t('contact.supportText')}</p>
-              </div>
-            </li>
-            <li>
-              <span className="card-icon green"><GithubIcon /></span>
-              <div>
-                <h3>{t('contact.githubLabel')}</h3>
-                <a href={company.github} target="_blank" rel="noopener noreferrer" dir="ltr">{company.github.replace('https://', '')}</a>
               </div>
             </li>
             <li>

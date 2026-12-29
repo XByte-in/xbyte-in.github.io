@@ -74,7 +74,8 @@ missed once.
 - **This repository is public.** Never commit a password, key, token or private file. The game's repository is
   private because it holds the signing key: copy only pictures and text from it, never anything from `signing/`
   or any `keystore` file.
-- **Personal details.** The contact email, GitHub and LinkedIn links are public by the owner's choice. Do not add
+- **Personal details.** The contact email and LinkedIn link are public by the owner's choice. The owner
+  had the link to the GitHub account taken off the site (29 December 2026): do not put it back. Do not add
   a phone number, a postal address or anything else personal unless the owner gives it for that purpose.
 
 ## When the game changes

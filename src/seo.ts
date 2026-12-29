@@ -57,7 +57,7 @@ function structuredData(locale: string, t: Translate): object[] {
     url: `${company.siteUrl}/`,
     logo: `${company.siteUrl}/images/logo.png`,
     email: company.email,
-    sameAs: [company.github, company.linkedin],
+    sameAs: [company.linkedin],
   }
   const site = {
     '@type': 'WebSite',

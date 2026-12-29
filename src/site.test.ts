@@ -158,6 +158,11 @@ describe('what search engines read', () => {
     }
   })
 
+  it('has no link to the GitHub account, at the owner’s request', () => {
+    expect(JSON.stringify(pageMeta('en', 'home', t('en')))).not.toContain('github.com')
+    for (const file of ['./config.ts', './components/Home.tsx', './seo.ts']) expect(read(file), file).not.toContain('github.com/')
+  })
+
   it('keeps the "not found" page out of the index', () => {
     expect(pageMeta('en', 'notFound', t('en'))).toMatchObject({ canonical: null, alternates: [] })
   })

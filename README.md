@@ -160,7 +160,7 @@ opens in a new tab. Phones use `mailto:` alone (`src/email.ts`).
 
 | What | Where |
 |---|---|
-| Company name, contact email, GitHub and LinkedIn links | `src/config.ts`. The email is also written in both legal pages, in all 18 languages |
+| Company name, contact email, LinkedIn link | `src/config.ts`. The email is also written in both legal pages, in all 18 languages |
 | Page text | `src/locales/<code>.json`: one flat file per language, same keys as `en.json` |
 | Privacy policy, terms of use | `src/content/legal/<code>/privacy.md` and `terms.md` |
 | Games, their modes, features and store link | `src/data/games.ts` |
