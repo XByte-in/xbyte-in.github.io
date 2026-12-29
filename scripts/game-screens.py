@@ -8,7 +8,7 @@ The pictures come from the game's own captures, which its screenshot tool writes
     python3 scripts/game-screens.py <path to the Block-UnBlock project>
 
 Run both again after a visual change to the game. Like the store set (the game's scripts/store-screenshots.py), the
-170 px "Ad" strip is cropped off the top of each capture.
+empty 170 px strip at the bottom of each capture is cropped off.
 """
 import shutil
 import sys
@@ -27,7 +27,7 @@ SCREENS = {
     'light': {'01_home': 'L0_home', '02_block': 'L2_block', '03_unblock': 'L3_unblock',
               '04_block_unblock': 'L5_hybrid', '06_solved': 'L4_unblock_win'},
 }
-AD_STRIP = 170
+EMPTY_STRIP = 170
 
 if out.exists():
     shutil.rmtree(out)
@@ -40,6 +40,6 @@ for language in LANGUAGES:
             image = Image.open(captures / language / f'{capture}.png').convert('RGB')
             if image.size != (1080, 1920):
                 raise SystemExit(f'{language}/{capture}.png is {image.size}, expected 1080 x 1920')
-            image.crop((0, AD_STRIP, 1080, 1920)).resize((540, 875), Image.LANCZOS).save(folder / f'{name}.webp', quality=78, method=6)
+            image.crop((0, 0, 1080, 1920 - EMPTY_STRIP)).resize((540, 875), Image.LANCZOS).save(folder / f'{name}.webp', quality=78, method=6)
             count += 1
 print(f'wrote {count} screenshots for {len(LANGUAGES)} languages')

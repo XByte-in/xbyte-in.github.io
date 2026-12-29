@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-*Publicada pela XByte · Em vigor a partir de 19 de dezembro de 2026*
+*Publicada pela XByte · Em vigor a partir de 29 de dezembro de 2026*
 
 Esta política explica quais informações são tratadas quando você joga Block Unblock (o "jogo") no Android ou visita o site da XByte (xbyte-in.github.io), e quais são as suas opções.
 
@@ -8,7 +8,7 @@ Esta política explica quais informações são tratadas quando você joga Block
 
 - O jogo não tem contas e não coletamos seu nome, endereço de e-mail, contatos, fotos nem localização precisa.
 - Seu progresso e suas configurações ficam armazenados no seu aparelho. Se você usa o backup do Android, seu celular também mantém uma cópia na sua própria Conta do Google; nós nunca a recebemos.
-- O jogo exibe anúncios do Google AdMob. O Google coleta alguns dados do aparelho para veicular e medir esses anúncios.
+- O jogo não exibe anúncios e não contém software de publicidade nem de análise.
 - Este site não usa cookies, ferramentas de análise nem anúncios.
 
 ## Informações armazenadas no seu aparelho
@@ -26,24 +26,7 @@ Seu recorde, níveis atuais, estrelas, figurinhas, sequência diária, meta sema
 
 ## Publicidade
 
-O jogo usa o Google AdMob (SDK dos anúncios para dispositivos móveis do Google) para exibir anúncios, e a User Messaging Platform do Google para solicitar o consentimento quando a lei exige. Esses serviços, operados pelo Google, podem coletar e tratar:
-
-| Dado | Usado para |
-| --- | --- |
-| ID de publicidade | Exibir e limitar anúncios, anúncios personalizados quando permitido, medir o desempenho dos anúncios |
-| Endereço IP e localização aproximada derivada dele | Escolher anúncios relevantes, prevenção de fraudes, cumprimento de obrigações legais |
-| Informações do aparelho e do app (modelo, sistema operacional, idioma, versão do app) | Veicular anúncios no formato correto, diagnósticos |
-| Interações com anúncios (visualizações, toques) e dados de desempenho | Medição, prevenção de fraudes |
-| Suas escolhas de consentimento | Lembrar e respeitar suas escolhas |
-
-Esses dados são coletados pelo Google, não por nós, e são tratados de acordo com as políticas do próprio Google: [Política de Privacidade do Google](https://policies.google.com/privacy) e [Como o Google usa informações de apps que usam os serviços dele](https://policies.google.com/technologies/partner-sites).
-
-## Suas opções
-
-- **Consentimento (EEE, Reino Unido, Suíça):** seu consentimento é solicitado antes da exibição de anúncios personalizados. Você pode recusar; nesse caso, poderá ver anúncios não personalizados. Você pode mudar sua escolha a qualquer momento no jogo, em Configurações → Opções de privacidade.
-- **Direitos de privacidade dos estados dos EUA:** quando aplicável, você recebe a opção de recusar a venda ou o compartilhamento dos seus dados para fins de publicidade.
-- **ID de publicidade:** você pode redefinir ou excluir seu ID de publicidade no Android, em Configurações → Privacidade → Anúncios (o texto varia conforme o aparelho).
-- **Anúncios personalizados do Google:** gerencie-os em [adssettings.google.com](https://adssettings.google.com).
+Atualmente, o jogo não exibe anúncios e não contém software de publicidade; portanto, nenhum dado é coletado para fins publicitários. Se uma versão futura exibir anúncios, esta política será atualizada antes para explicar quais dados eles usam e quais são as suas opções.
 
 ## Este site
 
@@ -55,11 +38,11 @@ O jogo é destinado ao público geral e não é direcionado a crianças com meno
 
 ## Retenção e exclusão de dados
 
-Não mantemos nenhum dado pessoal sobre você em nossos próprios servidores. Os dados armazenados no seu aparelho são excluídos quando você limpa os dados do app ou desinstala o jogo. Uma cópia no backup do Android do seu celular, se você o usa, é gerenciada na sua Conta do Google. Para os dados mantidos pelo Google, consulte as políticas do Google indicadas nos links acima.
+Não mantemos nenhum dado pessoal sobre você em nossos próprios servidores. Os dados armazenados no seu aparelho são excluídos quando você limpa os dados do app ou desinstala o jogo. Uma cópia no backup do Android do seu celular, se você o usa, é gerenciada na sua Conta do Google.
 
 ## Segurança
 
-Os dados do jogo permanecem no armazenamento privado do app no seu aparelho e, se você o usa, no backup do Android do seu celular, que o Google criptografa. A comunicação com os serviços de anúncios do Google é criptografada em trânsito.
+Os dados do jogo permanecem no armazenamento privado do app no seu aparelho e, se você o usa, no backup do Android do seu celular, que o Google criptografa.
 
 ## Alterações nesta política
 

@@ -1,6 +1,6 @@
 # Gebruiksvoorwaarden
 
-*Uitgegeven door XByte · Geldig vanaf 19 december 2026*
+*Uitgegeven door XByte · Geldig vanaf 29 december 2026*
 
 Deze voorwaarden zijn van toepassing op de website van XByte (xbyte-in.github.io) en op de games en apps die XByte uitgeeft, waaronder Block Unblock (samen de "diensten"). Door de diensten te installeren of te gebruiken gaat u akkoord met deze voorwaarden. Als u niet akkoord gaat, gebruik de diensten dan niet.
 
@@ -12,7 +12,7 @@ Deze voorwaarden zijn van toepassing op de website van XByte (xbyte-in.github.io
 
 ## Advertenties
 
-Onze games tonen advertenties die door Google AdMob worden geleverd. Sommige advertenties zijn optioneel: u kiest ervoor ze te bekijken in ruil voor iets in de game, zoals een hint. Hoe advertenties gegevens gebruiken, wordt uitgelegd in ons [Privacybeleid](/privacy/).
+Onze games tonen momenteel geen advertenties. Hoe onze games met gegevens omgaan, wordt uitgelegd in ons [Privacybeleid](/privacy/).
 
 ## Uw voortgang
 
@@ -21,7 +21,7 @@ Onze games hebben geen accounts. Uw voortgang wordt opgeslagen op uw apparaat en
 ## Wat u niet mag doen
 
 - De diensten kopiëren, wijzigen, doorverkopen of verder verspreiden, of er reverse engineering op toepassen, behalve waar de wet dat uitdrukkelijk toestaat.
-- De diensten of de advertenties die erin worden getoond verstoren, onder meer door geautomatiseerde hulpmiddelen te gebruiken om advertentieweergaven of tikken op advertenties te genereren.
+- De diensten verstoren.
 - De diensten gebruiken op een manier die in strijd is met de wet of met de rechten van anderen.
 - Auteursrecht-, merk- of andere vermeldingen verwijderen of verbergen.
 
@@ -31,7 +31,7 @@ De diensten, inclusief hun code, ontwerp, afbeeldingen, geluiden, tekst en de na
 
 ## Diensten van derden
 
-Onze games worden verspreid via Google Play en tonen advertenties via Google AdMob. Op uw gebruik van die diensten zijn ook hun eigen voorwaarden en beleid van toepassing. Wij zijn niet verantwoordelijk voor diensten van derden of voor de inhoud van de advertenties die zij tonen.
+Onze games worden verspreid via Google Play. Op uw gebruik van Google Play zijn ook de eigen voorwaarden en het eigen beleid van Google Play van toepassing. Wij zijn niet verantwoordelijk voor diensten van derden.
 
 ## Updates en beschikbaarheid
 

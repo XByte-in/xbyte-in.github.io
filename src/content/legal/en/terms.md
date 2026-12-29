@@ -1,6 +1,6 @@
 # Terms of Use
 
-*Published by XByte · Effective 19 December 2026*
+*Published by XByte · Effective 29 December 2026*
 
 These terms apply to the XByte website (xbyte-in.github.io) and to the games and apps published by XByte, including Block Unblock (together, the "services"). By installing or using the services you agree to these terms. If you do not agree, please do not use them.
 
@@ -12,7 +12,7 @@ These terms apply to the XByte website (xbyte-in.github.io) and to the games and
 
 ## Ads
 
-Our games show ads provided by Google AdMob. Some ads are optional: you choose to watch them in return for something in the game, such as a hint. How ads use data is explained in our [Privacy Policy](/privacy/).
+Our games currently show no ads. How our games handle data is explained in our [Privacy Policy](/privacy/).
 
 ## Your progress
 
@@ -21,7 +21,7 @@ Our games have no accounts. Your progress is saved on your device and, if you us
 ## What you must not do
 
 - Copy, modify, resell or redistribute the services, or reverse engineer them, except where the law expressly allows it.
-- Interfere with the services or with the ads shown in them, including by using automated tools to generate ad views or taps.
+- Interfere with the services.
 - Use the services in any way that breaks the law or the rights of others.
 - Remove or hide any copyright, trademark or other notices.
 
@@ -31,7 +31,7 @@ The services, including their code, design, graphics, sounds, text and the XByte
 
 ## Third-party services
 
-Our games are distributed through Google Play and show ads through Google AdMob. Your use of those services is also subject to their own terms and policies. We are not responsible for third-party services or for the content of the ads they show.
+Our games are distributed through Google Play. Your use of Google Play is also subject to its own terms and policies. We are not responsible for third-party services.
 
 ## Updates and availability
 

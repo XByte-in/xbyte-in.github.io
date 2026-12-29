@@ -1,6 +1,6 @@
 # Warunki korzystania
 
-*Wydawca: XByte · Obowiązuje od 19 grudnia 2026 r.*
+*Wydawca: XByte · Obowiązuje od 29 grudnia 2026 r.*
 
 Niniejsze warunki dotyczą strony internetowej XByte (xbyte-in.github.io) oraz gier i aplikacji wydawanych przez XByte, w tym Block Unblock (łącznie „usługi”). Instalując usługi lub korzystając z nich, akceptujesz te warunki. Jeśli ich nie akceptujesz, prosimy nie korzystać z usług.
 
@@ -12,7 +12,7 @@ Niniejsze warunki dotyczą strony internetowej XByte (xbyte-in.github.io) oraz g
 
 ## Reklamy
 
-Nasze gry wyświetlają reklamy dostarczane przez Google AdMob. Niektóre reklamy są opcjonalne: decydujesz się je obejrzeć w zamian za coś w grze, na przykład podpowiedź. To, w jaki sposób reklamy wykorzystują dane, wyjaśnia nasza [Polityka prywatności](/privacy/).
+Obecnie nasze gry nie wyświetlają reklam. To, jak nasze gry postępują z danymi, wyjaśnia nasza [Polityka prywatności](/privacy/).
 
 ## Twoje postępy
 
@@ -21,7 +21,7 @@ Nasze gry nie mają kont. Twoje postępy są zapisywane na Twoim urządzeniu ora
 ## Czego nie wolno robić
 
 - Kopiować, modyfikować, odsprzedawać ani rozpowszechniać usług, ani poddawać ich inżynierii wstecznej, chyba że prawo wyraźnie na to zezwala.
-- Zakłócać działania usług lub wyświetlanych w nich reklam, w tym przez używanie zautomatyzowanych narzędzi do generowania wyświetleń reklam lub dotknięć reklam.
+- Zakłócać działania usług.
 - Korzystać z usług w sposób naruszający prawo lub prawa innych osób.
 - Usuwać ani ukrywać informacji o prawach autorskich, znakach towarowych lub innych oznaczeń.
 
@@ -31,7 +31,7 @@ Usługi, w tym ich kod, projekt, grafika, dźwięki, teksty oraz nazwy i logo XB
 
 ## Usługi innych firm
 
-Nasze gry są rozpowszechniane przez Google Play i wyświetlają reklamy za pośrednictwem Google AdMob. Korzystanie z tych usług podlega również ich własnym warunkom i zasadom. Nie odpowiadamy za usługi innych firm ani za treść wyświetlanych przez nie reklam.
+Nasze gry są rozpowszechniane przez Google Play. Korzystanie z Google Play podlega również jego własnym warunkom i zasadom. Nie odpowiadamy za usługi innych firm.
 
 ## Aktualizacje i dostępność
 

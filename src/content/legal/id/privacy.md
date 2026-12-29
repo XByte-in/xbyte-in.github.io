@@ -1,6 +1,6 @@
 # Kebijakan Privasi
 
-*Diterbitkan oleh XByte · Berlaku sejak 19 Desember 2026*
+*Diterbitkan oleh XByte · Berlaku sejak 29 Desember 2026*
 
 Kebijakan ini menjelaskan informasi apa saja yang ditangani saat Anda memainkan Block Unblock ("game") di Android atau mengunjungi situs web XByte (xbyte-in.github.io), serta pilihan yang Anda miliki.
 
@@ -8,7 +8,7 @@ Kebijakan ini menjelaskan informasi apa saja yang ditangani saat Anda memainkan 
 
 - Game ini tidak memiliki akun dan kami tidak mengumpulkan nama, alamat email, kontak, foto, atau lokasi akurat Anda.
 - Kemajuan dan pengaturan Anda disimpan di perangkat Anda. Jika Anda menggunakan pencadangan Android, ponsel Anda juga menyimpan salinannya di Akun Google Anda sendiri; kami tidak pernah menerimanya.
-- Game ini menampilkan iklan dari Google AdMob. Google mengumpulkan sebagian data perangkat untuk menayangkan dan mengukur iklan tersebut.
+- Game ini tidak menampilkan iklan dan tidak berisi perangkat lunak iklan atau analitik.
 - Situs web ini tidak menggunakan cookie, analitik, maupun iklan.
 
 ## Informasi yang disimpan di perangkat Anda
@@ -26,24 +26,7 @@ Skor terbaik, level saat ini, bintang, stiker, beruntun harian, target mingguan,
 
 ## Iklan
 
-Game ini menggunakan Google AdMob (Google Mobile Ads SDK) untuk menampilkan iklan, dan User Messaging Platform dari Google untuk meminta persetujuan apabila diwajibkan oleh hukum. Layanan ini, yang dioperasikan oleh Google, dapat mengumpulkan dan memproses:
-
-| Data | Digunakan untuk |
-| --- | --- |
-| ID iklan | Menampilkan dan membatasi iklan, iklan yang dipersonalisasi apabila diizinkan, mengukur kinerja iklan |
-| Alamat IP dan perkiraan lokasi yang diperoleh darinya | Memilih iklan yang relevan, pencegahan penipuan, kepatuhan hukum |
-| Informasi perangkat dan aplikasi (model, sistem operasi, bahasa, versi aplikasi) | Menayangkan iklan dalam format yang tepat, diagnostik |
-| Interaksi iklan (tayangan, ketukan) dan data kinerja | Pengukuran, pencegahan penipuan |
-| Pilihan persetujuan Anda | Mengingat dan menghormati pilihan Anda |
-
-Data ini dikumpulkan oleh Google, bukan oleh kami, dan ditangani berdasarkan kebijakan Google sendiri: [Kebijakan Privasi Google](https://policies.google.com/privacy) dan [Cara Google menggunakan informasi dari aplikasi yang menggunakan layanannya](https://policies.google.com/technologies/partner-sites).
-
-## Pilihan Anda
-
-- **Persetujuan (EEA, Inggris Raya, Swiss):** Anda dimintai persetujuan sebelum iklan yang dipersonalisasi ditampilkan. Anda dapat menolak; dalam hal itu Anda mungkin melihat iklan yang tidak dipersonalisasi. Anda dapat mengubah pilihan Anda kapan saja di dalam game melalui Pengaturan → Opsi privasi.
-- **Hak privasi negara bagian AS:** apabila berlaku, Anda diberi pilihan untuk menolak penjualan atau pembagian data Anda untuk keperluan iklan.
-- **ID iklan:** Anda dapat mereset atau menghapus ID iklan Anda di Setelan Android → Privasi → Iklan (istilahnya berbeda-beda tergantung perangkat).
-- **Iklan yang dipersonalisasi dari Google:** kelola di [adssettings.google.com](https://adssettings.google.com).
+Saat ini game tidak menampilkan iklan dan tidak berisi perangkat lunak iklan, sehingga tidak ada data yang dikumpulkan untuk keperluan iklan. Jika versi berikutnya menampilkan iklan, kebijakan ini akan diperbarui terlebih dahulu untuk menjelaskan data apa yang digunakan iklan dan pilihan yang Anda miliki.
 
 ## Situs web ini
 
@@ -55,11 +38,11 @@ Game ini ditujukan untuk khalayak umum dan tidak ditujukan kepada anak-anak di b
 
 ## Penyimpanan dan penghapusan data
 
-Kami tidak menyimpan data pribadi apa pun tentang Anda di server kami sendiri. Data yang disimpan di perangkat Anda dihapus saat Anda menghapus data aplikasi atau menghapus instalan game. Salinan dalam cadangan Android di ponsel Anda, jika Anda menggunakannya, dikelola di Akun Google Anda. Untuk data yang disimpan oleh Google, lihat kebijakan Google yang tautannya tercantum di atas.
+Kami tidak menyimpan data pribadi apa pun tentang Anda di server kami sendiri. Data yang disimpan di perangkat Anda dihapus saat Anda menghapus data aplikasi atau menghapus instalan game. Salinan dalam cadangan Android di ponsel Anda, jika Anda menggunakannya, dikelola di Akun Google Anda.
 
 ## Keamanan
 
-Data game tetap berada di penyimpanan pribadi aplikasi di perangkat Anda dan, jika Anda menggunakannya, dalam cadangan Android di ponsel Anda, yang dienkripsi oleh Google. Komunikasi dengan layanan iklan Google dienkripsi selama pengiriman.
+Data game tetap berada di penyimpanan pribadi aplikasi di perangkat Anda dan, jika Anda menggunakannya, dalam cadangan Android di ponsel Anda, yang dienkripsi oleh Google.
 
 ## Perubahan pada kebijakan ini
 

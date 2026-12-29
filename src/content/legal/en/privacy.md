@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Published by XByte · Effective 19 December 2026*
+*Published by XByte · Effective 29 December 2026*
 
 This policy explains what information is handled when you play Block Unblock (the "game") on Android or visit the XByte website (xbyte-in.github.io), and the choices you have.
 
@@ -8,7 +8,7 @@ This policy explains what information is handled when you play Block Unblock (th
 
 - The game has no accounts and we do not collect your name, email address, contacts, photos or precise location.
 - Your progress and settings are stored on your device. If you use Android's backup, your phone also keeps a copy in your own Google account; we never receive it.
-- The game shows ads from Google AdMob. Google collects some device data to deliver and measure those ads.
+- The game shows no ads and contains no advertising or analytics software.
 - This website uses no cookies, no analytics and no ads.
 
 ## Information stored on your device
@@ -26,24 +26,7 @@ Your best score, current levels, stars, stickers, daily streak, weekly goal and 
 
 ## Advertising
 
-The game uses Google AdMob (Google Mobile Ads SDK) to show ads, and Google's User Messaging Platform to ask for consent where the law requires it. These services, operated by Google, may collect and process:
-
-| Data | Used for |
-| --- | --- |
-| Advertising ID | Showing and limiting ads, personalised ads where permitted, measuring ad performance |
-| IP address and approximate location derived from it | Choosing relevant ads, fraud prevention, legal compliance |
-| Device and app information (model, operating system, language, app version) | Delivering ads in the right format, diagnostics |
-| Ad interactions (views, taps) and performance data | Measurement, fraud prevention |
-| Your consent choices | Remembering and honouring your choices |
-
-This data is collected by Google, not by us, and is handled under Google's own policies: [Google Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
-
-## Your choices
-
-- **Consent (EEA, UK, Switzerland):** you are asked for consent before personalised ads are shown. You can decline; you may then see non-personalised ads. You can change your choice at any time in the game under Settings → Privacy options.
-- **US state privacy rights:** where applicable, you are offered a choice to opt out of the sale or sharing of your data for advertising.
-- **Advertising ID:** you can reset or delete your advertising ID in Android Settings → Privacy → Ads (the wording varies by device).
-- **Personalised ads from Google:** manage them at [adssettings.google.com](https://adssettings.google.com).
+The game currently shows no ads and contains no advertising software, so no data is collected for advertising. If a later version shows ads, this policy will be updated first to explain what data they use and what choices you have.
 
 ## This website
 
@@ -55,11 +38,11 @@ The game is intended for a general audience and is not directed at children unde
 
 ## Data retention and deletion
 
-We do not hold any personal data about you on our own servers. Data stored on your device is deleted when you clear the app's data or uninstall the game. A copy in your phone's Android backup, if you use it, is managed in your Google account. For data held by Google, see Google's policies linked above.
+We do not hold any personal data about you on our own servers. Data stored on your device is deleted when you clear the app's data or uninstall the game. A copy in your phone's Android backup, if you use it, is managed in your Google account.
 
 ## Security
 
-Game data stays in the app's private storage on your device and, if you use it, in your phone's Android backup, which Google encrypts. Communication with Google's ad services is encrypted in transit.
+Game data stays in the app's private storage on your device and, if you use it, in your phone's Android backup, which Google encrypts.
 
 ## Changes to this policy
 

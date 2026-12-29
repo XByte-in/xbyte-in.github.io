@@ -1,6 +1,6 @@
 # Privacybeleid
 
-*Uitgegeven door XByte · Geldig vanaf 19 december 2026*
+*Uitgegeven door XByte · Geldig vanaf 29 december 2026*
 
 Dit beleid legt uit welke informatie wordt verwerkt wanneer u Block Unblock (de "game") op Android speelt of de website van XByte (xbyte-in.github.io) bezoekt, en welke keuzes u hebt.
 
@@ -8,7 +8,7 @@ Dit beleid legt uit welke informatie wordt verwerkt wanneer u Block Unblock (de 
 
 - De game heeft geen accounts en wij verzamelen niet uw naam, e-mailadres, contacten, foto's of exacte locatie.
 - Uw voortgang en instellingen worden op uw apparaat opgeslagen. Als u de back-up van Android gebruikt, bewaart uw telefoon ook een kopie in uw eigen Google-account; wij ontvangen die nooit.
-- De game toont advertenties van Google AdMob. Google verzamelt enkele apparaatgegevens om die advertenties te leveren en te meten.
+- De game toont geen advertenties en bevat geen advertentie- of analysesoftware.
 - Deze website gebruikt geen cookies, geen analytics en geen advertenties.
 
 ## Informatie die op uw apparaat wordt opgeslagen
@@ -26,24 +26,7 @@ Uw beste score, huidige levels, sterren, stickers, dagelijkse reeks, weekdoel en
 
 ## Advertenties
 
-De game gebruikt Google AdMob (Google Mobile Ads SDK) om advertenties te tonen, en het User Messaging Platform van Google om toestemming te vragen waar de wet dat vereist. Deze diensten, die door Google worden beheerd, kunnen het volgende verzamelen en verwerken:
-
-| Gegevens | Gebruikt voor |
-| --- | --- |
-| Advertentie-ID | Advertenties tonen en beperken, gepersonaliseerde advertenties waar toegestaan, advertentieprestaties meten |
-| IP-adres en de daarvan afgeleide locatie bij benadering | Relevante advertenties kiezen, fraudepreventie, naleving van wettelijke verplichtingen |
-| Apparaat- en app-informatie (model, besturingssysteem, taal, app-versie) | Advertenties in het juiste formaat leveren, diagnose |
-| Interacties met advertenties (weergaven, tikken) en prestatiegegevens | Meting, fraudepreventie |
-| Uw toestemmingskeuzes | Uw keuzes onthouden en respecteren |
-
-Deze gegevens worden door Google verzameld, niet door ons, en worden verwerkt volgens het eigen beleid van Google: [Privacybeleid van Google](https://policies.google.com/privacy) en [Hoe Google informatie gebruikt van apps die zijn diensten gebruiken](https://policies.google.com/technologies/partner-sites).
-
-## Uw keuzes
-
-- **Toestemming (EER, VK, Zwitserland):** u wordt om toestemming gevraagd voordat gepersonaliseerde advertenties worden getoond. U kunt weigeren; u kunt dan niet-gepersonaliseerde advertenties zien. U kunt uw keuze op elk moment wijzigen in de game via Instellingen → Privacyopties.
-- **Privacyrechten in Amerikaanse staten:** waar van toepassing krijgt u de keuze om u af te melden voor de verkoop of het delen van uw gegevens voor advertentiedoeleinden.
-- **Advertentie-ID:** u kunt uw advertentie-ID resetten of verwijderen in de Android-instellingen via Privacy → Advertenties (de benaming verschilt per apparaat).
-- **Gepersonaliseerde advertenties van Google:** beheer ze op [adssettings.google.com](https://adssettings.google.com).
+De game toont momenteel geen advertenties en bevat geen advertentiesoftware, dus er worden geen gegevens verzameld voor advertenties. Als een latere versie advertenties toont, wordt dit beleid eerst bijgewerkt om uit te leggen welke gegevens daarvoor worden gebruikt en welke keuzes u hebt.
 
 ## Deze website
 
@@ -55,11 +38,11 @@ De game is bedoeld voor een algemeen publiek en is niet gericht op kinderen jong
 
 ## Bewaren en verwijderen van gegevens
 
-Wij bewaren geen persoonsgegevens over u op onze eigen servers. Gegevens die op uw apparaat zijn opgeslagen, worden verwijderd wanneer u de gegevens van de app wist of de game verwijdert. Een kopie in de Android-back-up van uw telefoon, als u die gebruikt, wordt in uw Google-account beheerd. Zie voor gegevens die door Google worden bewaard het hierboven gelinkte beleid van Google.
+Wij bewaren geen persoonsgegevens over u op onze eigen servers. Gegevens die op uw apparaat zijn opgeslagen, worden verwijderd wanneer u de gegevens van de app wist of de game verwijdert. Een kopie in de Android-back-up van uw telefoon, als u die gebruikt, wordt in uw Google-account beheerd.
 
 ## Beveiliging
 
-Gamegegevens blijven in de privéopslag van de app op uw apparaat en, als u die gebruikt, in de Android-back-up van uw telefoon, die door Google wordt versleuteld. De communicatie met de advertentiediensten van Google wordt tijdens het verzenden versleuteld.
+Gamegegevens blijven in de privéopslag van de app op uw apparaat en, als u die gebruikt, in de Android-back-up van uw telefoon, die door Google wordt versleuteld.
 
 ## Wijzigingen in dit beleid
 

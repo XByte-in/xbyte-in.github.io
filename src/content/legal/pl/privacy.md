@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Wydawca: XByte · Obowiązuje od 19 grudnia 2026 r.*
+*Wydawca: XByte · Obowiązuje od 29 grudnia 2026 r.*
 
 Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w Block Unblock („gra”) na Androidzie lub odwiedzasz stronę internetową XByte (xbyte-in.github.io), oraz jakie masz możliwości wyboru.
 
@@ -8,7 +8,7 @@ Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w Blo
 
 - Gra nie ma kont, a my nie zbieramy Twojego imienia i nazwiska, adresu e-mail, kontaktów, zdjęć ani dokładnej lokalizacji.
 - Twoje postępy i ustawienia są przechowywane na Twoim urządzeniu. Jeśli korzystasz z kopii zapasowej Androida, Twój telefon przechowuje także kopię na Twoim własnym koncie Google; my nigdy jej nie otrzymujemy.
-- Gra wyświetla reklamy Google AdMob. Google zbiera niektóre dane o urządzeniu, aby dostarczać te reklamy i mierzyć ich skuteczność.
+- Gra nie wyświetla reklam i nie zawiera oprogramowania reklamowego ani analitycznego.
 - Ta strona internetowa nie używa plików cookie, narzędzi analitycznych ani reklam.
 
 ## Informacje przechowywane na Twoim urządzeniu
@@ -26,24 +26,7 @@ Twój najlepszy wynik, bieżące poziomy, gwiazdki, naklejki, codzienna seria, c
 
 ## Reklamy
 
-Gra korzysta z Google AdMob (pakiet SDK do reklam mobilnych Google) do wyświetlania reklam oraz z platformy User Messaging Platform firmy Google, aby prosić o zgodę tam, gdzie wymaga tego prawo. Usługi te, obsługiwane przez Google, mogą zbierać i przetwarzać:
-
-| Dane | Cel wykorzystania |
-| --- | --- |
-| Identyfikator wyświetlania reklam | Wyświetlanie reklam i ograniczanie ich liczby, reklamy spersonalizowane tam, gdzie jest to dozwolone, pomiar skuteczności reklam |
-| Adres IP i ustalona na jego podstawie przybliżona lokalizacja | Dobór trafnych reklam, zapobieganie oszustwom, zgodność z przepisami prawa |
-| Informacje o urządzeniu i aplikacji (model, system operacyjny, język, wersja aplikacji) | Dostarczanie reklam we właściwym formacie, diagnostyka |
-| Interakcje z reklamami (wyświetlenia, dotknięcia) i dane o skuteczności | Pomiar, zapobieganie oszustwom |
-| Twoje wybory dotyczące zgody | Zapamiętywanie i respektowanie Twoich wyborów |
-
-Dane te zbiera Google, a nie my, i są one przetwarzane zgodnie z własnymi zasadami Google: [Polityka prywatności Google](https://policies.google.com/privacy) oraz [Jak Google wykorzystuje informacje z aplikacji korzystających z jego usług](https://policies.google.com/technologies/partner-sites).
-
-## Twoje wybory
-
-- **Zgoda (EOG, Wielka Brytania, Szwajcaria):** przed wyświetleniem reklam spersonalizowanych pojawi się prośba o Twoją zgodę. Możesz odmówić; wtedy mogą być Ci wyświetlane reklamy niespersonalizowane. Swój wybór możesz zmienić w dowolnej chwili w grze: Ustawienia → Opcje prywatności.
-- **Prawa do prywatności w stanach USA:** tam, gdzie ma to zastosowanie, otrzymujesz możliwość rezygnacji ze sprzedaży lub udostępniania Twoich danych do celów reklamowych.
-- **Identyfikator wyświetlania reklam:** możesz zresetować lub usunąć swój identyfikator wyświetlania reklam w ustawieniach Androida: Prywatność → Reklamy (nazwy mogą się różnić w zależności od urządzenia).
-- **Reklamy spersonalizowane od Google:** zarządzaj nimi na stronie [adssettings.google.com](https://adssettings.google.com).
+Obecnie gra nie wyświetla reklam i nie zawiera oprogramowania reklamowego, więc żadne dane nie są zbierane w celach reklamowych. Jeśli późniejsza wersja będzie wyświetlać reklamy, najpierw zaktualizujemy tę politykę, aby wyjaśnić, jakie dane są w nich wykorzystywane i jakie masz możliwości wyboru.
 
 ## Ta strona internetowa
 
@@ -55,11 +38,11 @@ Gra jest przeznaczona dla ogółu odbiorców i nie jest skierowana do dzieci pon
 
 ## Przechowywanie i usuwanie danych
 
-Nie przechowujemy żadnych danych osobowych na Twój temat na własnych serwerach. Dane zapisane na Twoim urządzeniu są usuwane, gdy wyczyścisz dane aplikacji lub odinstalujesz grę. Kopią w kopii zapasowej Androida na Twoim telefonie, jeśli z niej korzystasz, zarządza się na Twoim koncie Google. Informacje o danych przechowywanych przez Google znajdziesz w zasadach Google, do których linki podano powyżej.
+Nie przechowujemy żadnych danych osobowych na Twój temat na własnych serwerach. Dane zapisane na Twoim urządzeniu są usuwane, gdy wyczyścisz dane aplikacji lub odinstalujesz grę. Kopią w kopii zapasowej Androida na Twoim telefonie, jeśli z niej korzystasz, zarządza się na Twoim koncie Google.
 
 ## Bezpieczeństwo
 
-Dane gry pozostają w prywatnej pamięci aplikacji na Twoim urządzeniu oraz, jeśli z niej korzystasz, w kopii zapasowej Androida na Twoim telefonie, którą Google szyfruje. Komunikacja z usługami reklamowymi Google jest szyfrowana podczas przesyłania.
+Dane gry pozostają w prywatnej pamięci aplikacji na Twoim urządzeniu oraz, jeśli z niej korzystasz, w kopii zapasowej Androida na Twoim telefonie, którą Google szyfruje.
 
 ## Zmiany w tej polityce
 

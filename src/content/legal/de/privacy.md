@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-*Veröffentlicht von XByte · Gültig ab 19. Dezember 2026*
+*Veröffentlicht von XByte · Gültig ab 29. Dezember 2026*
 
 Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie Block Unblock (das „Spiel“) auf Android spielen oder die XByte-Website (xbyte-in.github.io) besuchen, und welche Wahlmöglichkeiten Sie haben.
 
@@ -8,7 +8,7 @@ Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie B
 
 - Das Spiel hat keine Konten, und wir erfassen weder Ihren Namen noch Ihre E-Mail-Adresse, Ihre Kontakte, Ihre Fotos oder Ihren genauen Standort.
 - Ihr Fortschritt und Ihre Einstellungen werden auf Ihrem Gerät gespeichert. Wenn Sie die Android-Sicherung verwenden, bewahrt Ihr Handy zusätzlich eine Kopie in Ihrem eigenen Google-Konto auf; wir erhalten sie nie.
-- Das Spiel zeigt Werbung von Google AdMob. Google erfasst einige Gerätedaten, um diese Werbung auszuliefern und zu messen.
+- Das Spiel zeigt keine Werbung und enthält keine Werbe- oder Analysesoftware.
 - Diese Website verwendet keine Cookies, keine Analysedienste und keine Werbung.
 
 ## Auf Ihrem Gerät gespeicherte Informationen
@@ -26,24 +26,7 @@ Ihr Highscore, Ihre aktuellen Level, Sterne, Sticker, Ihre tägliche Serie, Ihr 
 
 ## Werbung
 
-Das Spiel verwendet Google AdMob (Google Mobile Ads SDK), um Werbung anzuzeigen, und die User Messaging Platform von Google, um dort, wo das Gesetz es verlangt, Ihre Einwilligung einzuholen. Diese von Google betriebenen Dienste können Folgendes erfassen und verarbeiten:
-
-| Daten | Verwendet für |
-| --- | --- |
-| Werbe-ID | Anzeigen und Begrenzen von Werbung, personalisierte Werbung, wo zulässig, Messung der Werbeleistung |
-| IP-Adresse und daraus abgeleiteter ungefährer Standort | Auswahl relevanter Werbung, Betrugsprävention, Einhaltung gesetzlicher Vorschriften |
-| Geräte- und App-Informationen (Modell, Betriebssystem, Sprache, App-Version) | Auslieferung von Werbung im richtigen Format, Diagnose |
-| Interaktionen mit Werbung (Aufrufe, Tippen) und Leistungsdaten | Messung, Betrugsprävention |
-| Ihre Einwilligungsentscheidungen | Speichern und Beachten Ihrer Entscheidungen |
-
-Diese Daten werden von Google erfasst, nicht von uns, und unterliegen den eigenen Richtlinien von Google: [Datenschutzerklärung von Google](https://policies.google.com/privacy) und [So verwendet Google Informationen von Apps, die seine Dienste nutzen](https://policies.google.com/technologies/partner-sites).
-
-## Ihre Wahlmöglichkeiten
-
-- **Einwilligung (EWR, Vereinigtes Königreich, Schweiz):** Sie werden um Ihre Einwilligung gebeten, bevor personalisierte Werbung angezeigt wird. Sie können ablehnen; dann sehen Sie möglicherweise nicht personalisierte Werbung. Sie können Ihre Entscheidung jederzeit im Spiel unter Einstellungen → Datenschutzoptionen ändern.
-- **Datenschutzrechte in US-Bundesstaaten:** Soweit anwendbar, wird Ihnen die Möglichkeit angeboten, dem Verkauf oder der Weitergabe Ihrer Daten zu Werbezwecken zu widersprechen.
-- **Werbe-ID:** Sie können Ihre Werbe-ID in den Android-Einstellungen unter Datenschutz → Werbung zurücksetzen oder löschen (die Bezeichnung variiert je nach Gerät).
-- **Personalisierte Werbung von Google:** Verwalten Sie sie unter [adssettings.google.com](https://adssettings.google.com).
+Das Spiel zeigt derzeit keine Werbung und enthält keine Werbesoftware; es werden daher keine Daten für Werbezwecke erfasst. Falls eine spätere Version Werbung zeigt, wird diese Erklärung vorher aktualisiert und beschreibt dann, welche Daten dafür verwendet werden und welche Wahlmöglichkeiten Sie haben.
 
 ## Diese Website
 
@@ -55,11 +38,11 @@ Das Spiel ist für ein allgemeines Publikum bestimmt und richtet sich nicht an K
 
 ## Speicherdauer und Löschung von Daten
 
-Wir speichern keine personenbezogenen Daten über Sie auf eigenen Servern. Auf Ihrem Gerät gespeicherte Daten werden gelöscht, wenn Sie die Daten der App löschen oder das Spiel deinstallieren. Eine Kopie in der Android-Sicherung Ihres Handys, sofern Sie diese verwenden, wird in Ihrem Google-Konto verwaltet. Informationen zu den bei Google gespeicherten Daten finden Sie in den oben verlinkten Richtlinien von Google.
+Wir speichern keine personenbezogenen Daten über Sie auf eigenen Servern. Auf Ihrem Gerät gespeicherte Daten werden gelöscht, wenn Sie die Daten der App löschen oder das Spiel deinstallieren. Eine Kopie in der Android-Sicherung Ihres Handys, sofern Sie diese verwenden, wird in Ihrem Google-Konto verwaltet.
 
 ## Sicherheit
 
-Die Spieldaten bleiben im privaten Speicher der App auf Ihrem Gerät und, sofern Sie diese verwenden, in der Android-Sicherung Ihres Handys, die Google verschlüsselt. Die Kommunikation mit den Werbediensten von Google wird bei der Übertragung verschlüsselt.
+Die Spieldaten bleiben im privaten Speicher der App auf Ihrem Gerät und, sofern Sie diese verwenden, in der Android-Sicherung Ihres Handys, die Google verschlüsselt.
 
 ## Änderungen dieser Erklärung
 

@@ -1,6 +1,6 @@
 # Termos de Uso
 
-*Publicados pela XByte · Em vigor a partir de 19 de dezembro de 2026*
+*Publicados pela XByte · Em vigor a partir de 29 de dezembro de 2026*
 
 Estes termos se aplicam ao site da XByte (xbyte-in.github.io) e aos jogos e apps publicados pela XByte, incluindo Block Unblock (em conjunto, os "serviços"). Ao instalar ou usar os serviços, você concorda com estes termos. Se não concordar, pedimos que não os use.
 
@@ -12,7 +12,7 @@ Estes termos se aplicam ao site da XByte (xbyte-in.github.io) e aos jogos e apps
 
 ## Anúncios
 
-Nossos jogos exibem anúncios fornecidos pelo Google AdMob. Alguns anúncios são opcionais: você escolhe assistir a eles em troca de algo no jogo, como uma dica. A forma como os anúncios usam dados é explicada em nossa [Política de Privacidade](/privacy/).
+Atualmente, nossos jogos não exibem anúncios. A forma como nossos jogos tratam os dados é explicada em nossa [Política de Privacidade](/privacy/).
 
 ## Seu progresso
 
@@ -21,7 +21,7 @@ Nossos jogos não têm contas. Seu progresso fica salvo no seu aparelho e, se vo
 ## O que você não deve fazer
 
 - Copiar, modificar, revender ou redistribuir os serviços, nem fazer engenharia reversa deles, exceto quando a lei permitir expressamente.
-- Interferir nos serviços ou nos anúncios exibidos neles, inclusive usando ferramentas automatizadas para gerar visualizações de anúncios ou toques neles.
+- Interferir nos serviços.
 - Usar os serviços de qualquer forma que viole a lei ou os direitos de terceiros.
 - Remover ou ocultar qualquer aviso de direitos autorais, de marca ou de outro tipo.
 
@@ -31,7 +31,7 @@ Os serviços, incluindo seu código, design, gráficos, sons, textos e os nomes 
 
 ## Serviços de terceiros
 
-Nossos jogos são distribuídos pelo Google Play e exibem anúncios pelo Google AdMob. O uso que você faz desses serviços também está sujeito aos termos e às políticas próprios deles. Não somos responsáveis pelos serviços de terceiros nem pelo conteúdo dos anúncios que eles exibem.
+Nossos jogos são distribuídos pelo Google Play. O uso que você faz do Google Play também está sujeito aos termos e às políticas próprios dele. Não somos responsáveis pelos serviços de terceiros.
 
 ## Atualizações e disponibilidade
 

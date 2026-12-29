@@ -1,6 +1,6 @@
 # Termini di utilizzo
 
-*Pubblicati da XByte · In vigore dal 19 dicembre 2026*
+*Pubblicati da XByte · In vigore dal 29 dicembre 2026*
 
 I presenti termini si applicano al sito web di XByte (xbyte-in.github.io) e ai giochi e alle app pubblicati da XByte, compreso Block Unblock (nel loro insieme, i "servizi"). Installando o utilizzando i servizi, l'utente accetta i presenti termini. Chi non li accetta è pregato di non utilizzare i servizi.
 
@@ -12,7 +12,7 @@ I presenti termini si applicano al sito web di XByte (xbyte-in.github.io) e ai g
 
 ## Annunci
 
-I nostri giochi mostrano annunci forniti da Google AdMob. Alcuni annunci sono facoltativi: l'utente sceglie di guardarli in cambio di qualcosa nel gioco, ad esempio un suggerimento. Il modo in cui gli annunci utilizzano i dati è spiegato nella nostra [Informativa sulla privacy](/privacy/).
+Attualmente i nostri giochi non mostrano annunci. Il modo in cui i nostri giochi trattano i dati è spiegato nella nostra [Informativa sulla privacy](/privacy/).
 
 ## I progressi dell'utente
 
@@ -21,7 +21,7 @@ I nostri giochi non prevedono account. I progressi dell'utente sono salvati sul 
 ## Che cosa l'utente non deve fare
 
 - Copiare, modificare, rivendere o ridistribuire i servizi, o sottoporli a reverse engineering, salvo nei casi in cui la legge lo consenta espressamente.
-- Interferire con i servizi o con gli annunci in essi mostrati, anche utilizzando strumenti automatizzati per generare visualizzazioni di annunci o tocchi su di essi.
+- Interferire con i servizi.
 - Utilizzare i servizi in qualsiasi modo che violi la legge o i diritti altrui.
 - Rimuovere o nascondere avvisi relativi a diritto d'autore, marchi o altri avvisi.
 
@@ -31,7 +31,7 @@ I servizi, compresi il codice, il design, la grafica, i suoni, i testi nonché i
 
 ## Servizi di terze parti
 
-I nostri giochi sono distribuiti tramite Google Play e mostrano annunci tramite Google AdMob. L'utilizzo di tali servizi da parte dell'utente è soggetto anche ai rispettivi termini e norme. Non siamo responsabili dei servizi di terze parti né del contenuto degli annunci che questi mostrano.
+I nostri giochi sono distribuiti tramite Google Play. L'utilizzo di Google Play da parte dell'utente è soggetto anche ai relativi termini e norme. Non siamo responsabili dei servizi di terze parti.
 
 ## Aggiornamenti e disponibilità
 

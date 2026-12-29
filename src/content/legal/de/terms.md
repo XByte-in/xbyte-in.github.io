@@ -1,6 +1,6 @@
 # Nutzungsbedingungen
 
-*Veröffentlicht von XByte · Gültig ab 19. Dezember 2026*
+*Veröffentlicht von XByte · Gültig ab 29. Dezember 2026*
 
 Diese Bedingungen gelten für die XByte-Website (xbyte-in.github.io) und für die von XByte veröffentlichten Spiele und Apps, einschließlich Block Unblock (zusammen die „Dienste“). Mit der Installation oder Nutzung der Dienste stimmen Sie diesen Bedingungen zu. Wenn Sie nicht zustimmen, nutzen Sie die Dienste bitte nicht.
 
@@ -12,7 +12,7 @@ Diese Bedingungen gelten für die XByte-Website (xbyte-in.github.io) und für di
 
 ## Werbung
 
-Unsere Spiele zeigen Werbung, die von Google AdMob bereitgestellt wird. Manche Werbung ist optional: Sie entscheiden sich, sie anzusehen, und erhalten dafür etwas im Spiel, zum Beispiel einen Tipp. Wie Werbung Daten verwendet, wird in unserer [Datenschutzerklärung](/privacy/) erläutert.
+Unsere Spiele zeigen derzeit keine Werbung. Wie unsere Spiele mit Daten umgehen, wird in unserer [Datenschutzerklärung](/privacy/) erläutert.
 
 ## Ihr Fortschritt
 
@@ -21,7 +21,7 @@ Unsere Spiele haben keine Konten. Ihr Fortschritt wird auf Ihrem Gerät gespeich
 ## Was Sie nicht tun dürfen
 
 - Die Dienste kopieren, verändern, weiterverkaufen oder weiterverbreiten oder sie zurückentwickeln (Reverse Engineering), außer soweit das Gesetz dies ausdrücklich erlaubt.
-- Die Dienste oder die darin gezeigte Werbung stören, auch durch den Einsatz automatisierter Werkzeuge, um Werbeaufrufe oder Tippaktionen auf Werbung zu erzeugen.
+- Die Dienste stören.
 - Die Dienste auf eine Weise nutzen, die gegen das Gesetz oder die Rechte anderer verstößt.
 - Urheberrechts-, Marken- oder sonstige Hinweise entfernen oder verbergen.
 
@@ -31,7 +31,7 @@ Die Dienste, einschließlich ihres Codes, ihres Designs, ihrer Grafiken, Töne u
 
 ## Dienste Dritter
 
-Unsere Spiele werden über Google Play vertrieben und zeigen Werbung über Google AdMob. Ihre Nutzung dieser Dienste unterliegt außerdem deren eigenen Bedingungen und Richtlinien. Wir sind nicht verantwortlich für Dienste Dritter oder für den Inhalt der Werbung, die sie zeigen.
+Unsere Spiele werden über Google Play vertrieben. Ihre Nutzung von Google Play unterliegt außerdem dessen eigenen Bedingungen und Richtlinien. Wir sind nicht verantwortlich für Dienste Dritter.
 
 ## Updates und Verfügbarkeit
 

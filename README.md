@@ -19,12 +19,12 @@ Things only the owner can do, or that need the owner's decision. Most important 
 | # | What | Why | How |
 |---|---|---|---|
 | 1 | In Google Search Console, check that the sitemap was read | The site was verified, the sitemap submitted and indexing of the home page requested on 19 December 2026. The sitemap showed "Couldn't fetch" at first, which is usual for a new site | <https://search.google.com/search-console> → Sitemaps: the status should become "Success" with 54 pages. If it has not after a day, remove it and submit `https://xbyte-in.github.io/sitemap.xml` again. Later, look at Pages for anything Google could not index |
-| 2 | When the Play Console account opens, create the app and fill in its forms | The US$25 registration was paid on 19 December 2026 and Google was still activating the account. Everything to enter is prepared | The game project's `golive.md`, Parts 3 to 6. Privacy policy address: `https://xbyte-in.github.io/privacy/`. Build to upload: version 1.0.15 or later (older builds open a privacy address that no longer exists). If the Console still shows the sign-up page 48 hours after payment, contact Google Play developer support with the transaction ID from <https://pay.google.com> → Activity |
+| 2 | When the Play Console account opens, create the app and fill in its forms | The US$25 registration was paid on 19 December 2026 and Google was still activating the account. Everything to enter is prepared | The game project's `golive.md`, Parts 3 to 6. Privacy policy address: `https://xbyte-in.github.io/privacy/`. Build to upload: version 1.0.17 or later (older builds contain the ads software, which the privacy policy no longer describes). If the Console still shows the sign-up page 48 hours after payment, contact Google Play developer support with the transaction ID from <https://pay.google.com> → Activity |
 | 3 | Have the terms of use read by someone with legal knowledge | They were drafted for this site, not reviewed. They state: free games, no in-app purchases, ages 13+, governed by the laws of India | `src/content/legal/en/terms.md` |
 | 4 | When Block Unblock is live on Google Play, switch on its store button | The card says "Coming soon on Google Play" until then | Set `published: true` in `src/data/games.ts` (or ask the agent) |
 | 5 | Check the tab icon and the "Send an email" button on your own computer | Neither can be tested without a visible browser | Tab icon: correct in light and dark browser theme. Button: opens your email app, or Gmail compose if no app opens |
 | 6 | Have the translations proofread, the legal pages first | All 17 translations were written without a native-speaker review | Page text: `src/locales/`. Legal pages: `src/content/legal/` |
-| 7 | In AdMob, check the consent message and the app-ads.txt status | Not part of this site, but the site serves `app-ads.txt` for it | AdMob → Privacy & messaging (message published), and Apps → app-ads.txt (status "Authorized") |
+| 7 | Only when ads return to the game: have the privacy policy and the terms of use updated first, then check the consent message and the app-ads.txt status in AdMob | Ads were removed from Block Unblock on 29 December 2026, and both legal pages now say there are none. The site keeps serving `app-ads.txt` for later | AdMob → Privacy & messaging (message published), and Apps → app-ads.txt (status "Authorized") |
 
 ## Good to have
 
@@ -77,7 +77,7 @@ If the workflow fails, the live site stays as it was. Read the failed step's log
 1. Open `https://play.google.com/store/apps/details?id=<package name>` and make sure the page loads.
 2. Set `published: true` for the game in `src/data/games.ts`, then publish as above.
 3. In Play Console, the store listing's website is `https://xbyte-in.github.io` and the privacy policy link works.
-4. In AdMob, link the app to its store page and wait for app-ads.txt to show "Authorized" (it can take a day).
+4. If the game shows ads: in AdMob, link the app to its store page and wait for app-ads.txt to show "Authorized" (it can take a day).
 
 ### Adding a new game to the site
 

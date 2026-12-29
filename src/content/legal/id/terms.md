@@ -1,6 +1,6 @@
 # Ketentuan Penggunaan
 
-*Diterbitkan oleh XByte · Berlaku sejak 19 Desember 2026*
+*Diterbitkan oleh XByte · Berlaku sejak 29 Desember 2026*
 
 Ketentuan ini berlaku untuk situs web XByte (xbyte-in.github.io) serta game dan aplikasi yang diterbitkan oleh XByte, termasuk Block Unblock (secara bersama-sama disebut "layanan"). Dengan memasang atau menggunakan layanan, Anda menyetujui ketentuan ini. Jika Anda tidak setuju, mohon jangan menggunakannya.
 
@@ -12,7 +12,7 @@ Ketentuan ini berlaku untuk situs web XByte (xbyte-in.github.io) serta game dan 
 
 ## Iklan
 
-Game kami menampilkan iklan yang disediakan oleh Google AdMob. Sebagian iklan bersifat opsional: Anda memilih untuk menontonnya dengan imbalan sesuatu di dalam game, misalnya petunjuk. Cara iklan menggunakan data dijelaskan dalam [Kebijakan Privasi](/privacy/) kami.
+Saat ini game kami tidak menampilkan iklan. Cara game kami menangani data dijelaskan dalam [Kebijakan Privasi](/privacy/) kami.
 
 ## Kemajuan Anda
 
@@ -21,7 +21,7 @@ Game kami tidak memiliki akun. Kemajuan Anda disimpan di perangkat Anda dan, jik
 ## Hal yang tidak boleh Anda lakukan
 
 - Menyalin, mengubah, menjual kembali, atau mendistribusikan ulang layanan, atau merekayasa baliknya, kecuali apabila hukum secara tegas mengizinkannya.
-- Mengganggu layanan atau iklan yang ditampilkan di dalamnya, termasuk dengan menggunakan alat otomatis untuk menghasilkan tayangan atau ketukan iklan.
+- Mengganggu layanan.
 - Menggunakan layanan dengan cara apa pun yang melanggar hukum atau hak pihak lain.
 - Menghapus atau menyembunyikan pemberitahuan hak cipta, merek dagang, atau pemberitahuan lainnya.
 
@@ -31,7 +31,7 @@ Layanan, termasuk kode, desain, grafis, suara, teks, serta nama dan logo XByte d
 
 ## Layanan pihak ketiga
 
-Game kami didistribusikan melalui Google Play dan menampilkan iklan melalui Google AdMob. Penggunaan Anda atas layanan tersebut juga tunduk pada ketentuan dan kebijakan mereka sendiri. Kami tidak bertanggung jawab atas layanan pihak ketiga atau atas isi iklan yang mereka tampilkan.
+Game kami didistribusikan melalui Google Play. Penggunaan Anda atas Google Play juga tunduk pada ketentuan dan kebijakannya sendiri. Kami tidak bertanggung jawab atas layanan pihak ketiga.
 
 ## Pembaruan dan ketersediaan
 

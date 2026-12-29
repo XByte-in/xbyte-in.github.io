@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*Yayıncı: XByte · Yürürlük tarihi: 19 Aralık 2026*
+*Yayıncı: XByte · Yürürlük tarihi: 29 Aralık 2026*
 
 Bu politika, Android'de Block Unblock'u ("oyun") oynadığınızda veya XByte web sitesini (xbyte-in.github.io) ziyaret ettiğinizde hangi bilgilerin işlendiğini ve hangi seçeneklere sahip olduğunuzu açıklar.
 
@@ -8,7 +8,7 @@ Bu politika, Android'de Block Unblock'u ("oyun") oynadığınızda veya XByte we
 
 - Oyunda hesap yoktur ve adınızı, e-posta adresinizi, kişilerinizi, fotoğraflarınızı veya kesin konumunuzu toplamayız.
 - İlerlemeniz ve ayarlarınız cihazınızda saklanır. Android'in yedekleme özelliğini kullanıyorsanız telefonunuz kendi Google Hesabınızda da bir kopya tutar; bu kopya bize hiçbir zaman ulaşmaz.
-- Oyun, Google AdMob reklamları gösterir. Google, bu reklamları sunmak ve ölçmek için bazı cihaz verilerini toplar.
+- Oyun reklam göstermez; reklam veya analiz yazılımı içermez.
 - Bu web sitesi çerez, analiz aracı veya reklam kullanmaz.
 
 ## Cihazınızda saklanan bilgiler
@@ -26,24 +26,7 @@ En yüksek skorunuz, mevcut seviyeleriniz, yıldızlarınız, çıkartmalarını
 
 ## Reklamlar
 
-Oyun, reklam göstermek için Google AdMob'u (Google Mobile Ads SDK), yasaların gerektirdiği yerlerde izin istemek için de Google'ın User Messaging Platform'unu kullanır. Google tarafından işletilen bu hizmetler aşağıdakileri toplayabilir ve işleyebilir:
-
-| Veri | Kullanım amacı |
-| --- | --- |
-| Reklam kimliği | Reklamları gösterme ve sınırlama, izin verilen yerlerde kişiselleştirilmiş reklamlar, reklam performansını ölçme |
-| IP adresi ve bundan çıkarılan yaklaşık konum | İlgili reklamları seçme, dolandırıcılığı önleme, yasal yükümlülüklere uyma |
-| Cihaz ve uygulama bilgileri (model, işletim sistemi, dil, uygulama sürümü) | Reklamları doğru biçimde sunma, tanılama |
-| Reklam etkileşimleri (görüntülemeler, dokunmalar) ve performans verileri | Ölçüm, dolandırıcılığı önleme |
-| İzin tercihleriniz | Tercihlerinizi hatırlama ve bunlara uyma |
-
-Bu veriler bizim tarafımızdan değil, Google tarafından toplanır ve Google'ın kendi politikaları kapsamında işlenir: [Google Gizlilik Politikası](https://policies.google.com/privacy) ve [Google, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullanır](https://policies.google.com/technologies/partner-sites).
-
-## Seçenekleriniz
-
-- **İzin (AEA, Birleşik Krallık, İsviçre):** kişiselleştirilmiş reklamlar gösterilmeden önce izniniz istenir. Reddedebilirsiniz; bu durumda kişiselleştirilmemiş reklamlar görebilirsiniz. Tercihinizi oyunda Ayarlar → Gizlilik seçenekleri bölümünden istediğiniz zaman değiştirebilirsiniz.
-- **ABD eyaletlerindeki gizlilik hakları:** geçerli olduğu yerlerde, verilerinizin reklam amacıyla satılmasını veya paylaşılmasını reddetme seçeneği sunulur.
-- **Reklam kimliği:** reklam kimliğinizi Android Ayarlar → Gizlilik → Reklamlar bölümünden sıfırlayabilir veya silebilirsiniz (ifadeler cihaza göre değişir).
-- **Google'ın kişiselleştirilmiş reklamları:** bunları [adssettings.google.com](https://adssettings.google.com) adresinden yönetebilirsiniz.
+Oyun şu anda reklam göstermez ve reklam yazılımı içermez; bu nedenle reklam amacıyla veri toplanmaz. Sonraki bir sürüm reklam gösterecek olursa, reklamların hangi verileri kullandığını ve hangi seçeneklere sahip olduğunuzu açıklamak için önce bu politika güncellenir.
 
 ## Bu web sitesi
 
@@ -55,11 +38,11 @@ Oyun genel bir kitleye yöneliktir ve 13 yaşın (veya ülkenizdeki eşdeğer as
 
 ## Verilerin saklanması ve silinmesi
 
-Kendi sunucularımızda sizinle ilgili hiçbir kişisel veri tutmayız. Cihazınızda saklanan veriler, uygulamanın verilerini temizlediğinizde veya oyunu kaldırdığınızda silinir. Kullanıyorsanız, telefonunuzun Android yedeğindeki kopya Google Hesabınızdan yönetilir. Google'ın tuttuğu veriler için yukarıda bağlantısı verilen Google politikalarına bakın.
+Kendi sunucularımızda sizinle ilgili hiçbir kişisel veri tutmayız. Cihazınızda saklanan veriler, uygulamanın verilerini temizlediğinizde veya oyunu kaldırdığınızda silinir. Kullanıyorsanız, telefonunuzun Android yedeğindeki kopya Google Hesabınızdan yönetilir.
 
 ## Güvenlik
 
-Oyun verileri, cihazınızda uygulamanın özel depolama alanında ve kullanıyorsanız telefonunuzun Google tarafından şifrelenen Android yedeğinde kalır. Google'ın reklam hizmetleriyle iletişim, aktarım sırasında şifrelenir.
+Oyun verileri, cihazınızda uygulamanın özel depolama alanında ve kullanıyorsanız telefonunuzun Google tarafından şifrelenen Android yedeğinde kalır.
 
 ## Bu politikadaki değişiklikler
 

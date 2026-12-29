@@ -1,6 +1,6 @@
 # Điều khoản sử dụng
 
-*Do XByte công bố · Có hiệu lực từ ngày 19 tháng 12 năm 2026*
+*Do XByte công bố · Có hiệu lực từ ngày 29 tháng 12 năm 2026*
 
 Các điều khoản này áp dụng cho trang web XByte (xbyte-in.github.io) và cho các trò chơi và ứng dụng do XByte phát hành, bao gồm Block Unblock (gọi chung là "dịch vụ"). Khi cài đặt hoặc sử dụng dịch vụ, bạn đồng ý với các điều khoản này. Nếu bạn không đồng ý, vui lòng không sử dụng dịch vụ.
 
@@ -12,7 +12,7 @@ Các điều khoản này áp dụng cho trang web XByte (xbyte-in.github.io) v�
 
 ## Quảng cáo
 
-Các trò chơi của chúng tôi hiển thị quảng cáo do Google AdMob cung cấp. Một số quảng cáo là tùy chọn: bạn chọn xem chúng để đổi lấy thứ gì đó trong trò chơi, chẳng hạn một gợi ý. Cách quảng cáo sử dụng dữ liệu được giải thích trong [Chính sách quyền riêng tư](/privacy/) của chúng tôi.
+Hiện tại các trò chơi của chúng tôi không hiển thị quảng cáo. Cách các trò chơi của chúng tôi xử lý dữ liệu được giải thích trong [Chính sách quyền riêng tư](/privacy/) của chúng tôi.
 
 ## Tiến độ của bạn
 
@@ -21,7 +21,7 @@ Các trò chơi của chúng tôi không có tài khoản. Tiến độ của b�
 ## Những việc bạn không được làm
 
 - Sao chép, sửa đổi, bán lại hoặc phân phối lại dịch vụ, hoặc dịch ngược dịch vụ, trừ trường hợp pháp luật cho phép một cách rõ ràng.
-- Can thiệp vào dịch vụ hoặc vào quảng cáo hiển thị trong dịch vụ, kể cả bằng cách dùng công cụ tự động để tạo lượt xem hoặc lượt nhấn quảng cáo.
+- Can thiệp vào dịch vụ.
 - Sử dụng dịch vụ theo bất kỳ cách nào vi phạm pháp luật hoặc quyền của người khác.
 - Gỡ bỏ hoặc che giấu bất kỳ thông báo nào về bản quyền, nhãn hiệu hoặc thông báo khác.
 
@@ -31,7 +31,7 @@ Dịch vụ, bao gồm mã nguồn, thiết kế, đồ họa, âm thanh, văn b
 
 ## Dịch vụ của bên thứ ba
 
-Các trò chơi của chúng tôi được phân phối qua Google Play và hiển thị quảng cáo qua Google AdMob. Việc bạn sử dụng các dịch vụ đó cũng phải tuân theo điều khoản và chính sách riêng của họ. Chúng tôi không chịu trách nhiệm về dịch vụ của bên thứ ba hay về nội dung quảng cáo mà họ hiển thị.
+Các trò chơi của chúng tôi được phân phối qua Google Play. Việc bạn sử dụng Google Play cũng phải tuân theo điều khoản và chính sách riêng của Google Play. Chúng tôi không chịu trách nhiệm về dịch vụ của bên thứ ba.
 
 ## Cập nhật và tính khả dụng
 

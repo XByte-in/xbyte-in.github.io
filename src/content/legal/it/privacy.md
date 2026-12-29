@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-*Pubblicata da XByte · In vigore dal 19 dicembre 2026*
+*Pubblicata da XByte · In vigore dal 29 dicembre 2026*
 
 La presente informativa spiega quali informazioni vengono trattate quando l'utente gioca a Block Unblock (il "gioco") su Android o visita il sito web di XByte (xbyte-in.github.io), e quali scelte ha a disposizione.
 
@@ -8,7 +8,7 @@ La presente informativa spiega quali informazioni vengono trattate quando l'uten
 
 - Il gioco non prevede account e non raccogliamo nome, indirizzo email, contatti, foto o posizione esatta dell'utente.
 - I progressi e le impostazioni dell'utente sono memorizzati sul suo dispositivo. Se l'utente usa il backup di Android, il suo telefono ne conserva anche una copia nel suo Account Google; noi non la riceviamo mai.
-- Il gioco mostra annunci di Google AdMob. Google raccoglie alcuni dati del dispositivo per pubblicare e misurare tali annunci.
+- Il gioco non mostra annunci e non contiene software pubblicitari o di analisi.
 - Questo sito web non utilizza cookie, strumenti di analisi né annunci.
 
 ## Informazioni memorizzate sul dispositivo dell'utente
@@ -26,24 +26,7 @@ Il miglior punteggio, i livelli attuali, le stelle, le figurine, la serie giorna
 
 ## Pubblicità
 
-Il gioco utilizza Google AdMob (SDK Google Mobile Ads) per mostrare annunci e la User Messaging Platform di Google per chiedere il consenso laddove la legge lo richieda. Questi servizi, gestiti da Google, possono raccogliere e trattare:
-
-| Dati | Finalità |
-| --- | --- |
-| ID pubblicità | Mostrare e limitare gli annunci, annunci personalizzati ove consentito, misurare il rendimento degli annunci |
-| Indirizzo IP e posizione approssimativa da esso ricavata | Scegliere annunci pertinenti, prevenzione delle frodi, rispetto degli obblighi di legge |
-| Informazioni sul dispositivo e sull'app (modello, sistema operativo, lingua, versione dell'app) | Pubblicare gli annunci nel formato corretto, diagnostica |
-| Interazioni con gli annunci (visualizzazioni, tocchi) e dati sul rendimento | Misurazione, prevenzione delle frodi |
-| Scelte dell'utente in materia di consenso | Ricordare e rispettare le scelte dell'utente |
-
-Questi dati sono raccolti da Google, non da noi, e sono trattati secondo le norme proprie di Google: [Norme sulla privacy di Google](https://policies.google.com/privacy) e [Modalità di utilizzo da parte di Google delle informazioni provenienti dalle app che usano i suoi servizi](https://policies.google.com/technologies/partner-sites).
-
-## Le scelte dell'utente
-
-- **Consenso (SEE, Regno Unito, Svizzera):** all'utente viene chiesto il consenso prima che vengano mostrati annunci personalizzati. L'utente può rifiutare; in tal caso potrebbe vedere annunci non personalizzati. L'utente può modificare la propria scelta in qualsiasi momento nel gioco, in Impostazioni → Opzioni privacy.
-- **Diritti sulla privacy previsti dagli Stati degli USA:** ove applicabile, all'utente viene offerta la possibilità di opporsi alla vendita o alla condivisione dei propri dati a fini pubblicitari.
-- **ID pubblicità:** l'utente può reimpostare o eliminare il proprio ID pubblicità in Android, in Impostazioni → Privacy → Annunci (la dicitura varia a seconda del dispositivo).
-- **Annunci personalizzati di Google:** è possibile gestirli su [adssettings.google.com](https://adssettings.google.com).
+Attualmente il gioco non mostra annunci e non contiene software pubblicitari, quindi non vengono raccolti dati a fini pubblicitari. Se una versione successiva mostrerà annunci, la presente informativa verrà prima aggiornata per spiegare quali dati utilizzano e quali scelte ha a disposizione l'utente.
 
 ## Questo sito web
 
@@ -55,11 +38,11 @@ Il gioco è destinato a un pubblico generico e non è rivolto ai minori di 13 an
 
 ## Conservazione ed eliminazione dei dati
 
-Non conserviamo alcun dato personale dell'utente sui nostri server. I dati memorizzati sul dispositivo dell'utente vengono eliminati quando l'utente cancella i dati dell'app o disinstalla il gioco. Una copia nel backup di Android del telefono dell'utente, se l'utente lo usa, viene gestita nel suo Account Google. Per i dati in possesso di Google, si rimanda alle norme di Google indicate nei link qui sopra.
+Non conserviamo alcun dato personale dell'utente sui nostri server. I dati memorizzati sul dispositivo dell'utente vengono eliminati quando l'utente cancella i dati dell'app o disinstalla il gioco. Una copia nel backup di Android del telefono dell'utente, se l'utente lo usa, viene gestita nel suo Account Google.
 
 ## Sicurezza
 
-I dati del gioco restano nello spazio di archiviazione privato dell'app sul dispositivo dell'utente e, se l'utente lo usa, nel backup di Android del suo telefono, che Google crittografa. Le comunicazioni con i servizi pubblicitari di Google sono crittografate durante il trasferimento.
+I dati del gioco restano nello spazio di archiviazione privato dell'app sul dispositivo dell'utente e, se l'utente lo usa, nel backup di Android del suo telefono, che Google crittografa.
 
 ## Modifiche alla presente informativa
 

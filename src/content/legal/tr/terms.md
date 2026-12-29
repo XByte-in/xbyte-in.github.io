@@ -1,6 +1,6 @@
 # Kullanım Koşulları
 
-*Yayıncı: XByte · Yürürlük tarihi: 19 Aralık 2026*
+*Yayıncı: XByte · Yürürlük tarihi: 29 Aralık 2026*
 
 Bu koşullar, XByte web sitesi (xbyte-in.github.io) ile Block Unblock dahil XByte tarafından yayınlanan oyunlar ve uygulamalar (birlikte "hizmetler") için geçerlidir. Hizmetleri yükleyerek veya kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen hizmetleri kullanmayın.
 
@@ -12,7 +12,7 @@ Bu koşullar, XByte web sitesi (xbyte-in.github.io) ile Block Unblock dahil XByt
 
 ## Reklamlar
 
-Oyunlarımız, Google AdMob tarafından sağlanan reklamları gösterir. Bazı reklamlar isteğe bağlıdır: oyunda ipucu gibi bir şey karşılığında bunları izlemeyi siz seçersiniz. Reklamların verileri nasıl kullandığı [Gizlilik Politikamızda](/privacy/) açıklanmıştır.
+Oyunlarımız şu anda reklam göstermez. Oyunlarımızın verileri nasıl ele aldığı [Gizlilik Politikamızda](/privacy/) açıklanmıştır.
 
 ## İlerlemeniz
 
@@ -21,7 +21,7 @@ Oyunlarımızda hesap yoktur. İlerlemeniz cihazınıza ve kullanıyorsanız tel
 ## Yapmamanız gerekenler
 
 - Yasanın açıkça izin verdiği durumlar dışında hizmetleri kopyalamak, değiştirmek, yeniden satmak veya yeniden dağıtmak ya da hizmetler üzerinde tersine mühendislik yapmak.
-- Reklam görüntülemesi veya dokunması üretmek için otomatik araçlar kullanmak dahil, hizmetlere veya hizmetlerde gösterilen reklamlara müdahale etmek.
+- Hizmetlere müdahale etmek.
 - Hizmetleri yasaları veya başkalarının haklarını ihlal eden herhangi bir şekilde kullanmak.
 - Telif hakkı, ticari marka veya diğer bildirimleri kaldırmak veya gizlemek.
 
@@ -31,7 +31,7 @@ Kodları, tasarımları, grafikleri, sesleri, metinleri ve XByte ile Block Unblo
 
 ## Üçüncü taraf hizmetleri
 
-Oyunlarımız Google Play üzerinden dağıtılır ve Google AdMob aracılığıyla reklam gösterir. Bu hizmetleri kullanımınız ayrıca onların kendi koşullarına ve politikalarına tabidir. Üçüncü taraf hizmetlerinden veya bunların gösterdiği reklamların içeriğinden sorumlu değiliz.
+Oyunlarımız Google Play üzerinden dağıtılır. Google Play'i kullanımınız ayrıca onun kendi koşullarına ve politikalarına tabidir. Üçüncü taraf hizmetlerinden sorumlu değiliz.
 
 ## Güncellemeler ve kullanılabilirlik
 
