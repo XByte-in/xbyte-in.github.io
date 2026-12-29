@@ -25,8 +25,8 @@ export function GameCard({ game }: { game: Game }) {
         <h4>{t('games.modesTitle')}</h4>
         <dl className="modes">
           {game.modes.map((mode) => (
-            <div key={mode.name}>
-              <dt><i style={{ background: mode.color }} aria-hidden="true" /><bdi>{mode.name}</bdi></dt>
+            <div key={mode.textKey}>
+              <dt><i style={{ background: mode.color }} aria-hidden="true" /><bdi>{mode.nameKey ? t(mode.nameKey) : mode.name}</bdi></dt>
               <dd>{t(mode.textKey)}</dd>
             </div>
           ))}
@@ -63,7 +63,7 @@ export function GameCard({ game }: { game: Game }) {
               image is never downloaded. */}
           {(['dark', 'light'] as const).flatMap((theme) =>
             screenshotUrls(game, locale, theme).map((src, index) => (
-              <img key={src} className={`only-${theme}`} src={src} width={540} height={875} loading="lazy"
+              <img key={src} className={`only-${theme}`} src={src} width={540} height={game.screenHeight} loading="lazy"
                 alt={t('games.screenshotAlt', { game: game.name, n: index + 1 })} />
             )),
           )}

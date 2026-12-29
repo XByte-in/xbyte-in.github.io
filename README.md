@@ -98,10 +98,12 @@ If the workflow fails, the live site stays as it was. Read the failed step's log
 | Production build into `dist/` | `npm run build` |
 | Look at the production build at <http://localhost:4173> | `npm run preview` |
 | Remake Block Unblock's screenshots (18 languages, 2 themes) | `python3 scripts/game-screens.py <game project>` |
+| Remake Brainiac's pictures and texts (18 languages) | `python3 scripts/brainiac.py <brainiac project>` |
 | Redraw Block Unblock's light banner | `python3 scripts/feature-light.py <game project>` |
 | Remake the logo and tab icons | `python3 scripts/logo.py <game project>` |
 
-The three Python scripts need Pillow (`pip install pillow`) and the path to the Block Unblock game project.
+The Python scripts need Pillow (`pip install pillow`) and the path to the game project: Brainiac's for
+`brainiac.py`, Block Unblock's for the others.
 
 ## How the site works
 

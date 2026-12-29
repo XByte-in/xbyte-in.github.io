@@ -2,7 +2,7 @@
 
 *Do XByte công bố · Có hiệu lực từ ngày 29 tháng 12 năm 2026*
 
-Chính sách này giải thích những thông tin nào được xử lý khi bạn chơi Block Unblock ("trò chơi") trên Android hoặc truy cập trang web XByte (xbyte-in.github.io), cũng như các lựa chọn bạn có.
+Chính sách này giải thích những thông tin nào được xử lý khi bạn chơi Block Unblock ("trò chơi") trên Android hoặc truy cập trang web XByte (xbyte-in.github.io), cũng như các lựa chọn bạn có. Chính sách này cũng áp dụng cho Brainiac, trò chơi câu đố và giải đố của chúng tôi trên Android. Mọi nội dung dưới đây cũng áp dụng cho Brainiac, trừ khi mục "Brainiac" nêu khác.
 
 ## Tóm tắt
 
@@ -23,6 +23,17 @@ Chính sách này giải thích những thông tin nào được xử lý khi b�
 - **Rung:** trò chơi có thể làm điện thoại của bạn rung nhẹ khi bạn thắng. Bạn có thể tắt tính năng này trong Cài đặt. Không có dữ liệu nào được thu thập.
 - **Chia sẻ tiến độ:** tính năng này mở bảng chia sẻ của chính Android kèm một đoạn văn bản ngắn (màn chơi, số sao và chuỗi ngày của bạn, cùng một liên kết đến trò chơi). Bạn chọn ứng dụng và người nhận; trò chơi không tự gửi nội dung đó đi đâu và chúng tôi không nhận được nó.
 - **Cập nhật:** trò chơi có thể hỏi Google Play xem đã có phiên bản mới hơn hay chưa. Việc này do Google Play xử lý.
+
+## Brainiac
+
+Brainiac cũng không có tài khoản và những gì bạn nhập vào không được gửi cho chúng tôi. Đây là những điểm khác với Block Unblock:
+
+- **Hồ sơ người chơi:** với mỗi người chơi, trò chơi lưu tên, ngày sinh, trình độ học vấn, việc người chơi có đi làm hay không và trong lĩnh vực nào, cùng hình ảnh đã chọn. Trò chơi chỉ dùng các thông tin này để chọn câu hỏi phù hợp và kiểm tra độ tuổi tối thiểu là 13. Bạn chỉ cần nhập biệt danh.
+- **Tiến trình:** trò chơi lưu câu trả lời, cấp độ, chuỗi ngày, huy hiệu và kết quả của từng người chơi, cùng các cài đặt của bạn.
+- **Nơi lưu trữ:** trên thiết bị của bạn và, nếu bạn sử dụng, trong bản sao lưu Android của chính bạn, như mô tả ở trên. Chúng tôi không bao giờ nhận được dữ liệu này.
+- **Xóa dữ liệu:** "Xóa người chơi" xóa một người chơi, còn "Đặt lại tiến trình" trong Cài đặt xóa tiến trình. Xóa dữ liệu ứng dụng hoặc gỡ cài đặt trò chơi sẽ xóa mọi thứ khỏi thiết bị, trừ các hình ảnh kết quả bạn đã chia sẻ.
+- **Chia sẻ kết quả:** tính năng này mở bảng chia sẻ của chính Android kèm một đoạn văn bản ngắn và hình ảnh kết quả của bạn. Trên Android 10 trở lên, hình ảnh còn được lưu trong thư mục Pictures/Brainiac trên điện thoại và ở đó cho đến khi bạn xóa. Bạn chọn ứng dụng và người nhận; chúng tôi không nhận được gì.
+- **Không có trong Brainiac:** không có nhắc nhở hằng ngày và trò chơi không hỏi Google Play về bản cập nhật.
 
 ## Quảng cáo
 

@@ -2,7 +2,7 @@
 
 *Published by XByte · Effective 29 December 2026*
 
-This policy explains what information is handled when you play Block Unblock (the "game") on Android or visit the XByte website (xbyte-in.github.io), and the choices you have.
+This policy explains what information is handled when you play Block Unblock (the "game") on Android or visit the XByte website (xbyte-in.github.io), and the choices you have. It also covers Brainiac, our quiz and puzzle game for Android. Everything below applies to Brainiac too, except where the "Brainiac" section says otherwise.
 
 ## Summary
 
@@ -23,6 +23,17 @@ Your best score, current levels, stars, stickers, daily streak, weekly goal and 
 - **Vibration:** the game can make your phone vibrate briefly on wins. You can turn this off in Settings. No data is collected.
 - **Share my progress:** this opens Android's own share sheet with a short text (your level, stars and streak, and a link to the game). You choose the app and the person; the game does not send it anywhere itself and we do not receive it.
 - **Updates:** the game may ask Google Play whether a newer version is available. This is handled by Google Play.
+
+## Brainiac
+
+Brainiac has no accounts either, and what you enter in it is not sent to us. This is what differs from Block Unblock:
+
+- **Player profiles:** for each player, the game saves the name, date of birth, education, whether the player works and in which field, and the chosen picture. It uses this only to choose suitable questions and to check the minimum age of 13. A nickname is enough.
+- **Progress:** the game saves each player's answers, levels, streaks, badges and results, and your settings.
+- **Where it is kept:** on your device and, if you use it, in your own Android backup, as described above. We never receive it.
+- **Deleting it:** "Delete player" removes a player, and "Reset progress" in Settings clears the progress. Clearing the app's data or uninstalling the game removes everything from your device, except result pictures you have shared.
+- **Sharing a result:** this opens Android's own share sheet with a short text and a picture of your result. On Android 10 and later, the picture is also saved in the Pictures/Brainiac folder on your phone and stays there until you delete it. You choose the app and the person; we do not receive it.
+- **Not in Brainiac:** there is no daily reminder, and the game does not ask Google Play about updates.
 
 ## Advertising
 

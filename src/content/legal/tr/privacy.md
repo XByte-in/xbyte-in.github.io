@@ -2,7 +2,7 @@
 
 *Yayıncı: XByte · Yürürlük tarihi: 29 Aralık 2026*
 
-Bu politika, Android'de Block Unblock'u ("oyun") oynadığınızda veya XByte web sitesini (xbyte-in.github.io) ziyaret ettiğinizde hangi bilgilerin işlendiğini ve hangi seçeneklere sahip olduğunuzu açıklar.
+Bu politika, Android'de Block Unblock'u ("oyun") oynadığınızda veya XByte web sitesini (xbyte-in.github.io) ziyaret ettiğinizde hangi bilgilerin işlendiğini ve hangi seçeneklere sahip olduğunuzu açıklar. Bu politika, Android için bilgi ve bulmaca oyunumuz Brainiac'ı da kapsar. "Brainiac" bölümünde aksi belirtilmedikçe aşağıdakilerin tümü Brainiac için de geçerlidir.
 
 ## Özet
 
@@ -23,6 +23,17 @@ En yüksek skorunuz, mevcut seviyeleriniz, yıldızlarınız, çıkartmalarını
 - **Titreşim:** oyun, kazandığınızda telefonunuzu kısa süreli titretebilir. Bunu Ayarlar'dan kapatabilirsiniz. Hiçbir veri toplanmaz.
 - **İlerlememi paylaş:** bu seçenek, kısa bir metinle (seviyeniz, yıldızlarınız ve seriniz ile oyunun bağlantısı) Android'in kendi paylaşım menüsünü açar. Uygulamayı ve kişiyi siz seçersiniz; oyun bu metni kendisi hiçbir yere göndermez ve metin bize ulaşmaz.
 - **Güncellemeler:** oyun, daha yeni bir sürüm olup olmadığını Google Play'e sorabilir. Bu işlem Google Play tarafından yürütülür.
+
+## Brainiac
+
+Brainiac'ta da hesap yoktur ve oyuna girdiğiniz bilgiler bize gönderilmez. Block Unblock'tan farkları şunlardır:
+
+- **Oyuncu profilleri:** oyun her oyuncu için adı, doğum tarihini, eğitim durumunu, çalışıp çalışmadığını ve hangi alanda çalıştığını ve seçilen resmi kaydeder. Bunları yalnızca uygun soruları seçmek ve en az 13 yaş koşulunu denetlemek için kullanır. Bir takma ad yeterlidir.
+- **İlerleme:** oyun her oyuncunun yanıtlarını, seviyelerini, serilerini, rozetlerini ve sonuçlarını, ayrıca ayarlarınızı kaydeder.
+- **Nerede saklanır:** yukarıda açıklandığı gibi cihazınızda ve kullanıyorsanız kendi Android yedeğinizde. Bu bilgiler bize hiçbir zaman ulaşmaz.
+- **Silme:** "Oyuncuyu sil" bir oyuncuyu kaldırır, Ayarlar'daki "İlerlemeyi sıfırla" ise ilerlemeyi siler. Uygulama verilerini temizlemek veya oyunu kaldırmak, paylaştığınız sonuç resimleri dışında her şeyi cihazınızdan siler.
+- **Sonuç paylaşma:** bu seçenek, kısa bir metin ve sonucunuzun resmiyle Android'in kendi paylaşım menüsünü açar. Android 10 ve sonraki sürümlerde resim, telefonunuzdaki Pictures/Brainiac klasörüne de kaydedilir ve siz silene kadar orada kalır. Uygulamayı ve kişiyi siz seçersiniz; bize hiçbir şey ulaşmaz.
+- **Brainiac'ta olmayanlar:** günlük hatırlatma yoktur ve oyun Google Play'e güncelleme olup olmadığını sormaz.
 
 ## Reklamlar
 

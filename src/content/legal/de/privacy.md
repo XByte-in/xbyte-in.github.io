@@ -2,7 +2,7 @@
 
 *Veröffentlicht von XByte · Gültig ab 29. Dezember 2026*
 
-Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie Block Unblock (das „Spiel“) auf Android spielen oder die XByte-Website (xbyte-in.github.io) besuchen, und welche Wahlmöglichkeiten Sie haben.
+Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie Block Unblock (das „Spiel“) auf Android spielen oder die XByte-Website (xbyte-in.github.io) besuchen, und welche Wahlmöglichkeiten Sie haben. Sie gilt auch für Brainiac, unser Quiz- und Rätselspiel für Android. Alles Folgende gilt ebenso für Brainiac, sofern im Abschnitt „Brainiac“ nichts anderes steht.
 
 ## Zusammenfassung
 
@@ -23,6 +23,17 @@ Ihr Highscore, Ihre aktuellen Level, Sterne, Sticker, Ihre tägliche Serie, Ihr 
 - **Vibration:** Das Spiel kann Ihr Handy bei Siegen kurz vibrieren lassen. Sie können das in den Einstellungen ausschalten. Es werden keine Daten erfasst.
 - **Fortschritt teilen:** Dies öffnet das Teilen-Menü von Android mit einem kurzen Text (Ihr Level, Ihre Sterne und Ihre Serie sowie ein Link zum Spiel). Sie wählen die App und die Person aus; das Spiel selbst sendet den Text nirgendwohin, und wir erhalten ihn nicht.
 - **Updates:** Das Spiel kann bei Google Play anfragen, ob eine neuere Version verfügbar ist. Dies wird von Google Play abgewickelt.
+
+## Brainiac
+
+Auch Brainiac hat keine Konten, und was Sie dort eingeben, wird nicht an uns gesendet. Das ist anders als bei Block Unblock:
+
+- **Spielerprofile:** Für jeden Spieler speichert das Spiel den Namen, das Geburtsdatum, die Ausbildung, ob und in welchem Bereich gearbeitet wird, und das gewählte Bild. Es nutzt diese Angaben nur, um passende Fragen auszuwählen und das Mindestalter von 13 Jahren zu prüfen. Ein Spitzname genügt.
+- **Fortschritt:** Das Spiel speichert die Antworten, Level, Serien, Abzeichen und Ergebnisse jedes Spielers sowie Ihre Einstellungen.
+- **Speicherort:** auf Ihrem Gerät und, falls Sie sie nutzen, in Ihrer eigenen Android-Sicherung, wie oben beschrieben. Wir erhalten diese Daten nie.
+- **Löschen:** „Spieler löschen“ entfernt einen Spieler, und „Fortschritt zurücksetzen“ in den Einstellungen löscht den Fortschritt. Wenn Sie die App-Daten löschen oder das Spiel deinstallieren, wird alles von Ihrem Gerät entfernt, außer Ergebnisbildern, die Sie geteilt haben.
+- **Ergebnis teilen:** Dies öffnet das Teilen-Menü von Android mit einem kurzen Text und einem Bild Ihres Ergebnisses. Ab Android 10 wird das Bild außerdem im Ordner Pictures/Brainiac auf Ihrem Telefon gespeichert und bleibt dort, bis Sie es löschen. Sie wählen die App und die Person aus; wir erhalten nichts davon.
+- **Nicht in Brainiac:** Es gibt keine tägliche Erinnerung, und das Spiel fragt nicht bei Google Play nach Updates.
 
 ## Werbung
 

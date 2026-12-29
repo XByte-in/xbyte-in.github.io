@@ -3,8 +3,10 @@
  * src/locales/, and an entry here. The home page lists them in this order.
  */
 export interface GameMode {
-  /** The mode's name as shown in the game; not translated. */
-  name: string
+  /** The mode's name as shown in the game, when the game does not translate it. */
+  name?: string
+  /** The text holding the mode's name, when the game does. */
+  nameKey?: string
   textKey: string
   color: string
 }
@@ -20,6 +22,8 @@ export interface Game {
    * (scripts/game-screens.py); the site shows the set for its language and theme.
    */
   screenshots: { dark: string[]; light: string[] }
+  /** Height of those pictures at 540 wide, so the page keeps their place while they load. */
+  screenHeight: number
   genreKey: string
   taglineKey: string
   descriptionKey: string
@@ -31,6 +35,7 @@ export interface Game {
 }
 
 const bu = '/images/block-unblock'
+const br = '/images/brainiac'
 
 export const games: Game[] = [
   {
@@ -42,6 +47,7 @@ export const games: Game[] = [
       dark: ['01_home', '02_block', '03_unblock', '04_block_unblock', '05_memory', '07_stickers'],
       light: ['01_home', '02_block', '03_unblock', '04_block_unblock', '06_solved'],
     },
+    screenHeight: 875,
     genreKey: 'games.genre.puzzle',
     taglineKey: 'bu.tagline',
     descriptionKey: 'bu.description',
@@ -60,6 +66,37 @@ export const games: Game[] = [
       'bu.feature.colourBlind',
     ],
     playUrl: 'https://play.google.com/store/apps/details?id=in.xbyte.blockunblock',
+    published: false,
+  },
+  {
+    // Pictures and br.* texts: scripts/brainiac.py.
+    id: 'brainiac',
+    name: 'Brainiac',
+    icon: `${br}/icon.webp`,
+    feature: { dark: `${br}/feature.webp`, light: `${br}/light/feature.webp` },
+    screenshots: {
+      dark: ['01_home', '02_question', '03_pattern', '04_order', '05_speed', '07_badges'],
+      light: ['01_home', '02_question', '03_pattern', '04_order', '05_speed', '07_badges'],
+    },
+    screenHeight: 960,
+    genreKey: 'games.genre.quiz',
+    taglineKey: 'br.tagline',
+    descriptionKey: 'br.description',
+    modes: [
+      { nameKey: 'br.mode.play.name', textKey: 'br.mode.play', color: '#6c4af0' },
+      { nameKey: 'br.mode.daily.name', textKey: 'br.mode.daily', color: '#ea5b0c' },
+      { nameKey: 'br.mode.puzzle.name', textKey: 'br.mode.puzzle', color: '#0e8a57' },
+      { nameKey: 'br.mode.speed.name', textKey: 'br.mode.speed', color: '#9b7bf0' },
+    ],
+    featureKeys: [
+      'br.feature.subjects',
+      'br.feature.level',
+      'bu.feature.offline',
+      'bu.feature.languages',
+      'bu.feature.noAccount',
+      'bu.feature.themes',
+    ],
+    playUrl: 'https://play.google.com/store/apps/details?id=in.xbyte.brainiac',
     published: false,
   },
 ]

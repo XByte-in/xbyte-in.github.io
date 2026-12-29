@@ -88,6 +88,9 @@ release that changes how the game looks, what it does, its languages or what dat
 - **Data, ads or permissions:** update the privacy policy here in all 18 languages, with a new effective date.
 - **Languages:** the list in `src/i18n/locales.ts` must match the game's `Languages.cs`, with the same matching
   rules. A new language needs its locale file, legal pages and screenshots.
+- **Brainiac** (its own private repository): its pictures and `br.*` texts come from the game's `StoreListing/` through
+  `python3 scripts/brainiac.py <brainiac project>`; never edit them here. What it does differently with data is in the
+  "Brainiac" section of the privacy policy.
 - **Store page live:** set `published: true` for the game in `src/data/games.ts`.
 
 ## Wording rules

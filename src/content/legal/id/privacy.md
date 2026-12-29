@@ -2,7 +2,7 @@
 
 *Diterbitkan oleh XByte · Berlaku sejak 29 Desember 2026*
 
-Kebijakan ini menjelaskan informasi apa saja yang ditangani saat Anda memainkan Block Unblock ("game") di Android atau mengunjungi situs web XByte (xbyte-in.github.io), serta pilihan yang Anda miliki.
+Kebijakan ini menjelaskan informasi apa saja yang ditangani saat Anda memainkan Block Unblock ("game") di Android atau mengunjungi situs web XByte (xbyte-in.github.io), serta pilihan yang Anda miliki. Kebijakan ini juga mencakup Brainiac, game kuis dan teka-teki kami untuk Android. Semua yang tertulis di bawah ini berlaku juga untuk Brainiac, kecuali jika bagian "Brainiac" menyatakan lain.
 
 ## Ringkasan
 
@@ -23,6 +23,17 @@ Skor terbaik, level saat ini, bintang, stiker, beruntun harian, target mingguan,
 - **Getaran:** game dapat membuat ponsel Anda bergetar sebentar saat Anda menang. Anda dapat menonaktifkannya di Pengaturan. Tidak ada data yang dikumpulkan.
 - **Bagikan kemajuanku:** fitur ini membuka lembar berbagi bawaan Android dengan teks singkat (level, bintang, dan beruntun Anda, serta tautan ke game). Anda yang memilih aplikasi dan penerimanya; game tidak mengirimkannya ke mana pun dan kami tidak menerimanya.
 - **Pembaruan:** game dapat menanyakan kepada Google Play apakah versi yang lebih baru tersedia. Hal ini ditangani oleh Google Play.
+
+## Brainiac
+
+Brainiac juga tidak memiliki akun, dan apa yang Anda masukkan di dalamnya tidak dikirim kepada kami. Inilah perbedaannya dengan Block Unblock:
+
+- **Profil pemain:** untuk setiap pemain, game menyimpan nama, tanggal lahir, pendidikan, apakah pemain bekerja dan di bidang apa, serta gambar yang dipilih. Data ini hanya digunakan untuk memilih pertanyaan yang sesuai dan memeriksa usia minimum 13 tahun. Nama panggilan sudah cukup.
+- **Kemajuan:** game menyimpan jawaban, level, rentetan, lencana, dan hasil setiap pemain, serta setelan Anda.
+- **Tempat penyimpanan:** di perangkat Anda dan, jika Anda menggunakannya, di cadangan Android milik Anda sendiri, seperti dijelaskan di atas. Kami tidak pernah menerimanya.
+- **Menghapus:** "Hapus pemain" menghapus seorang pemain, dan "Reset kemajuan" di Setelan menghapus kemajuan. Menghapus data aplikasi atau mencopot game akan menghapus semuanya dari perangkat Anda, kecuali gambar hasil yang telah Anda bagikan.
+- **Membagikan hasil:** fitur ini membuka lembar berbagi bawaan Android dengan teks singkat dan gambar hasil Anda. Di Android 10 dan yang lebih baru, gambar juga disimpan di folder Pictures/Brainiac di ponsel Anda dan tetap ada di sana sampai Anda menghapusnya. Anda yang memilih aplikasi dan penerimanya; kami tidak menerimanya.
+- **Tidak ada di Brainiac:** tidak ada pengingat harian, dan game tidak menanyakan pembaruan kepada Google Play.
 
 ## Iklan
 

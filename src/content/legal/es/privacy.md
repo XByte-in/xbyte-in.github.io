@@ -2,7 +2,7 @@
 
 *Publicada por XByte · Vigente desde el 29 de diciembre de 2026*
 
-Esta política explica qué información se trata cuando usted juega a Block Unblock (el "juego") en Android o visita el sitio web de XByte (xbyte-in.github.io), y qué opciones tiene.
+Esta política explica qué información se trata cuando usted juega a Block Unblock (el "juego") en Android o visita el sitio web de XByte (xbyte-in.github.io), y qué opciones tiene. También se aplica a Brainiac, nuestro juego de preguntas y puzles para Android. Todo lo que sigue vale también para Brainiac, salvo que la sección "Brainiac" indique otra cosa.
 
 ## Resumen
 
@@ -23,6 +23,17 @@ Su mejor puntuación, niveles actuales, estrellas, pegatinas, racha diaria, meta
 - **Vibración:** el juego puede hacer vibrar brevemente su teléfono cuando usted gana. Puede desactivarlo en Ajustes. No se recopila ningún dato.
 - **Compartir mi progreso:** abre el menú de compartir del propio Android con un texto breve (su nivel, estrellas y racha, y un enlace al juego). Usted elige la aplicación y la persona; el juego no lo envía por sí mismo a ningún lugar y nosotros no lo recibimos.
 - **Actualizaciones:** el juego puede consultar a Google Play si hay una versión más reciente disponible. De esto se encarga Google Play.
+
+## Brainiac
+
+Brainiac tampoco tiene cuentas, y lo que usted introduce en él no se nos envía. Esto es lo que cambia respecto a Block Unblock:
+
+- **Perfiles de jugador:** de cada jugador, el juego guarda el nombre, la fecha de nacimiento, los estudios, si trabaja y en qué sector, y la imagen elegida. Solo los usa para elegir preguntas adecuadas y comprobar la edad mínima de 13 años. Basta con un apodo.
+- **Progreso:** el juego guarda las respuestas, los niveles, las rachas, las insignias y los resultados de cada jugador, así como sus ajustes.
+- **Dónde se guarda:** en su dispositivo y, si la utiliza, en su propia copia de seguridad de Android, como se describe arriba. Nosotros nunca lo recibimos.
+- **Cómo borrarlo:** "Eliminar jugador" elimina a un jugador, y "Reiniciar progreso" en Ajustes borra el progreso. Borrar los datos de la aplicación o desinstalar el juego elimina todo de su dispositivo, salvo las imágenes de resultados que haya compartido.
+- **Compartir un resultado:** abre el menú de compartir del propio Android con un texto breve y una imagen de su resultado. En Android 10 y versiones posteriores, la imagen también se guarda en la carpeta Pictures/Brainiac de su teléfono y permanece allí hasta que usted la borre. Usted elige la aplicación y la persona; nosotros no lo recibimos.
+- **Lo que Brainiac no tiene:** no hay recordatorio diario y el juego no consulta a Google Play si hay actualizaciones.
 
 ## Publicidad
 

@@ -2,7 +2,7 @@
 
 *Wydawca: XByte · Obowiązuje od 29 grudnia 2026 r.*
 
-Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w Block Unblock („gra”) na Androidzie lub odwiedzasz stronę internetową XByte (xbyte-in.github.io), oraz jakie masz możliwości wyboru.
+Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w Block Unblock („gra”) na Androidzie lub odwiedzasz stronę internetową XByte (xbyte-in.github.io), oraz jakie masz możliwości wyboru. Obejmuje ona również Brainiac, naszą grę z quizami i łamigłówkami na Androida. Wszystko poniżej dotyczy także Brainiac, chyba że sekcja „Brainiac” mówi inaczej.
 
 ## Podsumowanie
 
@@ -23,6 +23,17 @@ Twój najlepszy wynik, bieżące poziomy, gwiazdki, naklejki, codzienna seria, c
 - **Wibracje:** gra może wywołać krótką wibrację telefonu po wygranej. Możesz to wyłączyć w Ustawieniach. Żadne dane nie są zbierane.
 - **Udostępnij postępy:** ta opcja otwiera systemowy arkusz udostępniania Androida z krótkim tekstem (Twój poziom, gwiazdki i seria oraz link do gry). To Ty wybierasz aplikację i odbiorcę; gra sama nigdzie tego tekstu nie wysyła, a my go nie otrzymujemy.
 - **Aktualizacje:** gra może zapytać Google Play, czy dostępna jest nowsza wersja. Obsługuje to Google Play.
+
+## Brainiac
+
+Brainiac również nie ma kont, a to, co w nim wpisujesz, nie jest do nas wysyłane. Oto różnice w stosunku do Block Unblock:
+
+- **Profile graczy:** dla każdego gracza gra zapisuje imię, datę urodzenia, wykształcenie, informację o tym, czy pracuje i w jakiej branży, oraz wybrany obrazek. Używa ich tylko do dobierania odpowiednich pytań i sprawdzenia minimalnego wieku 13 lat. Wystarczy pseudonim.
+- **Postępy:** gra zapisuje odpowiedzi, poziomy, serie, odznaki i wyniki każdego gracza oraz Twoje ustawienia.
+- **Gdzie są przechowywane:** na Twoim urządzeniu oraz, jeśli z niej korzystasz, w Twojej własnej kopii zapasowej Androida, jak opisano powyżej. My nigdy ich nie otrzymujemy.
+- **Usuwanie:** „Usuń gracza” usuwa gracza, a „Zresetuj postęp” w Ustawieniach kasuje postępy. Wyczyszczenie danych aplikacji lub odinstalowanie gry usuwa wszystko z urządzenia, z wyjątkiem udostępnionych obrazków z wynikami.
+- **Udostępnianie wyniku:** ta opcja otwiera systemowy arkusz udostępniania Androida z krótkim tekstem i obrazkiem z Twoim wynikiem. W Androidzie 10 i nowszych obrazek jest też zapisywany w folderze Pictures/Brainiac w telefonie i pozostaje tam, dopóki go nie usuniesz. To Ty wybierasz aplikację i odbiorcę; my niczego nie otrzymujemy.
+- **Czego nie ma w Brainiac:** nie ma codziennego przypomnienia, a gra nie pyta Google Play o aktualizacje.
 
 ## Reklamy
 
