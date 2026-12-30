@@ -61,7 +61,8 @@ missed once.
    push an unfinished or unreviewed change there.
 5. After every publish, check the live site and report what you checked: the workflow succeeded, the home page
    and one legal page in two languages load without console errors, and these still answer:
-   `/app-ads.txt`, `/sitemap.xml`, `/robots.txt`.
+   `/app-ads.txt`, `/sitemap.xml`, `/robots.txt`. If pages were added or changed, run `node scripts/indexnow.mjs`
+   to tell Bing.
 
 ## Things that must not break
 

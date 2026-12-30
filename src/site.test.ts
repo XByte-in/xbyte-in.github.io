@@ -326,3 +326,11 @@ describe('game screenshots', () => {
           expect(existsSync(new URL(`../public${url}`, import.meta.url)), url).toBe(true)
   })
 })
+
+describe('IndexNow', () => {
+  it('has one key file, named after the key inside it', () => {
+    const keys = readdirSync(new URL('../public/', import.meta.url)).filter((name) => /^[0-9a-f]{32}\.txt$/.test(name))
+    expect(keys).toHaveLength(1)
+    expect(`${read(`../public/${keys[0]}`)}.txt`).toBe(keys[0])
+  })
+})
