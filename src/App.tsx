@@ -21,6 +21,11 @@ export function App({ initialDocument }: { initialDocument?: LegalDocument }) {
     scrollToTarget()
   }, [key])
 
+  // A legal page's text can arrive after the move, so its #section is looked for again once it is there.
+  useEffect(() => {
+    if (legalSource && window.location.hash) scrollToTarget()
+  }, [legalSource])
+
   useEffect(() => {
     applyHead(pageMeta(locale, route, t, legalSource))
   }, [locale, route, t, legalSource])

@@ -34,10 +34,12 @@ export function navigate(to: string, options: { replace?: boolean } = {}) {
   listeners.forEach((listener) => listener())
 }
 
-/** Scrolls to the address's #section if it has one, otherwise to the top. Call after the page has rendered. */
+/** Scrolls to the address's #section if it has one, opening it if it is closed, otherwise to the top. Call after the page has rendered. */
 export function scrollToTarget() {
   const id = decodeURIComponent(window.location.hash.slice(1))
   const element = id ? document.getElementById(id) : null
+  const section = element?.closest('details')
+  if (section) section.open = true
   if (element) element.scrollIntoView()
   else window.scrollTo(0, 0)
 }

@@ -1,8 +1,8 @@
 # Polityka prywatności
 
-*Wydawca: XByte · Obowiązuje od 29 grudnia 2026 r.*
+*Wydawca: XByte · Obowiązuje od 30 grudnia 2026 r.*
 
-Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w Block Unblock („gra”) na Androidzie lub odwiedzasz stronę internetową XByte (xbyte-in.github.io), oraz jakie masz możliwości wyboru. Obejmuje ona również Brainiac, naszą grę z quizami i łamigłówkami na Androida. Wszystko poniżej dotyczy także Brainiac, chyba że sekcja „Brainiac” mówi inaczej.
+Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w jedną z gier XByte na Androida („gra”) lub odwiedzasz stronę internetową XByte (xbyte-in.github.io), oraz jakie masz możliwości wyboru. Sekcje ogólne dotyczą każdej gry. To, co dotyczy tylko jednej gry, znajduje się w jej własnej sekcji w części „Informacje o poszczególnych grach”; w razie różnic obowiązuje sekcja danej gry.
 
 ## Podsumowanie
 
@@ -13,27 +13,27 @@ Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w Blo
 
 ## Informacje przechowywane na Twoim urządzeniu
 
-Twój najlepszy wynik, bieżące poziomy, gwiazdki, naklejki, codzienna seria, cel tygodnia i ustawienia (dźwięk, głośność, wibracje, motyw, język, kolory klocków, znaczki wzorów, tryb relaksu, niewygaszanie ekranu, codzienne przypomnienie) są zapisywane na Twoim urządzeniu, aby gra mogła je zapamiętać. Dane te nie są do nas wysyłane. Są usuwane z Twojego urządzenia, gdy użyjesz opcji „Zresetuj postęp” w Ustawieniach, wyczyścisz dane aplikacji lub odinstalujesz grę.
+Gra zapisuje Twoje postępy i ustawienia na Twoim urządzeniu, aby mogła je zapamiętać. Dane te nie są do nas wysyłane. Są usuwane z Twojego urządzenia, gdy wyczyścisz dane aplikacji lub odinstalujesz grę. To, co zapisuje każda gra, podano poniżej w jej własnej sekcji.
 
 **Kopia zapasowa Androida:** jeśli w ustawieniach Twojego telefonu włączona jest kopia zapasowa, Android dołącza te zapisane dane do kopii zapasowej, którą przechowuje na Twoim własnym koncie Google, i przywraca je, gdy ponownie zainstalujesz grę lub skonfigurujesz nowy telefon. Gra nie ma własnego logowania, a my nie możemy zobaczyć tej kopii zapasowej ani uzyskać do niej dostępu. Możesz wyłączyć kopię zapasową lub usunąć dane z kopii zapasowej w ustawieniach swojego telefonu lub na swoim koncie Google.
 
-## Codzienne przypomnienie, wibracje i udostępnianie
+## Informacje o poszczególnych grach
 
+### Block Unblock
+
+- **Postępy:** Twój najlepszy wynik, bieżące poziomy, gwiazdki, naklejki, codzienna seria, cel tygodnia i ustawienia (dźwięk, głośność, wibracje, motyw, język, kolory klocków, znaczki wzorów, tryb relaksu, niewygaszanie ekranu, codzienne przypomnienie) są zapisywane na Twoim urządzeniu, aby gra mogła je zapamiętać. Dane te nie są do nas wysyłane. Są usuwane z Twojego urządzenia, gdy użyjesz opcji „Zresetuj postęp” w Ustawieniach, wyczyścisz dane aplikacji lub odinstalujesz grę.
 - **Codzienne przypomnienie (opcjonalne, domyślnie wyłączone):** jeśli włączysz je w Ustawieniach, gra poprosi Androida o zgodę na wyświetlanie powiadomień i zaplanuje jedno powiadomienie dziennie na Twoim telefonie. Przypomnienie jest tworzone i przechowywane na Twoim urządzeniu; żadne informacje o nim nie są do nas wysyłane.
 - **Wibracje:** gra może wywołać krótką wibrację telefonu po wygranej. Możesz to wyłączyć w Ustawieniach. Żadne dane nie są zbierane.
 - **Udostępnij postępy:** ta opcja otwiera systemowy arkusz udostępniania Androida z krótkim tekstem (Twój poziom, gwiazdki i seria oraz link do gry). To Ty wybierasz aplikację i odbiorcę; gra sama nigdzie tego tekstu nie wysyła, a my go nie otrzymujemy.
 - **Aktualizacje:** gra może zapytać Google Play, czy dostępna jest nowsza wersja. Obsługuje to Google Play.
 
-## Brainiac
-
-Brainiac również nie ma kont, a to, co w nim wpisujesz, nie jest do nas wysyłane. Oto różnice w stosunku do Block Unblock:
+### Brainiac
 
 - **Profile graczy:** dla każdego gracza gra zapisuje imię, datę urodzenia, wykształcenie, informację o tym, czy pracuje i w jakiej branży, oraz wybrany obrazek. Używa ich tylko do dobierania odpowiednich pytań i sprawdzenia minimalnego wieku 13 lat. Wystarczy pseudonim.
 - **Postępy:** gra zapisuje odpowiedzi, poziomy, serie, odznaki i wyniki każdego gracza oraz Twoje ustawienia.
 - **Gdzie są przechowywane:** na Twoim urządzeniu oraz, jeśli z niej korzystasz, w Twojej własnej kopii zapasowej Androida, jak opisano powyżej. My nigdy ich nie otrzymujemy.
 - **Usuwanie:** „Usuń gracza” usuwa gracza, a „Zresetuj postęp” w Ustawieniach kasuje postępy. Wyczyszczenie danych aplikacji lub odinstalowanie gry usuwa wszystko z urządzenia, z wyjątkiem udostępnionych obrazków z wynikami.
 - **Udostępnianie wyniku:** ta opcja otwiera systemowy arkusz udostępniania Androida z krótkim tekstem i obrazkiem z Twoim wynikiem. W Androidzie 10 i nowszych obrazek jest też zapisywany w folderze Pictures/Brainiac w telefonie i pozostaje tam, dopóki go nie usuniesz. To Ty wybierasz aplikację i odbiorcę; my niczego nie otrzymujemy.
-- **Czego nie ma w Brainiac:** nie ma codziennego przypomnienia, a gra nie pyta Google Play o aktualizacje.
 
 ## Reklamy
 

@@ -1,8 +1,8 @@
 # Kullanım Koşulları
 
-*Yayıncı: XByte · Yürürlük tarihi: 29 Aralık 2026*
+*Yayıncı: XByte · Yürürlük tarihi: 30 Aralık 2026*
 
-Bu koşullar, XByte web sitesi (xbyte-in.github.io) ile Block Unblock dahil XByte tarafından yayınlanan oyunlar ve uygulamalar (birlikte "hizmetler") için geçerlidir. Hizmetleri yükleyerek veya kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen hizmetleri kullanmayın.
+Bu koşullar, XByte web sitesi (xbyte-in.github.io) ile XByte tarafından yayınlanan oyunlar ve uygulamalar (birlikte "hizmetler") için geçerlidir. Hizmetleri yükleyerek veya kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen hizmetleri kullanmayın.
 
 ## Hizmetlerin kullanımı
 
@@ -18,6 +18,21 @@ Oyunlarımız şu anda reklam göstermez. Oyunlarımızın verileri nasıl ele a
 
 Oyunlarımızda hesap yoktur. İlerlemeniz cihazınıza ve kullanıyorsanız telefonunuzun kendi yedeğine kaydedilir. Bunun bir kopyasını tutmayız; bu nedenle uygulamanın verilerini temizlediğinizde, oyunu kaldırdığınızda veya yedek olmadan cihaz değiştirdiğinizde kaybolan ilerlemeyi geri yükleyemeyiz.
 
+## Her oyunun koşulları
+
+### Block Unblock
+
+- **Fiyat:** indirmesi ve oynaması ücretsizdir. Şu anda uygulama içi satın alma ve reklam yoktur.
+- **Yaş:** 13 ve üzeri.
+- **İnternet:** bağlantı olmadan oynayabilirsiniz.
+
+### Brainiac
+
+- **Fiyat:** indirmesi ve oynaması ücretsizdir. Şu anda uygulama içi satın alma ve reklam yoktur.
+- **Yaş:** 13 ve üzeri. Oyun bunu kontrol etmek için her oyuncunun doğum tarihini sorar.
+- **İnternet:** bağlantı olmadan oynayabilirsiniz.
+- **Sorular ve cevaplar:** eğlence ve öğrenme amaçlıdır. Hata içerebilir ve profesyonel tavsiye değildir.
+
 ## Yapmamanız gerekenler
 
 - Yasanın açıkça izin verdiği durumlar dışında hizmetleri kopyalamak, değiştirmek, yeniden satmak veya yeniden dağıtmak ya da hizmetler üzerinde tersine mühendislik yapmak.
@@ -27,7 +42,7 @@ Oyunlarımızda hesap yoktur. İlerlemeniz cihazınıza ve kullanıyorsanız tel
 
 ## Fikri mülkiyet
 
-Kodları, tasarımları, grafikleri, sesleri, metinleri ve XByte ile Block Unblock adları ve logoları dahil olmak üzere hizmetler, XByte'a veya lisans verenlerine aittir ve yasalarla korunur. Bu koşullar size bunlar üzerinde yukarıdaki lisans dışında hiçbir hak vermez.
+Kodları, tasarımları, grafikleri, sesleri, metinleri ve XByte ile oyunlarının adları ve logoları dahil olmak üzere hizmetler, XByte'a veya lisans verenlerine aittir ve yasalarla korunur. Bu koşullar size bunlar üzerinde yukarıdaki lisans dışında hiçbir hak vermez.
 
 ## Üçüncü taraf hizmetleri
 

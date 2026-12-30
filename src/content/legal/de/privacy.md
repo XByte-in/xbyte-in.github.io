@@ -1,8 +1,8 @@
 # Datenschutzerklärung
 
-*Veröffentlicht von XByte · Gültig ab 29. Dezember 2026*
+*Veröffentlicht von XByte · Gültig ab 30. Dezember 2026*
 
-Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie Block Unblock (das „Spiel“) auf Android spielen oder die XByte-Website (xbyte-in.github.io) besuchen, und welche Wahlmöglichkeiten Sie haben. Sie gilt auch für Brainiac, unser Quiz- und Rätselspiel für Android. Alles Folgende gilt ebenso für Brainiac, sofern im Abschnitt „Brainiac“ nichts anderes steht.
+Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie eines der Android-Spiele von XByte (das „Spiel“) spielen oder die XByte-Website (xbyte-in.github.io) besuchen, und welche Wahlmöglichkeiten Sie haben. Die allgemeinen Abschnitte gelten für jedes Spiel. Was nur ein bestimmtes Spiel betrifft, steht in dessen eigenem Abschnitt unter „Informationen zu den einzelnen Spielen“; bei Abweichungen gilt der Abschnitt des Spiels.
 
 ## Zusammenfassung
 
@@ -13,27 +13,27 @@ Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie B
 
 ## Auf Ihrem Gerät gespeicherte Informationen
 
-Ihr Highscore, Ihre aktuellen Level, Sterne, Sticker, Ihre tägliche Serie, Ihr Wochenziel und Ihre Einstellungen (Ton, Lautstärke, Vibration, Design, Sprache, Blockfarben, Musterzeichen, Entspannt-Modus, Display anlassen, tägliche Erinnerung) werden auf Ihrem Gerät gespeichert, damit das Spiel sie sich merken kann. Diese Daten werden nicht an uns gesendet. Sie werden von Ihrem Gerät entfernt, wenn Sie in den Einstellungen „Fortschritt zurücksetzen“ verwenden, die Daten der App löschen oder das Spiel deinstallieren.
+Das Spiel speichert Ihren Fortschritt und Ihre Einstellungen auf Ihrem Gerät, damit es sie sich merken kann. Diese Daten werden nicht an uns gesendet. Sie werden von Ihrem Gerät entfernt, wenn Sie die Daten der App löschen oder das Spiel deinstallieren. Was jedes Spiel speichert, steht unten in seinem eigenen Abschnitt.
 
 **Android-Sicherung:** Wenn die Sicherung in den Einstellungen Ihres Handys eingeschaltet ist, nimmt Android diese gespeicherten Daten in die Sicherung auf, die es in Ihrem eigenen Google-Konto aufbewahrt, und stellt sie wieder her, wenn Sie das Spiel neu installieren oder ein neues Handy einrichten. Das Spiel hat keine eigene Anmeldung, und wir können diese Sicherung weder einsehen noch darauf zugreifen. Sie können die Sicherung in den Einstellungen Ihres Handys oder in Ihrem Google-Konto ausschalten oder die gesicherten Daten dort löschen.
 
-## Tägliche Erinnerung, Vibration und Teilen
+## Informationen zu den einzelnen Spielen
 
+### Block Unblock
+
+- **Fortschritt:** Ihr Highscore, Ihre aktuellen Level, Sterne, Sticker, Ihre tägliche Serie, Ihr Wochenziel und Ihre Einstellungen (Ton, Lautstärke, Vibration, Design, Sprache, Blockfarben, Musterzeichen, Entspannt-Modus, Display anlassen, tägliche Erinnerung) werden auf Ihrem Gerät gespeichert, damit das Spiel sie sich merken kann. Diese Daten werden nicht an uns gesendet. Sie werden von Ihrem Gerät entfernt, wenn Sie in den Einstellungen „Fortschritt zurücksetzen“ verwenden, die Daten der App löschen oder das Spiel deinstallieren.
 - **Tägliche Erinnerung (optional, standardmäßig aus):** Wenn Sie sie in den Einstellungen einschalten, bittet das Spiel Android um die Berechtigung, Benachrichtigungen anzuzeigen, und plant eine Benachrichtigung pro Tag auf Ihrem Handy. Die Erinnerung wird auf Ihrem Gerät erstellt und dort aufbewahrt; nichts davon wird an uns gesendet.
 - **Vibration:** Das Spiel kann Ihr Handy bei Siegen kurz vibrieren lassen. Sie können das in den Einstellungen ausschalten. Es werden keine Daten erfasst.
 - **Fortschritt teilen:** Dies öffnet das Teilen-Menü von Android mit einem kurzen Text (Ihr Level, Ihre Sterne und Ihre Serie sowie ein Link zum Spiel). Sie wählen die App und die Person aus; das Spiel selbst sendet den Text nirgendwohin, und wir erhalten ihn nicht.
 - **Updates:** Das Spiel kann bei Google Play anfragen, ob eine neuere Version verfügbar ist. Dies wird von Google Play abgewickelt.
 
-## Brainiac
-
-Auch Brainiac hat keine Konten, und was Sie dort eingeben, wird nicht an uns gesendet. Das ist anders als bei Block Unblock:
+### Brainiac
 
 - **Spielerprofile:** Für jeden Spieler speichert das Spiel den Namen, das Geburtsdatum, die Ausbildung, ob und in welchem Bereich gearbeitet wird, und das gewählte Bild. Es nutzt diese Angaben nur, um passende Fragen auszuwählen und das Mindestalter von 13 Jahren zu prüfen. Ein Spitzname genügt.
 - **Fortschritt:** Das Spiel speichert die Antworten, Level, Serien, Abzeichen und Ergebnisse jedes Spielers sowie Ihre Einstellungen.
 - **Speicherort:** auf Ihrem Gerät und, falls Sie sie nutzen, in Ihrer eigenen Android-Sicherung, wie oben beschrieben. Wir erhalten diese Daten nie.
 - **Löschen:** „Spieler löschen“ entfernt einen Spieler, und „Fortschritt zurücksetzen“ in den Einstellungen löscht den Fortschritt. Wenn Sie die App-Daten löschen oder das Spiel deinstallieren, wird alles von Ihrem Gerät entfernt, außer Ergebnisbildern, die Sie geteilt haben.
 - **Ergebnis teilen:** Dies öffnet das Teilen-Menü von Android mit einem kurzen Text und einem Bild Ihres Ergebnisses. Ab Android 10 wird das Bild außerdem im Ordner Pictures/Brainiac auf Ihrem Telefon gespeichert und bleibt dort, bis Sie es löschen. Sie wählen die App und die Person aus; wir erhalten nichts davon.
-- **Nicht in Brainiac:** Es gibt keine tägliche Erinnerung, und das Spiel fragt nicht bei Google Play nach Updates.
 
 ## Werbung
 

@@ -1,8 +1,8 @@
 # Nutzungsbedingungen
 
-*Veröffentlicht von XByte · Gültig ab 29. Dezember 2026*
+*Veröffentlicht von XByte · Gültig ab 30. Dezember 2026*
 
-Diese Bedingungen gelten für die XByte-Website (xbyte-in.github.io) und für die von XByte veröffentlichten Spiele und Apps, einschließlich Block Unblock (zusammen die „Dienste“). Mit der Installation oder Nutzung der Dienste stimmen Sie diesen Bedingungen zu. Wenn Sie nicht zustimmen, nutzen Sie die Dienste bitte nicht.
+Diese Bedingungen gelten für die XByte-Website (xbyte-in.github.io) und für die von XByte veröffentlichten Spiele und Apps (zusammen die „Dienste“). Mit der Installation oder Nutzung der Dienste stimmen Sie diesen Bedingungen zu. Wenn Sie nicht zustimmen, nutzen Sie die Dienste bitte nicht.
 
 ## Nutzung der Dienste
 
@@ -18,6 +18,21 @@ Unsere Spiele zeigen derzeit keine Werbung. Wie unsere Spiele mit Daten umgehen,
 
 Unsere Spiele haben keine Konten. Ihr Fortschritt wird auf Ihrem Gerät gespeichert und, falls Sie es nutzen, im Backup Ihres Handys. Wir bewahren keine Kopie davon auf und können daher keinen Fortschritt wiederherstellen, der verloren geht, wenn Sie die Daten der App löschen, das Spiel deinstallieren oder ohne Backup das Gerät wechseln.
 
+## Bedingungen für die einzelnen Spiele
+
+### Block Unblock
+
+- **Preis:** kostenlos herunterzuladen und zu spielen. Derzeit gibt es keine In-App-Käufe und keine Werbung.
+- **Alter:** ab 13 Jahren.
+- **Internet:** Sie können ohne Verbindung spielen.
+
+### Brainiac
+
+- **Preis:** kostenlos herunterzuladen und zu spielen. Derzeit gibt es keine In-App-Käufe und keine Werbung.
+- **Alter:** ab 13 Jahren. Das Spiel fragt dazu das Geburtsdatum jedes Spielers ab.
+- **Internet:** Sie können ohne Verbindung spielen.
+- **Fragen und Antworten:** Sie dienen der Unterhaltung und dem Lernen. Sie können Fehler enthalten und sind keine fachliche Beratung.
+
 ## Was Sie nicht tun dürfen
 
 - Die Dienste kopieren, verändern, weiterverkaufen oder weiterverbreiten oder sie zurückentwickeln (Reverse Engineering), außer soweit das Gesetz dies ausdrücklich erlaubt.
@@ -27,7 +42,7 @@ Unsere Spiele haben keine Konten. Ihr Fortschritt wird auf Ihrem Gerät gespeich
 
 ## Geistiges Eigentum
 
-Die Dienste, einschließlich ihres Codes, ihres Designs, ihrer Grafiken, Töne und Texte sowie der Namen und Logos von XByte und Block Unblock, gehören XByte oder seinen Lizenzgebern und sind gesetzlich geschützt. Diese Bedingungen geben Ihnen daran keine Rechte außer der oben genannten Lizenz.
+Die Dienste, einschließlich ihres Codes, ihres Designs, ihrer Grafiken, Töne und Texte sowie der Namen und Logos von XByte und seinen Spielen, gehören XByte oder seinen Lizenzgebern und sind gesetzlich geschützt. Diese Bedingungen geben Ihnen daran keine Rechte außer der oben genannten Lizenz.
 
 ## Dienste Dritter
 

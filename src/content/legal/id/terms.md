@@ -1,8 +1,8 @@
 # Ketentuan Penggunaan
 
-*Diterbitkan oleh XByte · Berlaku sejak 29 Desember 2026*
+*Diterbitkan oleh XByte · Berlaku sejak 30 Desember 2026*
 
-Ketentuan ini berlaku untuk situs web XByte (xbyte-in.github.io) serta game dan aplikasi yang diterbitkan oleh XByte, termasuk Block Unblock (secara bersama-sama disebut "layanan"). Dengan memasang atau menggunakan layanan, Anda menyetujui ketentuan ini. Jika Anda tidak setuju, mohon jangan menggunakannya.
+Ketentuan ini berlaku untuk situs web XByte (xbyte-in.github.io) serta game dan aplikasi yang diterbitkan oleh XByte (secara bersama-sama disebut "layanan"). Dengan memasang atau menggunakan layanan, Anda menyetujui ketentuan ini. Jika Anda tidak setuju, mohon jangan menggunakannya.
 
 ## Menggunakan layanan
 
@@ -18,6 +18,21 @@ Saat ini game kami tidak menampilkan iklan. Cara game kami menangani data dijela
 
 Game kami tidak memiliki akun. Kemajuan Anda disimpan di perangkat Anda dan, jika Anda memakainya, di cadangan bawaan ponsel Anda. Kami tidak menyimpan salinannya, sehingga kami tidak dapat memulihkan kemajuan yang hilang saat Anda menghapus data aplikasi, menghapus instalan game, atau berganti perangkat tanpa cadangan.
 
+## Ketentuan untuk setiap game
+
+### Block Unblock
+
+- **Harga:** gratis diunduh dan dimainkan. Saat ini tidak ada pembelian dalam aplikasi dan tidak ada iklan.
+- **Usia:** 13 tahun ke atas.
+- **Internet:** Anda dapat bermain tanpa koneksi.
+
+### Brainiac
+
+- **Harga:** gratis diunduh dan dimainkan. Saat ini tidak ada pembelian dalam aplikasi dan tidak ada iklan.
+- **Usia:** 13 tahun ke atas. Game meminta tanggal lahir setiap pemain untuk memeriksanya.
+- **Internet:** Anda dapat bermain tanpa koneksi.
+- **Pertanyaan dan jawaban:** dibuat untuk hiburan dan belajar. Isinya mungkin mengandung kesalahan dan bukan nasihat profesional.
+
 ## Hal yang tidak boleh Anda lakukan
 
 - Menyalin, mengubah, menjual kembali, atau mendistribusikan ulang layanan, atau merekayasa baliknya, kecuali apabila hukum secara tegas mengizinkannya.
@@ -27,7 +42,7 @@ Game kami tidak memiliki akun. Kemajuan Anda disimpan di perangkat Anda dan, jik
 
 ## Kekayaan intelektual
 
-Layanan, termasuk kode, desain, grafis, suara, teks, serta nama dan logo XByte dan Block Unblock, adalah milik XByte atau pemberi lisensinya dan dilindungi oleh hukum. Ketentuan ini tidak memberi Anda hak apa pun atasnya selain lisensi di atas.
+Layanan, termasuk kode, desain, grafis, suara, teks, serta nama dan logo XByte dan game-gamenya, adalah milik XByte atau pemberi lisensinya dan dilindungi oleh hukum. Ketentuan ini tidak memberi Anda hak apa pun atasnya selain lisensi di atas.
 
 ## Layanan pihak ketiga
 

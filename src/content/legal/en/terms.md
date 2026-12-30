@@ -1,8 +1,8 @@
 # Terms of Use
 
-*Published by XByte · Effective 29 December 2026*
+*Published by XByte · Effective 30 December 2026*
 
-These terms apply to the XByte website (xbyte-in.github.io) and to the games and apps published by XByte, including Block Unblock (together, the "services"). By installing or using the services you agree to these terms. If you do not agree, please do not use them.
+These terms apply to the XByte website (xbyte-in.github.io) and to the games and apps published by XByte (together, the "services"). By installing or using the services you agree to these terms. If you do not agree, please do not use them.
 
 ## Using the services
 
@@ -18,6 +18,21 @@ Our games currently show no ads. How our games handle data is explained in our [
 
 Our games have no accounts. Your progress is saved on your device and, if you use it, in your phone's own backup. We keep no copy of it, so we cannot restore progress that is lost when you clear the app's data, uninstall the game or change devices without a backup.
 
+## Terms for each game
+
+### Block Unblock
+
+- **Price:** free to download and play. It currently has no in-app purchases and no ads.
+- **Age:** 13 and over.
+- **Internet:** you can play without a connection.
+
+### Brainiac
+
+- **Price:** free to download and play. It currently has no in-app purchases and no ads.
+- **Age:** 13 and over. The game asks for each player's date of birth to check this.
+- **Internet:** you can play without a connection.
+- **Questions and answers:** they are for fun and learning. They may contain mistakes and are not professional advice.
+
 ## What you must not do
 
 - Copy, modify, resell or redistribute the services, or reverse engineer them, except where the law expressly allows it.
@@ -27,7 +42,7 @@ Our games have no accounts. Your progress is saved on your device and, if you us
 
 ## Intellectual property
 
-The services, including their code, design, graphics, sounds, text and the XByte and Block Unblock names and logos, belong to XByte or its licensors and are protected by law. These terms give you no rights in them other than the licence above.
+The services, including their code, design, graphics, sounds, text and the names and logos of XByte and its games, belong to XByte or its licensors and are protected by law. These terms give you no rights in them other than the licence above.
 
 ## Third-party services
 

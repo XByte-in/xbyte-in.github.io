@@ -1,8 +1,8 @@
 # Gebruiksvoorwaarden
 
-*Uitgegeven door XByte · Geldig vanaf 29 december 2026*
+*Uitgegeven door XByte · Geldig vanaf 30 december 2026*
 
-Deze voorwaarden zijn van toepassing op de website van XByte (xbyte-in.github.io) en op de games en apps die XByte uitgeeft, waaronder Block Unblock (samen de "diensten"). Door de diensten te installeren of te gebruiken gaat u akkoord met deze voorwaarden. Als u niet akkoord gaat, gebruik de diensten dan niet.
+Deze voorwaarden zijn van toepassing op de website van XByte (xbyte-in.github.io) en op de games en apps die XByte uitgeeft (samen de "diensten"). Door de diensten te installeren of te gebruiken gaat u akkoord met deze voorwaarden. Als u niet akkoord gaat, gebruik de diensten dan niet.
 
 ## Gebruik van de diensten
 
@@ -18,6 +18,21 @@ Onze games tonen momenteel geen advertenties. Hoe onze games met gegevens omgaan
 
 Onze games hebben geen accounts. Uw voortgang wordt opgeslagen op uw apparaat en, als u die gebruikt, in de eigen back-up van uw telefoon. Wij bewaren er geen kopie van en kunnen daarom geen voortgang herstellen die verloren gaat wanneer u de gegevens van de app wist, de game verwijdert of zonder back-up van apparaat wisselt.
 
+## Voorwaarden per game
+
+### Block Unblock
+
+- **Prijs:** gratis te downloaden en te spelen. Er zijn momenteel geen in-app-aankopen en geen advertenties.
+- **Leeftijd:** 13 jaar en ouder.
+- **Internet:** u kunt zonder verbinding spelen.
+
+### Brainiac
+
+- **Prijs:** gratis te downloaden en te spelen. Er zijn momenteel geen in-app-aankopen en geen advertenties.
+- **Leeftijd:** 13 jaar en ouder. De game vraagt de geboortedatum van elke speler om dit te controleren.
+- **Internet:** u kunt zonder verbinding spelen.
+- **Vragen en antwoorden:** ze zijn bedoeld voor plezier en om te leren. Ze kunnen fouten bevatten en zijn geen professioneel advies.
+
 ## Wat u niet mag doen
 
 - De diensten kopiëren, wijzigen, doorverkopen of verder verspreiden, of er reverse engineering op toepassen, behalve waar de wet dat uitdrukkelijk toestaat.
@@ -27,7 +42,7 @@ Onze games hebben geen accounts. Uw voortgang wordt opgeslagen op uw apparaat en
 
 ## Intellectueel eigendom
 
-De diensten, inclusief hun code, ontwerp, afbeeldingen, geluiden, tekst en de namen en logo's van XByte en Block Unblock, zijn eigendom van XByte of zijn licentiegevers en zijn wettelijk beschermd. Deze voorwaarden geven u daarop geen andere rechten dan de hierboven genoemde licentie.
+De diensten, inclusief hun code, ontwerp, afbeeldingen, geluiden, tekst en de namen en logo's van XByte en zijn games, zijn eigendom van XByte of zijn licentiegevers en zijn wettelijk beschermd. Deze voorwaarden geven u daarop geen andere rechten dan de hierboven genoemde licentie.
 
 ## Diensten van derden
 

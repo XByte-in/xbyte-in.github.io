@@ -1,8 +1,8 @@
 # Điều khoản sử dụng
 
-*Do XByte công bố · Có hiệu lực từ ngày 29 tháng 12 năm 2026*
+*Do XByte công bố · Có hiệu lực từ ngày 30 tháng 12 năm 2026*
 
-Các điều khoản này áp dụng cho trang web XByte (xbyte-in.github.io) và cho các trò chơi và ứng dụng do XByte phát hành, bao gồm Block Unblock (gọi chung là "dịch vụ"). Khi cài đặt hoặc sử dụng dịch vụ, bạn đồng ý với các điều khoản này. Nếu bạn không đồng ý, vui lòng không sử dụng dịch vụ.
+Các điều khoản này áp dụng cho trang web XByte (xbyte-in.github.io) và cho các trò chơi và ứng dụng do XByte phát hành (gọi chung là "dịch vụ"). Khi cài đặt hoặc sử dụng dịch vụ, bạn đồng ý với các điều khoản này. Nếu bạn không đồng ý, vui lòng không sử dụng dịch vụ.
 
 ## Sử dụng dịch vụ
 
@@ -18,6 +18,21 @@ Hiện tại các trò chơi của chúng tôi không hiển thị quảng cáo.
 
 Các trò chơi của chúng tôi không có tài khoản. Tiến độ của bạn được lưu trên thiết bị của bạn và, nếu bạn có dùng, trong bản sao lưu của chính điện thoại. Chúng tôi không giữ bản sao nào, nên không thể khôi phục tiến độ bị mất khi bạn xóa dữ liệu của ứng dụng, gỡ cài đặt trò chơi hoặc đổi thiết bị mà không có bản sao lưu.
 
+## Điều khoản của từng trò chơi
+
+### Block Unblock
+
+- **Giá:** tải về và chơi miễn phí. Hiện không có giao dịch mua trong ứng dụng và không có quảng cáo.
+- **Độ tuổi:** từ 13 tuổi trở lên.
+- **Internet:** bạn có thể chơi mà không cần kết nối.
+
+### Brainiac
+
+- **Giá:** tải về và chơi miễn phí. Hiện không có giao dịch mua trong ứng dụng và không có quảng cáo.
+- **Độ tuổi:** từ 13 tuổi trở lên. Trò chơi hỏi ngày sinh của từng người chơi để kiểm tra điều này.
+- **Internet:** bạn có thể chơi mà không cần kết nối.
+- **Câu hỏi và câu trả lời:** nhằm mục đích giải trí và học tập. Chúng có thể có sai sót và không phải là tư vấn chuyên môn.
+
 ## Những việc bạn không được làm
 
 - Sao chép, sửa đổi, bán lại hoặc phân phối lại dịch vụ, hoặc dịch ngược dịch vụ, trừ trường hợp pháp luật cho phép một cách rõ ràng.
@@ -27,7 +42,7 @@ Các trò chơi của chúng tôi không có tài khoản. Tiến độ của b�
 
 ## Sở hữu trí tuệ
 
-Dịch vụ, bao gồm mã nguồn, thiết kế, đồ họa, âm thanh, văn bản cùng tên và biểu trưng XByte và Block Unblock, thuộc về XByte hoặc các bên cấp phép của XByte và được pháp luật bảo hộ. Các điều khoản này không trao cho bạn quyền nào đối với chúng ngoài giấy phép nêu trên.
+Dịch vụ, bao gồm mã nguồn, thiết kế, đồ họa, âm thanh, văn bản cùng tên và biểu trưng của XByte và các trò chơi của XByte, thuộc về XByte hoặc các bên cấp phép của XByte và được pháp luật bảo hộ. Các điều khoản này không trao cho bạn quyền nào đối với chúng ngoài giấy phép nêu trên.
 
 ## Dịch vụ của bên thứ ba
 

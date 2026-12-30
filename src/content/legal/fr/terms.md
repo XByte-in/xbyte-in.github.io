@@ -1,8 +1,8 @@
 # Conditions d'utilisation
 
-*Publiées par XByte · En vigueur à compter du 29 décembre 2026*
+*Publiées par XByte · En vigueur à compter du 30 décembre 2026*
 
-Les présentes conditions s'appliquent au site web de XByte (xbyte-in.github.io) ainsi qu'aux jeux et applications publiés par XByte, y compris Block Unblock (ensemble, les « services »). En installant ou en utilisant les services, vous acceptez ces conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser les services.
+Les présentes conditions s'appliquent au site web de XByte (xbyte-in.github.io) ainsi qu'aux jeux et applications publiés par XByte (ensemble, les « services »). En installant ou en utilisant les services, vous acceptez ces conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser les services.
 
 ## Utilisation des services
 
@@ -18,6 +18,21 @@ Nos jeux n'affichent actuellement aucune publicité. La manière dont nos jeux t
 
 Nos jeux ne comportent aucun compte. Votre progression est enregistrée sur votre appareil et, si vous l'utilisez, dans la sauvegarde propre à votre téléphone. Nous n'en conservons aucune copie ; nous ne pouvons donc pas restaurer une progression perdue lorsque vous effacez les données de l'application, désinstallez le jeu ou changez d'appareil sans sauvegarde.
 
+## Conditions propres à chaque jeu
+
+### Block Unblock
+
+- **Prix :** téléchargement et jeu gratuits. Il ne comporte actuellement ni achats intégrés ni publicité.
+- **Âge :** 13 ans et plus.
+- **Internet :** vous pouvez jouer sans connexion.
+
+### Brainiac
+
+- **Prix :** téléchargement et jeu gratuits. Il ne comporte actuellement ni achats intégrés ni publicité.
+- **Âge :** 13 ans et plus. Le jeu demande la date de naissance de chaque joueur pour le vérifier.
+- **Internet :** vous pouvez jouer sans connexion.
+- **Questions et réponses :** elles sont destinées au divertissement et à l'apprentissage. Elles peuvent contenir des erreurs et ne constituent pas un avis professionnel.
+
 ## Ce que vous ne devez pas faire
 
 - Copier, modifier, revendre ou redistribuer les services, ou en faire l'ingénierie inverse, sauf dans les cas où la loi l'autorise expressément.
@@ -27,7 +42,7 @@ Nos jeux ne comportent aucun compte. Votre progression est enregistrée sur votr
 
 ## Propriété intellectuelle
 
-Les services, y compris leur code, leur conception, leurs graphismes, leurs sons, leurs textes ainsi que les noms et logos XByte et Block Unblock, appartiennent à XByte ou à ses concédants de licence et sont protégés par la loi. Les présentes conditions ne vous confèrent aucun droit sur ces éléments en dehors de la licence ci-dessus.
+Les services, y compris leur code, leur conception, leurs graphismes, leurs sons, leurs textes ainsi que les noms et logos de XByte et de ses jeux, appartiennent à XByte ou à ses concédants de licence et sont protégés par la loi. Les présentes conditions ne vous confèrent aucun droit sur ces éléments en dehors de la licence ci-dessus.
 
 ## Services tiers
 

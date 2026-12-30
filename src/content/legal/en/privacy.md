@@ -1,8 +1,8 @@
 # Privacy Policy
 
-*Published by XByte · Effective 29 December 2026*
+*Published by XByte · Effective 30 December 2026*
 
-This policy explains what information is handled when you play Block Unblock (the "game") on Android or visit the XByte website (xbyte-in.github.io), and the choices you have. It also covers Brainiac, our quiz and puzzle game for Android. Everything below applies to Brainiac too, except where the "Brainiac" section says otherwise.
+This policy explains what information is handled when you play one of XByte's games for Android (the "game") or visit the XByte website (xbyte-in.github.io), and the choices you have. The general sections apply to every game. What is particular to one game is in its own section under "Information about each game"; where the two differ, the game's own section applies.
 
 ## Summary
 
@@ -13,27 +13,27 @@ This policy explains what information is handled when you play Block Unblock (th
 
 ## Information stored on your device
 
-Your best score, current levels, stars, stickers, daily streak, weekly goal and settings (sound, volume, vibration, theme, language, block colours, pattern marks, relax mode, keep-screen-on, daily reminder) are saved on your device so the game can remember them. This data is not sent to us. It is removed from your device when you use "Reset progress" in Settings, clear the app's data, or uninstall the game.
+The game saves your progress and settings on your device so it can remember them. This data is not sent to us. It is removed from your device when you clear the app's data or uninstall the game. What each game saves is listed in its own section below.
 
 **Android backup:** if backup is switched on in your phone's settings, Android includes this saved data in the backup it keeps in your own Google account, and puts it back when you reinstall the game or set up a new phone. The game has no sign-in of its own and we cannot see or reach that backup. You can switch backup off, or delete the backed-up data, in your phone's settings or your Google account.
 
-## Daily reminder, vibration and sharing
+## Information about each game
 
+### Block Unblock
+
+- **Progress:** Your best score, current levels, stars, stickers, daily streak, weekly goal and settings (sound, volume, vibration, theme, language, block colours, pattern marks, relax mode, keep-screen-on, daily reminder) are saved on your device so the game can remember them. This data is not sent to us. It is removed from your device when you use "Reset progress" in Settings, clear the app's data, or uninstall the game.
 - **Daily reminder (optional, off by default):** if you switch it on in Settings, the game asks Android for permission to show notifications and schedules one notification a day on your phone. The reminder is created and kept on your device; nothing about it is sent to us.
 - **Vibration:** the game can make your phone vibrate briefly on wins. You can turn this off in Settings. No data is collected.
 - **Share my progress:** this opens Android's own share sheet with a short text (your level, stars and streak, and a link to the game). You choose the app and the person; the game does not send it anywhere itself and we do not receive it.
 - **Updates:** the game may ask Google Play whether a newer version is available. This is handled by Google Play.
 
-## Brainiac
-
-Brainiac has no accounts either, and what you enter in it is not sent to us. This is what differs from Block Unblock:
+### Brainiac
 
 - **Player profiles:** for each player, the game saves the name, date of birth, education, whether the player works and in which field, and the chosen picture. It uses this only to choose suitable questions and to check the minimum age of 13. A nickname is enough.
 - **Progress:** the game saves each player's answers, levels, streaks, badges and results, and your settings.
 - **Where it is kept:** on your device and, if you use it, in your own Android backup, as described above. We never receive it.
 - **Deleting it:** "Delete player" removes a player, and "Reset progress" in Settings clears the progress. Clearing the app's data or uninstalling the game removes everything from your device, except result pictures you have shared.
 - **Sharing a result:** this opens Android's own share sheet with a short text and a picture of your result. On Android 10 and later, the picture is also saved in the Pictures/Brainiac folder on your phone and stays there until you delete it. You choose the app and the person; we do not receive it.
-- **Not in Brainiac:** there is no daily reminder, and the game does not ask Google Play about updates.
 
 ## Advertising
 

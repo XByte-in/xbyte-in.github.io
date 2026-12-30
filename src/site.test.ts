@@ -5,7 +5,7 @@ import { games, screenshotUrls } from './data/games'
 import { describe, expect, it } from 'vitest'
 import { isPhone, mailtoLink, webComposeLink } from './email'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
-import { parseMarkdown } from './markdown'
+import { parseMarkdown, sectionId } from './markdown'
 import { buildPath, localizeHref, parsePath } from './paths'
 import { excerpt, pageMeta, sitemapXml } from './seo'
 import { choiceToSave, resolveTheme } from './theme'
@@ -68,6 +68,15 @@ describe('translations', () => {
   const pages = LOCALES.flatMap((l) => ['privacy', 'terms'].map((name) => [l.code, name] as const))
   it.each(pages)('%s %s page has the same structure and links as English', (code, name) => {
     expect(shape(read(`./content/legal/${code}/${name}.md`))).toEqual(shape(read(`./content/legal/en/${name}.md`)))
+  })
+})
+
+describe('the section of each game', () => {
+  const pages = LOCALES.flatMap((l) => ['privacy', 'terms'].map((name) => [l.code, name] as const))
+  it.each(pages)('%s %s page has one for every game, in the home page’s order, with text in it', (code, name) => {
+    const blocks = parseMarkdown(read(`./content/legal/${code}/${name}.md`))
+    const sections = blocks.flatMap((b, i) => (b.type === 'h3' ? [{ id: sectionId(b.text), next: blocks[i + 1]?.type }] : []))
+    expect(sections).toEqual(games.map((game) => ({ id: game.id, next: 'ul' })))
   })
 })
 

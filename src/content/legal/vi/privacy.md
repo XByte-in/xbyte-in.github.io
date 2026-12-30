@@ -1,8 +1,8 @@
 # Chính sách quyền riêng tư
 
-*Do XByte công bố · Có hiệu lực từ ngày 29 tháng 12 năm 2026*
+*Do XByte công bố · Có hiệu lực từ ngày 30 tháng 12 năm 2026*
 
-Chính sách này giải thích những thông tin nào được xử lý khi bạn chơi Block Unblock ("trò chơi") trên Android hoặc truy cập trang web XByte (xbyte-in.github.io), cũng như các lựa chọn bạn có. Chính sách này cũng áp dụng cho Brainiac, trò chơi câu đố và giải đố của chúng tôi trên Android. Mọi nội dung dưới đây cũng áp dụng cho Brainiac, trừ khi mục "Brainiac" nêu khác.
+Chính sách này giải thích những thông tin nào được xử lý khi bạn chơi một trong các trò chơi của XByte trên Android ("trò chơi") hoặc truy cập trang web XByte (xbyte-in.github.io), cũng như các lựa chọn bạn có. Các mục chung áp dụng cho mọi trò chơi. Nội dung riêng của từng trò chơi nằm trong mục của trò chơi đó, dưới phần "Thông tin về từng trò chơi"; nếu có khác biệt, mục của trò chơi sẽ được áp dụng.
 
 ## Tóm tắt
 
@@ -13,27 +13,27 @@ Chính sách này giải thích những thông tin nào được xử lý khi b�
 
 ## Thông tin được lưu trên thiết bị của bạn
 
-Điểm cao nhất, các màn hiện tại, sao, hình dán, chuỗi ngày, mục tiêu hằng tuần và cài đặt của bạn (âm thanh, âm lượng, rung, giao diện, ngôn ngữ, màu khối, dấu hoa văn, chế độ thư giãn, luôn bật màn hình, nhắc nhở hằng ngày) được lưu trên thiết bị của bạn để trò chơi có thể ghi nhớ. Dữ liệu này không được gửi cho chúng tôi. Dữ liệu sẽ bị xóa khỏi thiết bị của bạn khi bạn dùng "Đặt lại tiến trình" trong Cài đặt, xóa dữ liệu của ứng dụng hoặc gỡ cài đặt trò chơi.
+Trò chơi lưu tiến trình và cài đặt của bạn trên thiết bị của bạn để có thể ghi nhớ. Dữ liệu này không được gửi cho chúng tôi. Dữ liệu sẽ bị xóa khỏi thiết bị của bạn khi bạn xóa dữ liệu của ứng dụng hoặc gỡ cài đặt trò chơi. Những gì mỗi trò chơi lưu được nêu trong mục riêng của trò chơi đó bên dưới.
 
 **Sao lưu Android:** nếu tính năng sao lưu được bật trong phần cài đặt của điện thoại, Android sẽ đưa dữ liệu đã lưu này vào bản sao lưu mà Android giữ trong Tài khoản Google của chính bạn, và khôi phục dữ liệu khi bạn cài đặt lại trò chơi hoặc thiết lập điện thoại mới. Trò chơi không có tính năng đăng nhập riêng và chúng tôi không thể xem hay truy cập bản sao lưu đó. Bạn có thể tắt tính năng sao lưu, hoặc xóa dữ liệu đã sao lưu, trong phần cài đặt của điện thoại hoặc trong Tài khoản Google của bạn.
 
-## Nhắc nhở hằng ngày, rung và chia sẻ
+## Thông tin về từng trò chơi
 
+### Block Unblock
+
+- **Tiến trình:** Điểm cao nhất, các màn hiện tại, sao, hình dán, chuỗi ngày, mục tiêu hằng tuần và cài đặt của bạn (âm thanh, âm lượng, rung, giao diện, ngôn ngữ, màu khối, dấu hoa văn, chế độ thư giãn, luôn bật màn hình, nhắc nhở hằng ngày) được lưu trên thiết bị của bạn để trò chơi có thể ghi nhớ. Dữ liệu này không được gửi cho chúng tôi. Dữ liệu sẽ bị xóa khỏi thiết bị của bạn khi bạn dùng "Đặt lại tiến trình" trong Cài đặt, xóa dữ liệu của ứng dụng hoặc gỡ cài đặt trò chơi.
 - **Nhắc nhở hằng ngày (tùy chọn, mặc định tắt):** nếu bạn bật tính năng này trong Cài đặt, trò chơi sẽ xin Android quyền hiển thị thông báo và lên lịch một thông báo mỗi ngày trên điện thoại của bạn. Lời nhắc được tạo và lưu trên thiết bị của bạn; không có thông tin nào về nó được gửi cho chúng tôi.
 - **Rung:** trò chơi có thể làm điện thoại của bạn rung nhẹ khi bạn thắng. Bạn có thể tắt tính năng này trong Cài đặt. Không có dữ liệu nào được thu thập.
 - **Chia sẻ tiến độ:** tính năng này mở bảng chia sẻ của chính Android kèm một đoạn văn bản ngắn (màn chơi, số sao và chuỗi ngày của bạn, cùng một liên kết đến trò chơi). Bạn chọn ứng dụng và người nhận; trò chơi không tự gửi nội dung đó đi đâu và chúng tôi không nhận được nó.
 - **Cập nhật:** trò chơi có thể hỏi Google Play xem đã có phiên bản mới hơn hay chưa. Việc này do Google Play xử lý.
 
-## Brainiac
-
-Brainiac cũng không có tài khoản và những gì bạn nhập vào không được gửi cho chúng tôi. Đây là những điểm khác với Block Unblock:
+### Brainiac
 
 - **Hồ sơ người chơi:** với mỗi người chơi, trò chơi lưu tên, ngày sinh, trình độ học vấn, việc người chơi có đi làm hay không và trong lĩnh vực nào, cùng hình ảnh đã chọn. Trò chơi chỉ dùng các thông tin này để chọn câu hỏi phù hợp và kiểm tra độ tuổi tối thiểu là 13. Bạn chỉ cần nhập biệt danh.
 - **Tiến trình:** trò chơi lưu câu trả lời, cấp độ, chuỗi ngày, huy hiệu và kết quả của từng người chơi, cùng các cài đặt của bạn.
 - **Nơi lưu trữ:** trên thiết bị của bạn và, nếu bạn sử dụng, trong bản sao lưu Android của chính bạn, như mô tả ở trên. Chúng tôi không bao giờ nhận được dữ liệu này.
 - **Xóa dữ liệu:** "Xóa người chơi" xóa một người chơi, còn "Đặt lại tiến trình" trong Cài đặt xóa tiến trình. Xóa dữ liệu ứng dụng hoặc gỡ cài đặt trò chơi sẽ xóa mọi thứ khỏi thiết bị, trừ các hình ảnh kết quả bạn đã chia sẻ.
 - **Chia sẻ kết quả:** tính năng này mở bảng chia sẻ của chính Android kèm một đoạn văn bản ngắn và hình ảnh kết quả của bạn. Trên Android 10 trở lên, hình ảnh còn được lưu trong thư mục Pictures/Brainiac trên điện thoại và ở đó cho đến khi bạn xóa. Bạn chọn ứng dụng và người nhận; chúng tôi không nhận được gì.
-- **Không có trong Brainiac:** không có nhắc nhở hằng ngày và trò chơi không hỏi Google Play về bản cập nhật.
 
 ## Quảng cáo
 

@@ -1,8 +1,8 @@
 # Termini di utilizzo
 
-*Pubblicati da XByte · In vigore dal 29 dicembre 2026*
+*Pubblicati da XByte · In vigore dal 30 dicembre 2026*
 
-I presenti termini si applicano al sito web di XByte (xbyte-in.github.io) e ai giochi e alle app pubblicati da XByte, compreso Block Unblock (nel loro insieme, i "servizi"). Installando o utilizzando i servizi, l'utente accetta i presenti termini. Chi non li accetta è pregato di non utilizzare i servizi.
+I presenti termini si applicano al sito web di XByte (xbyte-in.github.io) e ai giochi e alle app pubblicati da XByte (nel loro insieme, i "servizi"). Installando o utilizzando i servizi, l'utente accetta i presenti termini. Chi non li accetta è pregato di non utilizzare i servizi.
 
 ## Utilizzo dei servizi
 
@@ -18,6 +18,21 @@ Attualmente i nostri giochi non mostrano annunci. Il modo in cui i nostri giochi
 
 I nostri giochi non prevedono account. I progressi dell'utente sono salvati sul suo dispositivo e, se l'utente lo usa, nel backup del telefono stesso. Non ne conserviamo alcuna copia, pertanto non possiamo ripristinare i progressi persi quando l'utente cancella i dati dell'app, disinstalla il gioco o cambia dispositivo senza un backup.
 
+## Condizioni dei singoli giochi
+
+### Block Unblock
+
+- **Prezzo:** si scarica e si gioca gratis. Attualmente non contiene acquisti in-app né annunci.
+- **Età:** dai 13 anni in su.
+- **Internet:** si può giocare senza connessione.
+
+### Brainiac
+
+- **Prezzo:** si scarica e si gioca gratis. Attualmente non contiene acquisti in-app né annunci.
+- **Età:** dai 13 anni in su. Il gioco chiede la data di nascita di ogni giocatore per verificarlo.
+- **Internet:** si può giocare senza connessione.
+- **Domande e risposte:** servono per divertirsi e imparare. Possono contenere errori e non costituiscono una consulenza professionale.
+
 ## Che cosa l'utente non deve fare
 
 - Copiare, modificare, rivendere o ridistribuire i servizi, o sottoporli a reverse engineering, salvo nei casi in cui la legge lo consenta espressamente.
@@ -27,7 +42,7 @@ I nostri giochi non prevedono account. I progressi dell'utente sono salvati sul 
 
 ## Proprietà intellettuale
 
-I servizi, compresi il codice, il design, la grafica, i suoni, i testi nonché i nomi e i loghi XByte e Block Unblock, appartengono a XByte o ai suoi licenzianti e sono protetti dalla legge. I presenti termini non conferiscono all'utente alcun diritto su di essi al di fuori della licenza di cui sopra.
+I servizi, compresi il codice, il design, la grafica, i suoni, i testi nonché i nomi e i loghi di XByte e dei suoi giochi, appartengono a XByte o ai suoi licenzianti e sono protetti dalla legge. I presenti termini non conferiscono all'utente alcun diritto su di essi al di fuori della licenza di cui sopra.
 
 ## Servizi di terze parti
 

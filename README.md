@@ -86,7 +86,16 @@ If the workflow fails, the live site stays as it was. Read the failed step's log
    themes as `screens/<language>/<dark|light>/<name>.webp`.
 2. Its texts in **every** file in `src/locales/`.
 3. An entry in `src/data/games.ts`.
-4. If it handles data differently from Block Unblock, the privacy policy in all 18 languages.
+4. Its own section, a `### <Game name>` heading and a list under it, in the privacy policy ("Information about
+   each game") and in the terms of use ("Terms for each game"), in all 18 languages, with a new effective date.
+   Say there what the game saves, which phone features it uses, and its price, age and ads. If a general section is
+   not true for the new game, correct that too. `npm test` fails while a game has no section.
+
+### Games open and close
+
+Each game is a section that opens and closes, on the home page and in both legal pages, so the pages stay short as
+games are added. On the home page the first game starts open. A link to a game's section opens it: `/#brainiac`,
+`/privacy/#brainiac`, `/terms/#brainiac`. The general parts of the legal pages apply to every game.
 
 ## Commands
 
@@ -176,7 +185,7 @@ opens in a new tab. Phones use `mailto:` alone (`src/email.ts`).
 | Colours, spacing, layout | `src/styles.css` |
 | Titles, descriptions, link previews, structured data | `src/seo.ts` |
 
-The legal pages use a small subset of Markdown: `#`/`##` headings, paragraphs, `-` lists, pipe tables,
+The legal pages use a small subset of Markdown: `#`/`##` headings, `###` for a game's collapsible section, paragraphs, `-` lists, pipe tables,
 `**bold**`, `*italic*` and `[text](url)`. Nothing else is rendered. English is the version that applies; the
 translated pages say so at the top. A change to a policy needs a new effective date in all 18 files.
 

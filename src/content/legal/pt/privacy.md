@@ -1,8 +1,8 @@
 # Política de Privacidade
 
-*Publicada pela XByte · Em vigor a partir de 29 de dezembro de 2026*
+*Publicada pela XByte · Em vigor a partir de 30 de dezembro de 2026*
 
-Esta política explica quais informações são tratadas quando você joga Block Unblock (o "jogo") no Android ou visita o site da XByte (xbyte-in.github.io), e quais são as suas opções. Ela também abrange o Brainiac, nosso jogo de perguntas e quebra-cabeças para Android. Tudo o que segue vale também para o Brainiac, exceto quando a seção "Brainiac" disser o contrário.
+Esta política explica quais informações são tratadas quando você joga um dos jogos da XByte para Android (o "jogo") ou visita o site da XByte (xbyte-in.github.io), e quais são as suas opções. As seções gerais valem para todos os jogos. O que é próprio de um jogo está na seção dele, em "Informações sobre cada jogo"; se houver diferença, vale a seção do jogo.
 
 ## Resumo
 
@@ -13,27 +13,27 @@ Esta política explica quais informações são tratadas quando você joga Block
 
 ## Informações armazenadas no seu aparelho
 
-Seu recorde, níveis atuais, estrelas, figurinhas, sequência diária, meta semanal e configurações (som, volume, vibração, tema, idioma, cores dos blocos, marcas de padrão, modo relaxante, manter tela ligada, lembrete diário) são salvos no seu aparelho para que o jogo possa lembrá-los. Esses dados não são enviados para nós. Eles são removidos do seu aparelho quando você usa "Redefinir progresso" nas Configurações, limpa os dados do app ou desinstala o jogo.
+O jogo salva seu progresso e suas configurações no seu aparelho para poder lembrá-los. Esses dados não são enviados para nós. Eles são removidos do seu aparelho quando você limpa os dados do app ou desinstala o jogo. O que cada jogo salva está indicado abaixo, na seção dele.
 
 **Backup do Android:** se o backup estiver ativado nas configurações do seu celular, o Android inclui esses dados salvos no backup que mantém na sua própria Conta do Google e os restaura quando você reinstala o jogo ou configura um celular novo. O jogo não tem login próprio e não podemos ver nem acessar esse backup. Você pode desativar o backup, ou excluir os dados salvos nele, nas configurações do seu celular ou na sua Conta do Google.
 
-## Lembrete diário, vibração e compartilhamento
+## Informações sobre cada jogo
 
+### Block Unblock
+
+- **Progresso:** Seu recorde, níveis atuais, estrelas, figurinhas, sequência diária, meta semanal e configurações (som, volume, vibração, tema, idioma, cores dos blocos, marcas de padrão, modo relaxante, manter tela ligada, lembrete diário) são salvos no seu aparelho para que o jogo possa lembrá-los. Esses dados não são enviados para nós. Eles são removidos do seu aparelho quando você usa "Redefinir progresso" nas Configurações, limpa os dados do app ou desinstala o jogo.
 - **Lembrete diário (opcional, desativado por padrão):** se você o ativar nas Configurações, o jogo pede ao Android permissão para exibir notificações e agenda uma notificação por dia no seu celular. O lembrete é criado e mantido no seu aparelho; nada sobre ele é enviado para nós.
 - **Vibração:** o jogo pode fazer seu celular vibrar brevemente quando você vence. Você pode desativar isso nas Configurações. Nenhum dado é coletado.
 - **Compartilhar meu progresso:** abre o menu de compartilhamento do próprio Android com um texto curto (seu nível, estrelas e sequência, e um link para o jogo). Você escolhe o app e a pessoa; o jogo não envia esse texto por conta própria a lugar nenhum e nós não o recebemos.
 - **Atualizações:** o jogo pode consultar o Google Play para saber se há uma versão mais recente disponível. Isso é feito pelo Google Play.
 
-## Brainiac
-
-O Brainiac também não tem contas, e o que você informa nele não é enviado para nós. Estas são as diferenças em relação ao Block Unblock:
+### Brainiac
 
 - **Perfis de jogador:** para cada jogador, o jogo salva o nome, a data de nascimento, a escolaridade, se trabalha e em que área, e a imagem escolhida. Ele usa esses dados apenas para escolher perguntas adequadas e verificar a idade mínima de 13 anos. Um apelido é suficiente.
 - **Progresso:** o jogo salva as respostas, os níveis, as sequências, as medalhas e os resultados de cada jogador, além das suas configurações.
 - **Onde fica guardado:** no seu aparelho e, se você o usar, no seu próprio backup do Android, como descrito acima. Nós nunca recebemos esses dados.
 - **Como excluir:** "Excluir jogador" remove um jogador, e "Redefinir progresso" nas Configurações apaga o progresso. Limpar os dados do app ou desinstalar o jogo remove tudo do seu aparelho, exceto as imagens de resultados que você compartilhou.
 - **Compartilhar um resultado:** abre o menu de compartilhamento do próprio Android com um texto curto e uma imagem do seu resultado. No Android 10 e versões posteriores, a imagem também é salva na pasta Pictures/Brainiac do seu celular e fica lá até você excluí-la. Você escolhe o app e a pessoa; nós não recebemos nada.
-- **O que não existe no Brainiac:** não há lembrete diário, e o jogo não consulta o Google Play sobre atualizações.
 
 ## Publicidade
 

@@ -1,8 +1,8 @@
 # Informativa sulla privacy
 
-*Pubblicata da XByte · In vigore dal 29 dicembre 2026*
+*Pubblicata da XByte · In vigore dal 30 dicembre 2026*
 
-La presente informativa spiega quali informazioni vengono trattate quando l'utente gioca a Block Unblock (il "gioco") su Android o visita il sito web di XByte (xbyte-in.github.io), e quali scelte ha a disposizione. Riguarda anche Brainiac, il nostro gioco di quiz ed enigmi per Android. Tutto quanto segue vale anche per Brainiac, salvo diversa indicazione nella sezione "Brainiac".
+La presente informativa spiega quali informazioni vengono trattate quando l'utente gioca a uno dei giochi di XByte per Android (il "gioco") o visita il sito web di XByte (xbyte-in.github.io), e quali scelte ha a disposizione. Le sezioni generali valgono per tutti i giochi. Ciò che riguarda un solo gioco si trova nella sua sezione, sotto "Informazioni sui singoli giochi"; in caso di differenze, vale la sezione del gioco.
 
 ## In sintesi
 
@@ -13,27 +13,27 @@ La presente informativa spiega quali informazioni vengono trattate quando l'uten
 
 ## Informazioni memorizzate sul dispositivo dell'utente
 
-Il miglior punteggio, i livelli attuali, le stelle, le figurine, la serie giornaliera, l'obiettivo settimanale e le impostazioni (suono, volume, vibrazione, tema, lingua, colori dei blocchi, segni a motivo, modalità relax, schermo sempre acceso, promemoria giornaliero) vengono salvati sul dispositivo dell'utente affinché il gioco possa ricordarli. Questi dati non ci vengono inviati. Vengono rimossi dal dispositivo dell'utente quando l'utente usa "Azzera i progressi" nelle Impostazioni, cancella i dati dell'app o disinstalla il gioco.
+Il gioco salva i progressi e le impostazioni dell'utente sul suo dispositivo per poterli ricordare. Questi dati non ci vengono inviati. Vengono rimossi dal dispositivo quando l'utente cancella i dati dell'app o disinstalla il gioco. Ciò che ogni gioco salva è indicato più avanti, nella sua sezione.
 
 **Backup di Android:** se il backup è attivato nelle impostazioni del telefono dell'utente, Android include questi dati salvati nel backup che conserva nell'Account Google dell'utente e li ripristina quando l'utente reinstalla il gioco o configura un nuovo telefono. Il gioco non ha un proprio accesso e noi non possiamo vedere quel backup né accedervi. L'utente può disattivare il backup, o eliminare i dati salvati nel backup, nelle impostazioni del telefono o nel proprio Account Google.
 
-## Promemoria giornaliero, vibrazione e condivisione
+## Informazioni sui singoli giochi
 
+### Block Unblock
+
+- **Progressi:** Il miglior punteggio, i livelli attuali, le stelle, le figurine, la serie giornaliera, l'obiettivo settimanale e le impostazioni (suono, volume, vibrazione, tema, lingua, colori dei blocchi, segni a motivo, modalità relax, schermo sempre acceso, promemoria giornaliero) vengono salvati sul dispositivo dell'utente affinché il gioco possa ricordarli. Questi dati non ci vengono inviati. Vengono rimossi dal dispositivo dell'utente quando l'utente usa "Azzera i progressi" nelle Impostazioni, cancella i dati dell'app o disinstalla il gioco.
 - **Promemoria giornaliero (facoltativo, disattivato per impostazione predefinita):** se l'utente lo attiva nelle Impostazioni, il gioco chiede ad Android l'autorizzazione a mostrare notifiche e programma una notifica al giorno sul telefono dell'utente. Il promemoria viene creato e conservato sul dispositivo; nessuna informazione al riguardo ci viene inviata.
 - **Vibrazione:** il gioco può far vibrare brevemente il telefono in caso di vittoria. L'utente può disattivare questa funzione nelle Impostazioni. Non viene raccolto alcun dato.
 - **Condividi i miei progressi:** questa funzione apre il menu di condivisione di Android con un breve testo (livello, stelle e serie dell'utente, e un link al gioco). L'utente sceglie l'app e il destinatario; il gioco non invia autonomamente il testo da nessuna parte e noi non lo riceviamo.
 - **Aggiornamenti:** il gioco può chiedere a Google Play se è disponibile una versione più recente. Questa operazione è gestita da Google Play.
 
-## Brainiac
-
-Anche Brainiac non prevede account, e ciò che l'utente vi inserisce non viene inviato a noi. Ecco le differenze rispetto a Block Unblock:
+### Brainiac
 
 - **Profili dei giocatori:** per ogni giocatore il gioco salva il nome, la data di nascita, l'istruzione, se lavora e in quale settore, e l'immagine scelta. Usa questi dati solo per scegliere domande adatte e verificare l'età minima di 13 anni. È sufficiente un soprannome.
 - **Progressi:** il gioco salva le risposte, i livelli, le serie, i distintivi e i risultati di ogni giocatore, oltre alle impostazioni.
 - **Dove sono conservati:** sul dispositivo dell'utente e, se utilizzato, nel suo backup Android, come descritto sopra. Noi non li riceviamo mai.
 - **Eliminazione:** "Elimina giocatore" rimuove un giocatore e "Azzera i progressi" nelle Impostazioni cancella i progressi. Cancellando i dati dell'app o disinstallando il gioco si rimuove tutto dal dispositivo, tranne le immagini dei risultati condivisi.
 - **Condividere un risultato:** questa funzione apre il menu di condivisione di Android con un breve testo e un'immagine del risultato. Su Android 10 e versioni successive l'immagine viene anche salvata nella cartella Pictures/Brainiac del telefono e vi rimane finché l'utente non la elimina. L'utente sceglie l'app e il destinatario; noi non riceviamo nulla.
-- **Non presenti in Brainiac:** non c'è alcun promemoria giornaliero e il gioco non chiede a Google Play se ci sono aggiornamenti.
 
 ## Pubblicità
 

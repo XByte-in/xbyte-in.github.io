@@ -1,8 +1,8 @@
 # Privacybeleid
 
-*Uitgegeven door XByte · Geldig vanaf 29 december 2026*
+*Uitgegeven door XByte · Geldig vanaf 30 december 2026*
 
-Dit beleid legt uit welke informatie wordt verwerkt wanneer u Block Unblock (de "game") op Android speelt of de website van XByte (xbyte-in.github.io) bezoekt, en welke keuzes u hebt. Het geldt ook voor Brainiac, onze quiz- en puzzelgame voor Android. Alles hieronder geldt ook voor Brainiac, tenzij in het gedeelte "Brainiac" iets anders staat.
+Dit beleid legt uit welke informatie wordt verwerkt wanneer u een van de games van XByte voor Android (de "game") speelt of de website van XByte (xbyte-in.github.io) bezoekt, en welke keuzes u hebt. De algemene gedeelten gelden voor elke game. Wat alleen voor één game geldt, staat in het eigen gedeelte van die game onder "Informatie per game"; bij verschillen geldt het gedeelte van de game.
 
 ## Samenvatting
 
@@ -13,27 +13,27 @@ Dit beleid legt uit welke informatie wordt verwerkt wanneer u Block Unblock (de 
 
 ## Informatie die op uw apparaat wordt opgeslagen
 
-Uw beste score, huidige levels, sterren, stickers, dagelijkse reeks, weekdoel en instellingen (geluid, volume, trillen, thema, taal, blokkleuren, patroonmarkeringen, relaxmodus, scherm aan houden, dagelijkse herinnering) worden op uw apparaat opgeslagen zodat de game ze kan onthouden. Deze gegevens worden niet naar ons verzonden. Ze worden van uw apparaat verwijderd wanneer u "Voortgang resetten" in Instellingen gebruikt, de gegevens van de app wist of de game verwijdert.
+De game slaat uw voortgang en instellingen op uw apparaat op om ze te kunnen onthouden. Deze gegevens worden niet naar ons gestuurd. Ze worden van uw apparaat verwijderd wanneer u de gegevens van de app wist of de game verwijdert. Wat elke game opslaat, staat hieronder in het eigen gedeelte van die game.
 
 **Android-back-up:** als back-up in de instellingen van uw telefoon is ingeschakeld, neemt Android deze opgeslagen gegevens op in de back-up die het in uw eigen Google-account bewaart, en zet het ze terug wanneer u de game opnieuw installeert of een nieuwe telefoon instelt. De game heeft geen eigen aanmelding en wij kunnen die back-up niet inzien of bereiken. U kunt de back-up uitschakelen, of de geback-upte gegevens verwijderen, in de instellingen van uw telefoon of in uw Google-account.
 
-## Dagelijkse herinnering, trillen en delen
+## Informatie per game
 
+### Block Unblock
+
+- **Voortgang:** Uw beste score, huidige levels, sterren, stickers, dagelijkse reeks, weekdoel en instellingen (geluid, volume, trillen, thema, taal, blokkleuren, patroonmarkeringen, relaxmodus, scherm aan houden, dagelijkse herinnering) worden op uw apparaat opgeslagen zodat de game ze kan onthouden. Deze gegevens worden niet naar ons verzonden. Ze worden van uw apparaat verwijderd wanneer u "Voortgang resetten" in Instellingen gebruikt, de gegevens van de app wist of de game verwijdert.
 - **Dagelijkse herinnering (optioneel, standaard uit):** als u deze in Instellingen aanzet, vraagt de game Android om toestemming om meldingen te tonen en plant de game één melding per dag op uw telefoon. De herinnering wordt op uw apparaat gemaakt en bewaard; er wordt niets over naar ons verzonden.
 - **Trillen:** de game kan uw telefoon kort laten trillen wanneer u wint. U kunt dit uitzetten in Instellingen. Er worden geen gegevens verzameld.
 - **Deel mijn voortgang:** dit opent het eigen deelmenu van Android met een korte tekst (uw level, sterren en reeks, en een link naar de game). U kiest de app en de persoon; de game verstuurt de tekst zelf nergens naartoe en wij ontvangen hem niet.
 - **Updates:** de game kan Google Play vragen of er een nieuwere versie beschikbaar is. Dit wordt door Google Play afgehandeld.
 
-## Brainiac
-
-Ook Brainiac heeft geen accounts, en wat u erin invult wordt niet naar ons gestuurd. Dit is anders dan bij Block Unblock:
+### Brainiac
 
 - **Spelersprofielen:** voor elke speler bewaart de game de naam, geboortedatum, opleiding, of de speler werkt en in welk vakgebied, en de gekozen afbeelding. De game gebruikt dit alleen om passende vragen te kiezen en de minimumleeftijd van 13 jaar te controleren. Een bijnaam is genoeg.
 - **Voortgang:** de game bewaart de antwoorden, levels, reeksen, badges en resultaten van elke speler, en uw instellingen.
 - **Waar het wordt bewaard:** op uw apparaat en, als u die gebruikt, in uw eigen Android-back-up, zoals hierboven beschreven. Wij ontvangen het nooit.
 - **Verwijderen:** "Speler verwijderen" verwijdert een speler en "Voortgang resetten" in Instellingen wist de voortgang. Als u de app-gegevens wist of de game verwijdert, verdwijnt alles van uw apparaat, behalve resultaatafbeeldingen die u hebt gedeeld.
 - **Een resultaat delen:** dit opent het eigen deelmenu van Android met een korte tekst en een afbeelding van uw resultaat. Op Android 10 en hoger wordt de afbeelding ook opgeslagen in de map Pictures/Brainiac op uw telefoon, waar deze blijft staan tot u hem verwijdert. U kiest de app en de persoon; wij ontvangen niets.
-- **Niet in Brainiac:** er is geen dagelijkse herinnering en de game vraagt Google Play niet naar updates.
 
 ## Advertenties
 

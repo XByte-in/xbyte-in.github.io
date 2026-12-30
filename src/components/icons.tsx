@@ -19,6 +19,9 @@ export const ArrowIcon = (p: SVGProps<SVGSVGElement>) => <Icon {...p}><path d="M
 export const MailIcon = (p: SVGProps<SVGSVGElement>) => (
   <Icon {...p}><rect x="3" y="5" width="18" height="14" rx="2.5" /><path d="M3.5 7l8.5 6 8.5-6" /></Icon>
 )
+export const ChevronIcon = (p: SVGProps<SVGSVGElement>) => (
+  <Icon {...p}><path d="M6 9l6 6 6-6" /></Icon>
+)
 export const GamepadIcon = (p: SVGProps<SVGSVGElement>) => (
   <Icon {...p}><rect x="2.5" y="7" width="19" height="11" rx="5.5" /><path d="M7.5 11v3M6 12.5h3M15.5 11.5h.01M17.5 13.5h.01" /></Icon>
 )
