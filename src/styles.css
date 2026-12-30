@@ -173,7 +173,8 @@ p { text-wrap: pretty; }
 @media (min-width: 1200px) { .hero-art { margin-inline: -45px; } }
 
 @media (max-width: 860px) {
-  .hero-grid { grid-template-columns: 1fr; }
+  /* minmax(0, …): a long word (Japanese, Dutch) must break, not make the column wider than the phone. */
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-art { max-width: 460px; width: 100%; margin-inline: auto; }
 }
 @media (max-width: 420px) {
