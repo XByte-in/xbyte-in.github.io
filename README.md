@@ -94,7 +94,7 @@ If the workflow fails, the live site stays as it was. Read the failed step's log
 ### Games open and close
 
 Each game is a section that opens and closes, on the home page and in both legal pages, so the pages stay short as
-games are added. On the home page the first game starts open. A link to a game's section opens it: `/#brainiac`,
+games are added. On the home page every game starts closed; in the legal pages every game starts open. A link to a game's section opens it: `/#brainiac`,
 `/privacy/#brainiac`, `/terms/#brainiac`. The general parts of the legal pages apply to every game.
 
 ## Commands

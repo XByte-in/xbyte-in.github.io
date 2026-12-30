@@ -4,13 +4,13 @@ import { Link } from '../router'
 import { CheckIcon, ChevronIcon, PlayIcon } from './icons'
 
 /**
- * One game as a section that opens and closes. A link to its #id opens it (src/location.ts). A closed game's text
+ * One game as a section that opens and closes, closed at first. A link to its #id opens it (src/location.ts). A closed game's text
  * is still in the page for search engines, and its pictures are not downloaded until it is opened.
  */
-export function GameCard({ game, open }: { game: Game; open: boolean }) {
+export function GameCard({ game }: { game: Game }) {
   const { locale, t } = useI18n()
   return (
-    <details className="game" id={game.id} open={open}>
+    <details className="game" id={game.id}>
       <summary className="game-head">
         <img className="game-icon" src={game.icon} alt="" width={88} height={88} loading="lazy" />
         <h3>{game.name}</h3>

@@ -64,7 +64,7 @@ export function Home() {
       <section id="games" className="section">
         <div className="container">
           <SectionHead title={t('games.title')} subtitle={t('games.subtitle')} />
-          {games.map((game, index) => <GameCard key={game.id} game={game} open={index === 0} />)}
+          {games.map((game) => <GameCard key={game.id} game={game} />)}
           <div className="more">
             <div className="more-dots" aria-hidden="true"><i /><i /><i /><i /></div>
             <div>

@@ -5,7 +5,8 @@ import { Link } from './router'
 /**
  * A small renderer for the legal pages. It understands only what those files use: "# ", "## " and "### "
  * headings, paragraphs, "- " lists, pipe tables, **bold**, *italic* and [text](url). Anything else is shown as plain text.
- * A "### " heading is one game's section: it is shown as a section that opens and closes, up to the next heading.
+ * A "### " heading is one game's section: it is shown as a section that opens and closes, open at first, up to the next
+ * heading.
  */
 export type Block =
   | { type: 'h1' | 'h2' | 'h3' | 'p'; text: string }
@@ -110,7 +111,7 @@ export function Markdown({ source }: { source: string }) {
     const start = i
     while (i + 1 < blocks.length && !['h1', 'h2', 'h3'].includes(blocks[i + 1].type)) i++
     out.push(
-      <details key={start} className="legal-game" id={sectionId(block.text)}>
+      <details key={start} className="legal-game" id={sectionId(block.text)} open>
         <summary><h3>{inline(block.text)}</h3><ChevronIcon className="chevron" /></summary>
         <div>{blocks.slice(start + 1, i + 1).map((inner, n) => <BlockView key={n} block={inner} />)}</div>
       </details>,

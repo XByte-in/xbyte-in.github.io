@@ -293,7 +293,7 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 @media (max-width: 420px) { .footer-grid { grid-template-columns: 1fr; } }
 
 /* ---------- legal pages, 404 ---------- */
-.legal { max-width: 780px; padding-block: 36px 88px; }
+.legal { padding-block: 36px 88px; }
 .back { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; }
 .back-arrow { transform: scaleX(-1); }
 [dir="rtl"] .back-arrow { transform: none; }
