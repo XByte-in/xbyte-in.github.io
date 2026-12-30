@@ -86,6 +86,29 @@ describe('the hand of cards on the home page', () => {
   })
 })
 
+describe('the page of each game', () => {
+  const pages = LOCALES.flatMap((l) => games.map((game) => [l.code, game.id] as const))
+  it.each(pages)('exists in %s for %s, with the same parts as in English', (code, id) => {
+    const parts = (locale: string) => parseMarkdown(read(`./content/games/${locale}/${id}.md`)).map((b) => (b.type === 'ul' ? `ul${b.items.length}` : b.type))
+    expect(parts(code)).toEqual(parts('en'))
+    const source = read(`./content/games/${code}/${id}.md`)
+    expect(source).not.toMatch(/undefined|•/)
+    const meta = pageMeta(code, `games/${id}`, (key) => messages(code)[key], source)
+    expect(meta.title).toContain(games.find((game) => game.id === id)!.name)
+    expect(meta.description.length).toBeGreaterThan(20)
+    expect(meta.canonical).toBe(`https://xbyte-in.github.io${code === 'en' ? '' : `/${code}`}/games/${id}/`)
+  })
+
+  it('has an address in every language, a picture for sharing, and is in the sitemap', () => {
+    expect(parsePath('/ja/games/brainiac/')).toEqual({ locale: 'ja', route: 'games/brainiac' })
+    for (const wrong of ['/games/', '/games/nope/', '/home/', '/notFound/']) expect(parsePath(wrong).route, wrong).toBe('notFound')
+    for (const game of games) {
+      expect(existsSync(new URL(`../public/images/${game.id}/og.jpg`, import.meta.url))).toBe(true)
+      expect(sitemapXml('2026-12-30')).toContain(`<loc>https://xbyte-in.github.io/fr/games/${game.id}/</loc>`)
+    }
+  })
+})
+
 describe('the section of each game', () => {
   const pages = LOCALES.flatMap((l) => ['privacy', 'terms'].map((name) => [l.code, name] as const))
   it.each(pages)('%s %s page has one for every game, in the home page’s order, with text in it', (code, name) => {
@@ -210,7 +233,7 @@ describe('what search engines read', () => {
 
   it('lists every page in every language in the sitemap', () => {
     const xml = sitemapXml('2026-12-19')
-    expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * 3)
+    expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * (3 + games.length))
     expect(xml).toContain('<loc>https://xbyte-in.github.io/ko/terms/</loc>')
   })
 })

@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App } from './App'
-import { loadDocument } from './content/legal'
+import { hasDocument, loadDocument } from './content/documents'
 import { detectLocale, I18nProvider } from './i18n/I18nProvider'
 import { FALLBACK } from './i18n/locales'
 import { loadMessages } from './i18n/messages'
@@ -21,7 +21,7 @@ if (!addressLocale && route !== 'notFound') {
 
 // Everything the first paint needs is loaded before it, so the page never flashes in English or half-empty.
 const messages = await loadMessages(locale)
-const initialDocument = route === 'privacy' || route === 'terms' ? await loadDocument(route, locale) : undefined
+const initialDocument = hasDocument(route) ? await loadDocument(route, locale) : undefined
 
 const app = (
   <StrictMode>
@@ -41,7 +41,7 @@ else {
 }
 
 // Publishing replaces the site's files. A page opened before that still asks for the old ones when the visitor
-// moves to a legal page or picks another language, and they are gone. Loading the address again gets the new
+// moves to a legal or game page or picks another language, and they are gone. Loading the address again gets the new
 // version. This starts only after the first paint, so a file that is really missing cannot cause endless reloads.
 window.addEventListener('vite:preloadError', () => {
   if (navigator.onLine) window.location.reload()

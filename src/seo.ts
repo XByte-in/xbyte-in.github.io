@@ -1,5 +1,5 @@
 import { company, contact, showContact } from './config'
-import { games, screenshotUrls } from './data/games'
+import { games, screenshotUrls, type Game } from './data/games'
 import { FALLBACK, LOCALES } from './i18n/locales'
 import { parseMarkdown } from './markdown'
 import { buildPath, ROUTES, type Route } from './paths'
@@ -21,7 +21,7 @@ type Translate = (key: string) => string
 
 const plain = (text: string) => text.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*(.+?)\*/g, '$1')
 
-/** The first real paragraph of a legal page, shortened to what a search result shows. */
+/** The first real paragraph of a page's text, shortened to what a search result shows. */
 export function excerpt(source: string, max = 160): string {
   const paragraph = parseMarkdown(source).find((b) => b.type === 'p' && !/^\*[^*].*\*$/.test(b.text))
   const text = paragraph && paragraph.type === 'p' ? plain(paragraph.text) : ''
@@ -31,16 +31,16 @@ export function excerpt(source: string, max = 160): string {
   return (space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s,;:、，]+$/, '') + '…'
 }
 
-export function pageMeta(locale: string, route: Route, t: Translate, legalSource?: string): PageMeta {
+export function pageMeta(locale: string, route: Route, t: Translate, source?: string): PageMeta {
   if (route === 'notFound')
     return { title: `${t('notFound.title')} – ${company.name}`, description: t('notFound.text'), canonical: null, alternates: [] }
 
-  const heading = legalSource ? parseMarkdown(legalSource).find((b) => b.type === 'h1') : undefined
-  const legalTitle = heading && heading.type === 'h1' ? plain(heading.text) : t(route === 'privacy' ? 'footer.privacy' : 'footer.terms')
+  const heading = source ? parseMarkdown(source).find((b) => b.type === 'h1') : undefined
+  const title = heading && heading.type === 'h1' ? plain(heading.text) : t(route === 'privacy' ? 'footer.privacy' : route === 'terms' ? 'footer.terms' : 'games.title')
   const url = (code: string) => company.siteUrl + buildPath(code, route)
   return {
-    title: route === 'home' ? t('meta.title') : `${legalTitle} – ${company.name}`,
-    description: route === 'home' || !legalSource ? t('meta.description') : excerpt(legalSource),
+    title: route === 'home' ? t('meta.title') : `${title} – ${company.name}`,
+    description: route === 'home' || !source ? t('meta.description') : excerpt(source),
     canonical: url(locale),
     alternates: [...LOCALES.map((l) => ({ hreflang: l.code, href: url(l.code) })), { hreflang: 'x-default', href: url(FALLBACK) }],
   }
@@ -48,8 +48,8 @@ export function pageMeta(locale: string, route: Route, t: Translate, legalSource
 
 const escape = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-/** Structured data for the home page: who XByte is and which games it publishes. */
-function structuredData(locale: string, t: Translate): object[] {
+/** Structured data: on the home page who XByte is and which games it publishes; on a game's page, that game. */
+function structuredData(locale: string, route: Route, t: Translate): object[] {
   const organisation = {
     '@type': 'Organization',
     '@id': `${company.siteUrl}/#organization`,
@@ -66,9 +66,12 @@ function structuredData(locale: string, t: Translate): object[] {
     inLanguage: LOCALES.map((l) => l.code),
     publisher: { '@id': organisation['@id'] },
   }
-  const apps = games.map((game) => ({
+  const page = (game: Game) => company.siteUrl + buildPath(locale, `games/${game.id}`)
+  const apps = games.filter((game) => route === 'home' || route === `games/${game.id}`).map((game) => ({
     '@type': ['MobileApplication', 'VideoGame'],
+    '@id': `${company.siteUrl}/games/${game.id}/#game`,
     name: game.name,
+    url: page(game),
     description: t(game.descriptionKey),
     operatingSystem: 'Android',
     applicationCategory: 'GameApplication',
@@ -78,14 +81,24 @@ function structuredData(locale: string, t: Translate): object[] {
     screenshot: screenshotUrls(game, locale, 'dark').map((s) => company.siteUrl + s),
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     publisher: { '@id': organisation['@id'] },
-    ...(game.published ? { installUrl: game.playUrl, url: game.playUrl } : {}),
+    ...(game.published ? { installUrl: game.playUrl, sameAs: [game.playUrl] } : {}),
   }))
-  return [organisation, site, ...apps]
+  if (route === 'home') return [organisation, site, ...apps]
+  const crumbs = {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: company.name, item: company.siteUrl + buildPath(locale, 'home') },
+      ...games.filter((game) => route === `games/${game.id}`).map((game) => ({ '@type': 'ListItem', position: 2, name: game.name, item: page(game) })),
+    ],
+  }
+  return [organisation, ...apps, crumbs]
 }
 
 /** The page's <head> tags, as HTML, for the build. */
 export function headTags(meta: PageMeta, locale: string, route: Route, t: Translate): string {
-  const image = `${company.siteUrl}/images/og.jpg`
+  // A game's page is shared with the game's banner, every other page with XByte's picture (scripts/link-preview.py).
+  const game = games.find((g) => route === `games/${g.id}`)
+  const image = `${company.siteUrl}/images/${game ? `${game.id}/` : ''}og.jpg`
   const tags = [
     `<title>${escape(meta.title)}</title>`,
     `<meta name="description" content="${escape(meta.description)}" />`,
@@ -98,12 +111,12 @@ export function headTags(meta: PageMeta, locale: string, route: Route, t: Transl
     ...(meta.canonical ? [`<meta property="og:url" content="${meta.canonical}" />`] : []),
     `<meta property="og:locale" content="${locale.replace('-', '_')}" />`,
     `<meta property="og:image" content="${image}" />`,
-    `<meta property="og:image:width" content="1200" />`,
-    `<meta property="og:image:height" content="630" />`,
+    `<meta property="og:image:width" content="${game ? 1024 : 1200}" />`,
+    `<meta property="og:image:height" content="${game ? 500 : 630}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
   ]
-  if (route === 'home') {
-    const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': structuredData(locale, t) }).replace(/</g, '\\u003c')
+  if (route === 'home' || game) {
+    const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': structuredData(locale, route, t) }).replace(/</g, '\\u003c')
     tags.push(`<script type="application/ld+json">${json}</script>`)
   }
   return tags.join('\n    ')

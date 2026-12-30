@@ -1,6 +1,6 @@
 import { renderToString } from 'react-dom/server'
 import { App } from './App'
-import { loadDocument } from './content/legal'
+import { hasDocument, loadDocument } from './content/documents'
 import { I18nProvider } from './i18n/I18nProvider'
 import { localeInfo, LOCALES } from './i18n/locales'
 import { loadMessages, translate } from './i18n/messages'
@@ -12,7 +12,7 @@ import { headTags, pageMeta, sitemapXml } from './seo'
 export async function renderPage(locale: string, route: Route) {
   const messages = await loadMessages(locale)
   const t = (key: string) => translate(messages, key)
-  const document = route === 'privacy' || route === 'terms' ? await loadDocument(route, locale) : undefined
+  const document = hasDocument(route) ? await loadDocument(route, locale) : undefined
   setServerPath(route === 'notFound' ? '/404.html' : buildPath(locale, route))
   const html = renderToString(
     <I18nProvider initialLocale={locale} initialMessages={messages}>

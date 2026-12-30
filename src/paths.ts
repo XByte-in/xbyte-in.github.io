@@ -1,11 +1,12 @@
+import { games } from './data/games'
 import { FALLBACK, isSupported } from './i18n/locales'
 
 /**
  * Page addresses. Every language has its own address so search engines can index each one: English is at the
- * root ("/", "/privacy/", "/terms/") and every other language under its code ("/fr/", "/fr/privacy/").
+ * root ("/", "/privacy/", "/games/brainiac/") and every other language under its code ("/fr/", "/fr/privacy/").
  */
-export type Route = 'home' | 'privacy' | 'terms' | 'notFound'
-export const ROUTES: Exclude<Route, 'notFound'>[] = ['home', 'privacy', 'terms']
+export type Route = 'home' | 'privacy' | 'terms' | 'notFound' | `games/${string}`
+export const ROUTES: Exclude<Route, 'notFound'>[] = ['home', 'privacy', 'terms', ...games.map((game) => `games/${game.id}` as const)]
 
 /** The language prefix in an address (null when there is none, which means English) and the page it names. */
 export function parsePath(pathname: string): { locale: string | null; route: Route } {
@@ -13,7 +14,7 @@ export function parsePath(pathname: string): { locale: string | null; route: Rou
   let locale: string | null = null
   if (parts.length && parts[0] !== FALLBACK && isSupported(parts[0])) locale = parts.shift()!
   const rest = parts.join('/')
-  const route: Route = rest === '' ? 'home' : rest === 'privacy' ? 'privacy' : rest === 'terms' ? 'terms' : 'notFound'
+  const route: Route = rest === '' ? 'home' : rest !== 'home' ? (ROUTES.find((known) => known === rest) ?? 'notFound') : 'notFound'
   return { locale, route }
 }
 
@@ -23,5 +24,5 @@ export function localizeHref(locale: string, href: string): string {
 }
 
 export function buildPath(locale: string, route: Route): string {
-  return localizeHref(locale, route === 'privacy' || route === 'terms' ? `/${route}/` : '/')
+  return localizeHref(locale, route === 'home' || route === 'notFound' ? '/' : `/${route}/`)
 }

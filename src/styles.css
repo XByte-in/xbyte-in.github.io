@@ -257,6 +257,29 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 .more h3 { font-size: 1.1rem; }
 .more p { color: var(--muted); margin-top: 2px; }
 
+/* ---------- a game's own page ---------- */
+.game-page { padding-block: 36px 88px; }
+.game-page h2 { margin-top: clamp(40px, 5vw, 60px); font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
+.game-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: center; margin-top: 28px; }
+.game-name { display: flex; align-items: center; gap: 18px; }
+.game-page h1 { font-size: clamp(1.9rem, 4.4vw, 3rem); font-weight: 800; letter-spacing: -0.03em; }
+.game-lead { margin-top: 24px; font-size: 1.2rem; font-weight: 650; line-height: 1.4; }
+.game-page .game-text { margin-top: 12px; }
+.game-banner img { width: 100%; border-radius: 20px; }
+.game-page .game-media { margin-top: clamp(32px, 4vw, 48px); border-radius: 24px; overflow: hidden; }
+.game-page .modes { margin-top: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 24px 32px; }
+.game-sections { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 clamp(28px, 4vw, 56px); }
+.game-sections ul { margin-top: 16px; padding-inline-start: 1.2rem; list-style: disc; }
+.game-sections li + li { margin-top: 0.5rem; }
+.game-sections li::marker { color: var(--green); }
+.game-sections p { margin-top: 16px; }
+.game-others { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; margin-top: 20px; }
+.game-others a { display: flex; align-items: center; gap: 16px; height: 100%; padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--muted); font-size: 0.95rem; text-decoration: none; }
+.game-others a:hover { background: var(--tint); }
+.game-others .game-icon { flex: none; width: 60px; height: 60px; border-radius: 14px; }
+.game-others strong { display: block; color: var(--ink); font-size: 1.1rem; }
+@media (max-width: 860px) { .game-intro { grid-template-columns: 1fr; } }
+
 /* ---------- cards ---------- */
 .cards { display: grid; gap: 20px; }
 .cards.four { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }

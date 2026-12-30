@@ -1,20 +1,23 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Footer } from './components/Footer'
+import { GamePage } from './components/GamePage'
 import { Header } from './components/Header'
 import { Home } from './components/Home'
 import { LegalPage } from './components/LegalPage'
-import type { LegalDocument } from './content/legal'
+import type { PageDocument } from './content/documents'
+import { games } from './data/games'
 import { useI18n } from './i18n/I18nProvider'
 import { scrollToTarget, useLocation } from './location'
 import { Link } from './router'
 import { applyHead, pageMeta } from './seo'
 
-export function App({ initialDocument }: { initialDocument?: LegalDocument }) {
+export function App({ initialDocument }: { initialDocument?: PageDocument }) {
   const { locale, t } = useI18n()
   const { route, key } = useLocation()
-  const [legal, setLegal] = useState<LegalDocument | undefined>(initialDocument)
-  const onDocument = useCallback((doc: LegalDocument) => setLegal(doc), [])
-  const legalSource = legal && legal.name === route ? legal.source : undefined
+  const [doc, setDoc] = useState<PageDocument | undefined>(initialDocument)
+  const onDocument = useCallback((loaded: PageDocument) => setDoc(loaded), [])
+  const source = doc && doc.route === route ? doc.source : undefined
+  const game = games.find((g) => route === `games/${g.id}`)
 
   // After a move within the site, go to the #section in the address, or to the top of the new page.
   useEffect(() => {
@@ -23,12 +26,12 @@ export function App({ initialDocument }: { initialDocument?: LegalDocument }) {
 
   // A legal page's text can arrive after the move, so its #section is looked for again once it is there.
   useEffect(() => {
-    if (legalSource && window.location.hash) scrollToTarget()
-  }, [legalSource])
+    if (source && window.location.hash) scrollToTarget()
+  }, [source])
 
   useEffect(() => {
-    applyHead(pageMeta(locale, route, t, legalSource))
-  }, [locale, route, t, legalSource])
+    applyHead(pageMeta(locale, route, t, source))
+  }, [locale, route, t, source])
 
   return (
     <>
@@ -36,7 +39,8 @@ export function App({ initialDocument }: { initialDocument?: LegalDocument }) {
       <Header />
       <main id="main">
         {route === 'home' && <Home />}
-        {(route === 'privacy' || route === 'terms') && <LegalPage name={route} initial={initialDocument} onDocument={onDocument} />}
+        {(route === 'privacy' || route === 'terms') && <LegalPage route={route} initial={initialDocument} onDocument={onDocument} />}
+        {game && <GamePage key={game.id} game={game} route={`games/${game.id}`} initial={initialDocument} onDocument={onDocument} />}
         {route === 'notFound' && (
           <div className="container not-found">
             <p className="eyebrow">404</p>

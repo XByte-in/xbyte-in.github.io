@@ -18,7 +18,7 @@ Things only the owner can do, or that need the owner's decision. Most important 
 
 | # | What | Why | How |
 |---|---|---|---|
-| 1 | In Google Search Console, check that the sitemap was read | The site was verified, the sitemap submitted and indexing of the home page requested on 19 December 2026. The sitemap showed "Couldn't fetch" at first, which is usual for a new site | <https://search.google.com/search-console> → Sitemaps: the status should become "Success" with 54 pages. If it has not after a day, remove it and submit `https://xbyte-in.github.io/sitemap.xml` again. Later, look at Pages for anything Google could not index |
+| 1 | In Google Search Console, check that the sitemap was read | The site was verified, the sitemap submitted and indexing of the home page requested on 19 December 2026. The sitemap showed "Couldn't fetch" at first, which is usual for a new site | <https://search.google.com/search-console> → Sitemaps: the status should become "Success" with 90 pages. If it has not after a day, remove it and submit `https://xbyte-in.github.io/sitemap.xml` again. Later, look at Pages for anything Google could not index |
 | 2 | When the Play Console account opens, create the app and fill in its forms | The US$25 registration was paid on 19 December 2026 and Google was still activating the account. Everything to enter is prepared | The game project's `golive.md`, Parts 3 to 6. Privacy policy address: `https://xbyte-in.github.io/privacy/`. Build to upload: version 1.0.17 or later (older builds contain the ads software, which the privacy policy no longer describes). If the Console still shows the sign-up page 48 hours after payment, contact Google Play developer support with the transaction ID from <https://pay.google.com> → Activity |
 | 3 | Have the terms of use read by someone with legal knowledge | They were drafted for this site, not reviewed. They state: free games, no in-app purchases, ages 13+, governed by the laws of India | `src/content/legal/en/terms.md` |
 | 4 | When Block Unblock is live on Google Play, switch on its store button | The card says "Coming soon on Google Play" until then | Set `published: true` in `src/data/games.ts` (or ask the agent) |
@@ -88,7 +88,15 @@ If the workflow fails, the live site stays as it was. Read the failed step's log
    each game") and in the terms of use ("Terms for each game"), in all 18 languages, with a new effective date.
    Say there what the game saves, which phone features it uses, and its price, age and ads. If a general section is
    not true for the new game, correct that too. `npm test` fails while a game has no section.
-5. `python3 scripts/link-preview.py`, so that the game is in the picture shown when a page is shared.
+5. Its own page's text: add the game to `GAMES` in `scripts/game-pages.py` and run it.
+6. `python3 scripts/link-preview.py`, so that the game is in the picture shown when a page is shared.
+
+### Each game's own page
+
+`/games/<id>/`, in every language, so that a search engine can show a game by itself. It has the game's full Google
+Play description (`src/content/games/<language>/<id>.md`, written by `scripts/game-pages.py` from the game's
+`StoreListing/text/`; do not edit it here), its screens, and links to the other games. A new entry in
+`src/data/games.ts` gets its page, sitemap lines and links by itself; the tests fail until its text exists.
 
 ### The hand of cards at the top of the home page
 
@@ -115,6 +123,7 @@ game's section opens it: `/#brainiac`, `/privacy/#brainiac`, `/terms/#brainiac`.
 | Remake Block Unblock's screenshots (18 languages, 2 themes) | `python3 scripts/game-screens.py <game project>` |
 | Remake Brainiac's pictures and texts (18 languages) | `python3 scripts/brainiac.py <brainiac project>` |
 | Redraw Block Unblock's light banner | `python3 scripts/feature-light.py <game project>` |
+| Renew the text of each game's page | `python3 scripts/game-pages.py` (after `brainiac.py`) |
 | Redraw the picture shown when a page is shared (`og.jpg`, 1200 × 630) | `python3 scripts/link-preview.py` |
 | Remake the logo and tab icons | `python3 scripts/logo.py <game project>` |
 
@@ -152,7 +161,7 @@ tab bars, a light X for dark ones. The header shows the whole badge.
 
 ### Search engines
 
-- The build writes real HTML for every page in every language (`scripts/prerender.mjs`, 54 pages), so crawlers
+- The build writes real HTML for every page in every language (`scripts/prerender.mjs`, 90 pages), so crawlers
   read the text without running JavaScript. In the browser React takes that HTML over.
 - Each page has its own title and description in its language, a canonical address, `hreflang` links to the same
   page in every other language, Open Graph tags for link previews, and (on the home page) structured data about
@@ -204,7 +213,7 @@ translated pages say so at the top. A change to a policy needs a new effective d
 | The game changed in | Do this here |
 |---|---|
 | How it looks | Rerun the game's screenshot capture (`ScreenshotTool.CaptureStore`), then `python3 scripts/game-screens.py <game project>` |
-| Features or modes | Update the `bu.*` texts in all 18 languages, from the game's `StoreListing/text/` files |
+| Features or modes | Update the `bu.*` texts in all 18 languages, from the game's `StoreListing/text/` files, then `python3 scripts/game-pages.py` |
 | Data it handles, ads, permissions | Update the privacy policy in all 18 languages, with a new effective date |
 | Languages | `src/i18n/locales.ts` must match the game's `Languages.cs`; a new language needs its locale file, legal pages and screenshots |
 | Store page went live | `published: true` in `src/data/games.ts` |

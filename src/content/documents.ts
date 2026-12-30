@@ -1,0 +1,30 @@
+import { FALLBACK } from '../i18n/locales'
+import type { Route } from '../paths'
+
+/** The pages whose text is a file of its own: the legal pages and each game's page. */
+export type DocumentRoute = Exclude<Route, 'home' | 'notFound'>
+export interface PageDocument {
+  route: DocumentRoute
+  /** The language the text is actually in: English when the asked-for language has no page. */
+  locale: string
+  source: string
+}
+
+const documents = import.meta.glob<string>('./{legal,games}/*/*.md', { query: '?raw', import: 'default' })
+const file = (route: DocumentRoute, locale: string) =>
+  route.startsWith('games/') ? `./games/${locale}/${route.slice('games/'.length)}.md` : `./legal/${locale}/${route}.md`
+
+export const hasDocument = (route: Route): route is DocumentRoute => route !== 'home' && route !== 'notFound'
+
+/** Loads a page's text in the given language; a language without one gets the English page. */
+export async function loadDocument(route: DocumentRoute, locale: string): Promise<PageDocument> {
+  const own = documents[file(route, locale)]
+  if (own) {
+    try {
+      return { route, locale, source: await own() }
+    } catch {
+      /* fall through to English */
+    }
+  }
+  return { route, locale: FALLBACK, source: await documents[file(route, FALLBACK)]() }
+}
