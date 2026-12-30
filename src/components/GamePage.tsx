@@ -1,8 +1,10 @@
 import { games, type Game } from '../data/games'
+import { guides } from '../data/guides'
 import { FALLBACK } from '../i18n/locales'
 import { useI18n } from '../i18n/I18nProvider'
 import { Markdown } from '../markdown'
 import { Link } from '../router'
+import { GuideLinks } from './GuideLinks'
 import { ArrowIcon } from './icons'
 import { GameActions, GameChips, GameModes, GameShots } from './GameParts'
 import { useDocument, type DocumentProps } from './useDocument'
@@ -50,6 +52,20 @@ export function GamePage({ game, ...props }: DocumentProps & { game: Game }) {
           {sections.map((section) => <section key={section}><Markdown source={section} /></section>)}
         </div>
       )}
+
+      <section>
+        <h2>{t('faq.title')}</h2>
+        <div className="faq">
+          {game.faq.map((name) => (
+            <div key={name}>
+              <h3>{t(`faq.${name}.q`, { game: game.name })}</h3>
+              <p>{t(`faq.${name}.a`)}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <GuideLinks title="Guides" guides={guides.filter((guide) => guide.games.includes(game.id))} />
 
       {others.length > 0 && (
         <section>

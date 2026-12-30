@@ -1,8 +1,9 @@
-import { company, contact, showContact } from './config'
+import { company, contact, showContact, showEmail } from './config'
 import { games, screenshotUrls, type Game } from './data/games'
+import { guides } from './data/guides'
 import { FALLBACK, LOCALES } from './i18n/locales'
 import { parseMarkdown } from './markdown'
-import { buildPath, ROUTES, type Route } from './paths'
+import { buildPath, routeLocales, ROUTES, type Route } from './paths'
 
 /**
  * What search engines and link previews read about a page: its title and description in the page's language,
@@ -36,19 +37,23 @@ export function pageMeta(locale: string, route: Route, t: Translate, source?: st
     return { title: `${t('notFound.title')} – ${company.name}`, description: t('notFound.text'), canonical: null, alternates: [] }
 
   const heading = source ? parseMarkdown(source).find((b) => b.type === 'h1') : undefined
-  const title = heading && heading.type === 'h1' ? plain(heading.text) : t(route === 'privacy' ? 'footer.privacy' : route === 'terms' ? 'footer.terms' : 'games.title')
+  const title = heading && heading.type === 'h1' ? plain(heading.text) : t(route === 'work-with-us' ? 'work.title' : route === 'privacy' ? 'footer.privacy' : route === 'terms' ? 'footer.terms' : 'games.title')
   const url = (code: string) => company.siteUrl + buildPath(code, route)
+  const game = games.find((g) => route === `games/${g.id}`)
+  const guide = guides.find((g) => route === `guides/${g.id}`)
+  const codes = routeLocales(route)
   return {
     title: route === 'home' ? t('meta.title') : `${title} – ${company.name}`,
-    description: route === 'home' || !source ? t('meta.description') : excerpt(source),
+    // A game's or a guide's own short line is shown whole; the first paragraph of its text would be cut off.
+    description: game ? t(game.taglineKey) : guide ? guide.summary : route === 'work-with-us' ? t('work.description') : route === 'home' || !source ? t('meta.description') : excerpt(source),
     canonical: url(locale),
-    alternates: [...LOCALES.map((l) => ({ hreflang: l.code, href: url(l.code) })), { hreflang: 'x-default', href: url(FALLBACK) }],
+    alternates: codes.length > 1 ? [...codes.map((code) => ({ hreflang: code, href: url(code) })), { hreflang: 'x-default', href: url(FALLBACK) }] : [],
   }
 }
 
 const escape = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-/** Structured data: on the home page who XByte is and which games it publishes; on a game's page, that game. */
+/** Structured data: on the home page who XByte is and which games it publishes; on a game's page, that game; on a guide, the article; on the page for clients, the service. */
 function structuredData(locale: string, route: Route, t: Translate): object[] {
   const organisation = {
     '@type': 'Organization',
@@ -56,7 +61,8 @@ function structuredData(locale: string, route: Route, t: Translate): object[] {
     name: company.name,
     url: `${company.siteUrl}/`,
     logo: `${company.siteUrl}/images/logo.png`,
-    ...(showContact ? { email: contact.email, sameAs: [contact.linkedin] } : {}),
+    ...(showEmail ? { email: contact.email } : {}),
+    ...(showContact ? { sameAs: [contact.linkedin] } : {}),
   }
   const site = {
     '@type': 'WebSite',
@@ -84,6 +90,19 @@ function structuredData(locale: string, route: Route, t: Translate): object[] {
     ...(game.published ? { installUrl: game.playUrl, sameAs: [game.playUrl] } : {}),
   }))
   if (route === 'home') return [organisation, site, ...apps]
+  if (route === 'work-with-us') {
+    const url = company.siteUrl + buildPath(locale, route)
+    return [organisation, { '@type': 'Service', '@id': `${url}#service`, name: t('work.title'), description: t('work.description'), url, provider: { '@id': organisation['@id'] } }]
+  }
+  const guide = guides.find((g) => route === `guides/${g.id}`)
+  if (guide) {
+    const url = company.siteUrl + buildPath(locale, route)
+    const publisher = { '@id': organisation['@id'] }
+    return [organisation, {
+      '@type': 'Article', '@id': `${url}#article`, headline: guide.title, description: guide.summary, mainEntityOfPage: url,
+      image: `${company.siteUrl}/images/og.jpg`, datePublished: guide.published, inLanguage: locale, author: publisher, publisher,
+    }]
+  }
   const crumbs = {
     '@type': 'BreadcrumbList',
     itemListElement: [
@@ -115,7 +134,7 @@ export function headTags(meta: PageMeta, locale: string, route: Route, t: Transl
     `<meta property="og:image:height" content="${game ? 500 : 630}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
   ]
-  if (route === 'home' || game) {
+  if (route === 'home' || route === 'work-with-us' || route.includes('/')) {
     const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': structuredData(locale, route, t) }).replace(/</g, '\\u003c')
     tags.push(`<script type="application/ld+json">${json}</script>`)
   }
@@ -157,12 +176,12 @@ export function applyHead(meta: PageMeta) {
 /** Every page address with its language versions, for sitemap.xml. */
 export function sitemapXml(date: string): string {
   const entries = ROUTES.flatMap((route) =>
-    LOCALES.map((locale) => {
+    routeLocales(route).map((locale, _, codes) => {
       const url = (code: string) => company.siteUrl + buildPath(code, route)
-      const links = [...LOCALES.map((l) => [l.code, url(l.code)]), ['x-default', url(FALLBACK)]]
-        .map(([code, href]) => `    <xhtml:link rel="alternate" hreflang="${code}" href="${href}" />`)
-        .join('\n')
-      return `  <url>\n    <loc>${url(locale.code)}</loc>\n    <lastmod>${date}</lastmod>\n${links}\n  </url>`
+      const links = (codes.length > 1 ? [...codes.map((code) => [code, url(code)]), ['x-default', url(FALLBACK)]] : [])
+        .map(([code, href]) => `    <xhtml:link rel="alternate" hreflang="${code}" href="${href}" />\n`)
+        .join('')
+      return `  <url>\n    <loc>${url(locale)}</loc>\n    <lastmod>${date}</lastmod>\n${links}  </url>`
     }),
   )
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`

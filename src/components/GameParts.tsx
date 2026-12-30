@@ -62,7 +62,7 @@ export function GameShots({ game }: { game: Game }) {
       {(['dark', 'light'] as const).flatMap((theme) =>
         screenshotUrls(game, locale, theme).map((src, index) => (
           <img key={src} className={`only-${theme}`} src={src} width={540} height={game.screenHeight} loading="lazy"
-            alt={t('games.screenshotAlt', { game: game.name, n: index + 1 })} />
+            alt={`${game.name}: ${t(`shot.${game.id}.${game.screenshots[theme][index]}`)}`} />
         )),
       )}
     </div>

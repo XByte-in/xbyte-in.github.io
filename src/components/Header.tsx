@@ -37,6 +37,7 @@ export function Header() {
           {SECTIONS.map((s) => (
             <Link key={s.id} href={`/#${s.id}`} onClick={() => setOpen(false)}>{t(s.key)}</Link>
           ))}
+          <Link href="/work-with-us/" onClick={() => setOpen(false)}>{t('work.nav')}</Link>
         </nav>
         <div className="header-tools">
           <LanguageSelect id="lang-header" />

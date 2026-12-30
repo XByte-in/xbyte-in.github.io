@@ -4,13 +4,13 @@ import { Link } from './router'
 
 /**
  * A small renderer for the legal pages. It understands only what those files use: "# ", "## " and "### "
- * headings, paragraphs, "- " lists, pipe tables, **bold**, *italic* and [text](url). Anything else is shown as plain text.
+ * headings, paragraphs, "- " and "1. " lists, pipe tables, **bold**, *italic* and [text](url). Anything else is shown as plain text.
  * A "### " heading is one game's section: it is shown as a section that opens and closes, open at first, up to the next
  * heading.
  */
 export type Block =
   | { type: 'h1' | 'h2' | 'h3' | 'p'; text: string }
-  | { type: 'ul'; items: string[] }
+  | { type: 'ul' | 'ol'; items: string[] }
   | { type: 'table'; head: string[]; rows: string[][] }
 
 function cells(line: string): string[] {
@@ -31,6 +31,11 @@ export function parseMarkdown(source: string): Block[] {
       while (i < lines.length && lines[i].trim().startsWith('- ')) items.push(lines[i++].trim().slice(2).trim())
       i--
       blocks.push({ type: 'ul', items })
+    } else if (/^\d+\. /.test(line)) {
+      const items: string[] = []
+      while (i < lines.length && /^\d+\. /.test(lines[i].trim())) items.push(lines[i++].trim().replace(/^\d+\. /, ''))
+      i--
+      blocks.push({ type: 'ol', items })
     } else if (line.startsWith('|')) {
       const rows: string[][] = []
       while (i < lines.length && lines[i].trim().startsWith('|')) rows.push(cells(lines[i++].trim()))
@@ -81,6 +86,8 @@ function BlockView({ block }: { block: Block }) {
       return <p className={/^\*[^*].*\*$/.test(block.text) ? 'meta' : undefined}>{inline(block.text)}</p>
     case 'ul':
       return <ul>{block.items.map((item, n) => <li key={n}>{inline(item)}</li>)}</ul>
+    case 'ol':
+      return <ol>{block.items.map((item, n) => <li key={n}>{inline(item)}</li>)}</ol>
     case 'table':
       return (
         <div className="table-wrap">

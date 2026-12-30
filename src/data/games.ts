@@ -19,7 +19,8 @@ export interface Game {
   feature: { dark: string; light: string }
   /**
    * The game's own screens, by name, in its dark and its light theme. Each exists as a picture in every language
-   * (scripts/game-screens.py); the site shows the set for its language and theme.
+   * (scripts/game-screens.py); the site shows the set for its language and theme. What each one shows is said in words in
+   * `shot.<game id>.<name>`, for people who cannot see it and for search engines.
    */
   screenshots: { dark: string[]; light: string[] }
   /** Height of those pictures at 540 wide, so the page keeps their place while they load. */
@@ -29,6 +30,8 @@ export interface Game {
   descriptionKey: string
   modes: GameMode[]
   featureKeys: string[]
+  /** The questions on the game's own page: `faq.<name>.q` and `faq.<name>.a` in every language. */
+  faq: string[]
   playUrl: string
   /** Set to true once the Google Play page is live; until then the card says "Coming soon". */
   published: boolean
@@ -65,6 +68,7 @@ export const games: Game[] = [
       'bu.feature.themes',
       'bu.feature.colourBlind',
     ],
+    faq: ['offline', 'free', 'time', 'solvable', 'account', 'devices'],
     playUrl: 'https://play.google.com/store/apps/details?id=in.xbyte.blockunblock',
     published: false,
   },
@@ -96,6 +100,7 @@ export const games: Game[] = [
       'bu.feature.noAccount',
       'bu.feature.themes',
     ],
+    faq: ['offline', 'free', 'level', 'players', 'account', 'devices'],
     playUrl: 'https://play.google.com/store/apps/details?id=in.xbyte.brainiac',
     published: false,
   },

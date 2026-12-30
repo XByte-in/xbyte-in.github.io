@@ -7,12 +7,14 @@ export const company = {
 /** The site's Google Analytics Measurement ID. It is public: every page that uses it shows it. See src/analytics.ts. */
 export const analyticsId = 'G-2WW3HNX0BR'
 
+/** Whether the site shows the contact section, its menu links and the contact buttons. */
+export const showContact: boolean = true
+
 /**
- * Whether the site shows the contact section, its menu links and the email address in the footer.
- * Off since 30 December 2026 (the owner's decision). Set to true to bring everything back.
- * The privacy policy and the terms keep their contact address either way: Google Play requires one in the policy.
+ * Whether they show the email address too. Off at the owner's request: LinkedIn is the only way offered (30 December
+ * 2026). The privacy policy and the terms keep the address either way: Google Play requires one in the policy.
  */
-export const showContact: boolean = false
+export const showEmail: boolean = false
 
 export const contact = {
   email: 'pranshugupta18@gmail.com',
