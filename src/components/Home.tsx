@@ -2,9 +2,11 @@ import type { ReactNode } from 'react'
 import { contact, showContact } from '../config'
 import { mailtoLink, openWebComposeIfNothingOpens } from '../email'
 import { games } from '../data/games'
+import { guides } from '../data/guides'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { GameCard } from './GameCard'
+import { GuideLinks } from './GuideLinks'
 import { HeroFan } from './HeroFan'
 import { ArrowIcon, DevicesIcon, GamepadIcon, LanguagesIcon, LinkedinIcon, MailIcon, ShieldIcon } from './icons'
 
@@ -64,6 +66,7 @@ export function Home() {
               <p>{t('games.more.text')}</p>
             </div>
           </div>
+          <GuideLinks title="Puzzle guides" guides={guides} />
         </div>
       </section>
 

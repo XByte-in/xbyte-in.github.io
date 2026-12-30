@@ -3,11 +3,12 @@ import { analyticsCookies, isLiveSite, readConsent } from './analytics'
 import { SECTIONS } from './components/Header'
 import { analyticsId, contact, showContact } from './config'
 import { games, HERO_CARDS, heroScreens, screenshotUrls } from './data/games'
+import { GUIDE_LOCALE, guides } from './data/guides'
 import { describe, expect, it } from 'vitest'
 import { isPhone, mailtoLink, webComposeLink } from './email'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
 import { parseMarkdown, sectionId } from './markdown'
-import { buildPath, localizeHref, parsePath } from './paths'
+import { buildPath, localizeHref, parsePath, routeLocales, ROUTES } from './paths'
 import { excerpt, pageMeta, sitemapXml } from './seo'
 import { choiceToSave, resolveTheme } from './theme'
 
@@ -107,6 +108,44 @@ describe('the page of each game', () => {
       expect(existsSync(new URL(`../public/images/${game.id}/og.jpg`, import.meta.url))).toBe(true)
       expect(sitemapXml('2026-12-30')).toContain(`<loc>https://xbyte-in.github.io/fr/games/${game.id}/</loc>`)
     }
+  })
+})
+
+describe('questions and screenshots of each game', () => {
+  it.each(LOCALES.map((l) => l.code))('%s has an answer to every question and says what every screenshot shows', (code) => {
+    const own = messages(code)
+    for (const game of games) {
+      for (const name of game.faq) for (const part of ['q', 'a']) expect(own[`faq.${name}.${part}`], name).toBeTruthy()
+      for (const name of new Set([...game.screenshots.dark, ...game.screenshots.light])) expect(own[`shot.${game.id}.${name}`], name).toBeTruthy()
+    }
+  })
+
+  it.each(LOCALES.map((l) => l.code))('%s descriptions of the game pages are whole, not cut off', (code) => {
+    for (const game of games) {
+      const { description } = pageMeta(code, `games/${game.id}`, (key) => messages(code)[key])
+      expect(description).toBe(messages(code)[game.taglineKey])
+      expect(description.length).toBeLessThanOrEqual(160)
+    }
+  })
+})
+
+describe('guides', () => {
+  it.each(guides.map((guide) => [guide.id, guide] as const))('%s has its text, a short summary and links that work', (id, guide) => {
+    const source = read(`./content/guides/${GUIDE_LOCALE}/${id}.md`)
+    expect(parseMarkdown(source)[0].type).toBe('h1')
+    expect(source).not.toMatch(/^### /m) // shown as a game's section, which a guide has none of
+    expect(guide.summary.length).toBeLessThanOrEqual(160)
+    for (const [, href] of source.matchAll(/\]\((\/[^)#]*)/g)) expect(parsePath(href).route, href).not.toBe('notFound')
+    for (const game of guide.games) expect(games.map((g) => g.id)).toContain(game)
+  })
+
+  it('have one address, in English, and claim no other language', () => {
+    for (const route of ROUTES) expect(routeLocales(route)).toHaveLength(route.startsWith('guides/') ? 1 : LOCALES.length)
+    const route = `guides/${guides[0].id}` as const
+    expect(parsePath(`/${route}/`)).toEqual({ locale: null, route })
+    expect(parsePath(`/fr/${route}/`).route).toBe('notFound')
+    expect(pageMeta('en', route, (key) => key, '# T')).toMatchObject({ alternates: [], canonical: `https://xbyte-in.github.io/${route}/`, description: guides[0].summary })
+    expect(sitemapXml('2026-12-30')).not.toContain(`/fr/${route}/`)
   })
 })
 
@@ -263,7 +302,7 @@ describe('what search engines read', () => {
 
   it('lists every page in every language in the sitemap', () => {
     const xml = sitemapXml('2026-12-19')
-    expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * (3 + games.length))
+    expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * (3 + games.length) + guides.length)
     expect(xml).toContain('<loc>https://xbyte-in.github.io/ko/terms/</loc>')
   })
 })

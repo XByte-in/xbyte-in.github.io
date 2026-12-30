@@ -2,11 +2,13 @@ import { useCallback, useEffect, useState } from 'react'
 import { ConsentBanner } from './components/ConsentBanner'
 import { Footer } from './components/Footer'
 import { GamePage } from './components/GamePage'
+import { GuidePage } from './components/GuidePage'
 import { Header } from './components/Header'
 import { Home } from './components/Home'
 import { LegalPage } from './components/LegalPage'
 import type { PageDocument } from './content/documents'
 import { games } from './data/games'
+import { guides } from './data/guides'
 import { useI18n } from './i18n/I18nProvider'
 import { scrollToTarget, useLocation } from './location'
 import { Link } from './router'
@@ -19,6 +21,7 @@ export function App({ initialDocument }: { initialDocument?: PageDocument }) {
   const onDocument = useCallback((loaded: PageDocument) => setDoc(loaded), [])
   const source = doc && doc.route === route ? doc.source : undefined
   const game = games.find((g) => route === `games/${g.id}`)
+  const guide = guides.find((g) => route === `guides/${g.id}`)
 
   // After a move within the site, go to the #section in the address, or to the top of the new page.
   useEffect(() => {
@@ -42,6 +45,7 @@ export function App({ initialDocument }: { initialDocument?: PageDocument }) {
         {route === 'home' && <Home />}
         {(route === 'privacy' || route === 'terms') && <LegalPage route={route} initial={initialDocument} onDocument={onDocument} />}
         {game && <GamePage key={game.id} game={game} route={`games/${game.id}`} initial={initialDocument} onDocument={onDocument} />}
+        {guide && <GuidePage key={guide.id} guide={guide} route={`guides/${guide.id}`} initial={initialDocument} onDocument={onDocument} />}
         {route === 'notFound' && (
           <div className="container not-found">
             <p className="eyebrow">404</p>

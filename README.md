@@ -18,7 +18,7 @@ Things only the owner can do, or that need the owner's decision. Most important 
 
 | # | What | Why | How |
 |---|---|---|---|
-| 1 | In Google Search Console, check that the sitemap was read | The site was verified, the sitemap submitted and indexing of the home page requested on 19 December 2026. The sitemap showed "Couldn't fetch" at first, which is usual for a new site | <https://search.google.com/search-console> → Sitemaps: the status should become "Success" with 90 pages. If it has not after a day, remove it and submit `https://xbyte-in.github.io/sitemap.xml` again. Later, look at Pages for anything Google could not index |
+| 1 | In Google Search Console, check that the sitemap was read | The site was verified, the sitemap submitted and indexing of the home page requested on 19 December 2026. The sitemap showed "Couldn't fetch" at first, which is usual for a new site | <https://search.google.com/search-console> → Sitemaps: the status should become "Success" with 93 pages (90 before the guides were added). If it has not after a day, remove it and submit `https://xbyte-in.github.io/sitemap.xml` again. Later, look at Pages for anything Google could not index |
 | 2 | When the Play Console account opens, create the app and fill in its forms | The US$25 registration was paid on 19 December 2026 and Google was still activating the account. Everything to enter is prepared | The game project's `golive.md`, Parts 3 to 6. Privacy policy address: `https://xbyte-in.github.io/privacy/`. Build to upload: version 1.0.17 or later (older builds contain the ads software, which the privacy policy no longer describes). If the Console still shows the sign-up page 48 hours after payment, contact Google Play developer support with the transaction ID from <https://pay.google.com> → Activity |
 | 3 | Have the terms of use read by someone with legal knowledge | They were drafted for this site, not reviewed. They state: free games, no in-app purchases, ages 13+, governed by the laws of India | `src/content/legal/en/terms.md` |
 | 4 | When Block Unblock is live on Google Play, switch on its store button | The card says "Coming soon on Google Play" until then | Set `published: true` in `src/data/games.ts` (or ask the agent) |
@@ -97,6 +97,18 @@ Play description (`src/content/games/<language>/<id>.md`, written by `scripts/ga
 `StoreListing/text/`; do not edit it here), its screens, and links to the other games. A new entry in
 `src/data/games.ts` gets its page, sitemap lines and links by itself; the tests fail until its text exists.
 
+Under the text are questions and answers: `faq` in `src/data/games.ts` lists them, and the texts are `faq.<name>.q` and
+`faq.<name>.a` in every language. Check them when a game changes, above all the ones about price, offline play and Android
+version. Each screenshot is described in words by `shot.<game id>.<name>`. The search description is the game's tagline.
+
+### Guides
+
+`/guides/<id>/`: pages that answer something people search for, with links to the games. They are in English only, so
+they have one address, no language links, and are linked only from the English home and game pages. A visitor with another
+language who opens one gets it in English; picking a language there leads to that language's home page. To add one: an
+entry in `src/data/guides.ts` and the text in `src/content/guides/en/<id>.md` (no `###` headings). The tips about scoring
+and special bars follow the rules in Block Unblock's code (`Scoring.cs`, `UbLevels.cs`): check them when those change.
+
 ### The hand of cards at the top of the home page
 
 It shows screens of every game in `src/data/games.ts`, so a new game joins it by itself. It holds up to 8 cards:
@@ -160,7 +172,7 @@ tab bars, a light X for dark ones. The header shows the whole badge.
 
 ### Search engines
 
-- The build writes real HTML for every page in every language (`scripts/prerender.mjs`, 90 pages), so crawlers
+- The build writes real HTML for every page in every language (`scripts/prerender.mjs`, 93 pages), so crawlers
   read the text without running JavaScript. In the browser React takes that HTML over.
 - Each page has its own title and description in its language, a canonical address, `hreflang` links to the same
   page in every other language, Open Graph tags for link previews, and (on the home page) structured data about
@@ -212,12 +224,13 @@ It then loads its address again and gets the new version (`vite:preloadError` in
 | Company name, contact email, LinkedIn link | `src/config.ts`. The email is also written in both legal pages, in all 18 languages |
 | Page text | `src/locales/<code>.json`: one flat file per language, same keys as `en.json` |
 | Privacy policy, terms of use | `src/content/legal/<code>/privacy.md` and `terms.md` |
+| Guides | `src/data/guides.ts` and `src/content/guides/en/<id>.md` |
 | Games, their modes, features and store link | `src/data/games.ts` |
 | Sections of the home page | `src/components/Home.tsx` |
 | Colours, spacing, layout | `src/styles.css` |
 | Titles, descriptions, link previews, structured data | `src/seo.ts` |
 
-The legal pages use a small subset of Markdown: `#`/`##` headings, `###` for a game's collapsible section, paragraphs, `-` lists, pipe tables,
+The legal pages use a small subset of Markdown: `#`/`##` headings, `###` for a game's collapsible section, paragraphs, `-` and `1.` lists, pipe tables,
 `**bold**`, `*italic*` and `[text](url)`. Nothing else is rendered. English is the version that applies; the
 translated pages say so at the top. A change to a policy needs a new effective date in all 18 files.
 
@@ -248,6 +261,7 @@ translated pages say so at the top. A change to a policy needs a new effective d
 
 ## Known limits
 
+- **Guides** are in English only.
 - **Translations** were written without a native-speaker review.
 - **The terms of use** were drafted for this site and have not had a legal review.
 - **Safari** uses one tab icon for light and dark tab bars.

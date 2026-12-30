@@ -1,7 +1,7 @@
 import { FALLBACK } from '../i18n/locales'
 import type { Route } from '../paths'
 
-/** The pages whose text is a file of its own: the legal pages and each game's page. */
+/** The pages whose text is a file of its own: the legal pages, each game's page and the guides. */
 export type DocumentRoute = Exclude<Route, 'home' | 'notFound'>
 export interface PageDocument {
   route: DocumentRoute
@@ -10,9 +10,9 @@ export interface PageDocument {
   source: string
 }
 
-const documents = import.meta.glob<string>('./{legal,games}/*/*.md', { query: '?raw', import: 'default' })
+const documents = import.meta.glob<string>('./{legal,games,guides}/*/*.md', { query: '?raw', import: 'default' })
 const file = (route: DocumentRoute, locale: string) =>
-  route.startsWith('games/') ? `./games/${locale}/${route.slice('games/'.length)}.md` : `./legal/${locale}/${route}.md`
+  route.includes('/') ? `./${route.replace('/', `/${locale}/`)}.md` : `./legal/${locale}/${route}.md`
 
 export const hasDocument = (route: Route): route is DocumentRoute => route !== 'home' && route !== 'notFound'
 

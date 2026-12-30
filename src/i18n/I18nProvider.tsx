@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { navigate, useLocation } from '../location'
-import { buildPath, parsePath } from '../paths'
+import { buildPath, parsePath, routeLocales } from '../paths'
 import { FALLBACK, localeInfo, resolveLocale } from './locales'
 import { loadMessages, translate, type Messages } from './messages'
 
@@ -59,7 +59,7 @@ export function I18nProvider(props: { initialLocale: string; initialMessages: Me
       /* not saved; the choice still applies to this visit */
     }
     const { route } = parsePath(window.location.pathname)
-    navigate(buildPath(code, route === 'notFound' ? 'home' : route) + window.location.hash, { replace: true })
+    navigate(buildPath(code, route !== 'notFound' && routeLocales(route).includes(code) ? route : 'home') + window.location.hash, { replace: true })
   }, [])
 
   const value = useMemo<I18n>(

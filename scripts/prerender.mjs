@@ -4,7 +4,7 @@
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 
-const { renderPage, locales, routes, sitemapXml } = await import('../dist-ssr/entry-server.js')
+const { renderPage, pages, sitemapXml } = await import('../dist-ssr/entry-server.js')
 const template = readFileSync('dist/index.html', 'utf8')
 const SEO = /<!--seo:start[\s\S]*?<!--seo:end-->/
 const ROOT = '<div id="root"></div>'
@@ -23,9 +23,8 @@ async function write(file, locale, route) {
 }
 
 // The English home page is dist/index.html itself, which is also the template, so it is written last.
-const pages = locales.flatMap((locale) => routes.map((route) => ({ locale, route })))
-const home = pages.shift()
-for (const { locale, route } of pages) {
+const [home, ...others] = pages
+for (const { locale, route } of others) {
   const prefix = locale === 'en' ? '' : `/${locale}`
   await write(`dist${prefix}${route === 'home' ? '' : `/${route}`}/index.html`, locale, route)
 }
@@ -34,4 +33,4 @@ await write('dist/index.html', home.locale, home.route)
 
 writeFileSync('dist/sitemap.xml', sitemapXml(new Date().toISOString().slice(0, 10)))
 rmSync('dist-ssr', { recursive: true, force: true })
-console.log(`prerender: wrote ${pages.length + 1} pages, 404.html and sitemap.xml`)
+console.log(`prerender: wrote ${pages.length} pages, 404.html and sitemap.xml`)
