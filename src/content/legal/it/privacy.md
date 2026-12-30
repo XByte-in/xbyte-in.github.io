@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-*Pubblicata da XByte · In vigore dal 31 dicembre 2026*
+*Pubblicata da XByte · In vigore dal 30 dicembre 2026*
 
 La presente informativa spiega quali informazioni vengono trattate quando l'utente gioca a uno dei giochi di XByte per Android (il "gioco") o visita il sito web di XByte (xbyte-in.github.io), e quali scelte ha a disposizione. Le sezioni generali valgono per tutti i giochi. Ciò che riguarda un solo gioco si trova nella sua sezione, sotto "Informazioni sui singoli giochi"; in caso di differenze, vale la sezione del gioco.
 

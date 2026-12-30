@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư
 
-*Do XByte công bố · Có hiệu lực từ ngày 31 tháng 12 năm 2026*
+*Do XByte công bố · Có hiệu lực từ ngày 30 tháng 12 năm 2026*
 
 Chính sách này giải thích những thông tin nào được xử lý khi bạn chơi một trong các trò chơi của XByte trên Android ("trò chơi") hoặc truy cập trang web XByte (xbyte-in.github.io), cũng như các lựa chọn bạn có. Các mục chung áp dụng cho mọi trò chơi. Nội dung riêng của từng trò chơi nằm trong mục của trò chơi đó, dưới phần "Thông tin về từng trò chơi"; nếu có khác biệt, mục của trò chơi sẽ được áp dụng.
 

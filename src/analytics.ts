@@ -14,6 +14,7 @@ const listeners = new Set<() => void>()
 let choice: Consent | null = null
 let reopened = false
 let loaded = false
+let blocked = false
 
 export function readConsent(saved: string | null): Consent | null {
   return saved === 'granted' || saved === 'denied' ? saved : null
@@ -27,15 +28,30 @@ export function analyticsCookies(cookies: string): string[] {
   return cookies.split(';').map((c) => c.split('=')[0].trim()).filter((name) => name === '_ga' || name.startsWith('_ga_'))
 }
 
+/**
+ * Google's tag keeps events for a few seconds and sends them together, and its own switch stops only new ones. This rule
+ * makes the browser refuse every request to another server, so what is still waiting is never sent. The site itself
+ * needs none. A page cannot take such a rule back: it lasts until the page is loaded again.
+ */
+function blockOtherServers() {
+  blocked = true
+  const rule = document.createElement('meta')
+  rule.httpEquiv = 'Content-Security-Policy'
+  rule.content = "connect-src 'self'; img-src 'self' data:"
+  document.head.append(rule)
+}
+
 function apply() {
   const page = window as unknown as Record<string, unknown> & { dataLayer?: unknown[] }
   // Google's own switch: while it is true, a tag that is already loaded sends nothing and sets no cookies.
   page[`ga-disable-${analyticsId}`] = choice !== 'granted'
   if (choice !== 'granted') {
+    if (loaded && !blocked) blockOtherServers()
     for (const name of analyticsCookies(document.cookie))
       for (const domain of ['', `; domain=${window.location.hostname}`]) document.cookie = `${name}=; max-age=0; path=/${domain}`
     return
   }
+  if (blocked) return window.location.reload() // agreed again after declining on this same page
   if (loaded || !isLiveSite(window.location.origin)) return
   loaded = true
   const dataLayer = (page.dataLayer ??= [])

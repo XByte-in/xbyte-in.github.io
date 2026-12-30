@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Published by XByte · Effective 31 December 2026*
+*Published by XByte · Effective 30 December 2026*
 
 This policy explains what information is handled when you play one of XByte's games for Android (the "game") or visit the XByte website (xbyte-in.github.io), and the choices you have. The general sections apply to every game. What is particular to one game is in its own section under "Information about each game"; where the two differ, the game's own section applies.
 
