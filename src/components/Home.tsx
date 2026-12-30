@@ -1,10 +1,11 @@
 import type { ReactNode } from 'react'
 import { contact, showContact } from '../config'
 import { mailtoLink, openWebComposeIfNothingOpens } from '../email'
-import { games, screenshotUrls } from '../data/games'
+import { games } from '../data/games'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { GameCard } from './GameCard'
+import { HeroFan } from './HeroFan'
 import { ArrowIcon, DevicesIcon, GamepadIcon, LanguagesIcon, LinkedinIcon, MailIcon, ShieldIcon } from './icons'
 
 function SectionHead({ title, subtitle }: { title: string; subtitle: string }) {
@@ -26,8 +27,7 @@ const SERVICES: { id: string; icon: ReactNode; tone: string }[] = [
 const PRINCIPLES = ['simple', 'respect', 'everyone']
 
 export function Home() {
-  const { locale, t } = useI18n()
-  const lead = games[0]
+  const { t } = useI18n()
   return (
     <>
       <section className="hero">
@@ -49,15 +49,7 @@ export function Home() {
               ))}
             </dl>
           </div>
-          <div className="hero-art" aria-hidden="true">
-            {(['back', 'front'] as const).map((place, n) => (
-              <div key={place} className={`phone ${place}`}>
-                {(['dark', 'light'] as const).map((theme) => (
-                  <img key={theme} className={`only-${theme}`} src={screenshotUrls(lead, locale, theme)[n + 1]} alt="" width={540} height={875} loading="lazy" />
-                ))}
-              </div>
-            ))}
-          </div>
+          <HeroFan />
         </div>
       </section>
 

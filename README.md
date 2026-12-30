@@ -91,6 +91,12 @@ If the workflow fails, the live site stays as it was. Read the failed step's log
    Say there what the game saves, which phone features it uses, and its price, age and ads. If a general section is
    not true for the new game, correct that too. `npm test` fails while a game has no section.
 
+### The hand of cards at the top of the home page
+
+It shows screens of every game in `src/data/games.ts`, so a new game joins it by itself. It holds up to 8 cards:
+four screens of each of two games, then fewer of each as games are added, but at least one (`heroScreens`). The card
+under the pointer, or the one tapped on a phone, comes to the top (`src/components/HeroFan.tsx`).
+
 ### Games open and close
 
 Each game is a section that opens and closes, on the home page and in both legal pages, so the pages stay short as

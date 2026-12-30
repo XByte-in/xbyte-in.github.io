@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { SECTIONS } from './components/Header'
 import { contact, showContact } from './config'
-import { games, screenshotUrls } from './data/games'
+import { games, HERO_CARDS, heroScreens, screenshotUrls } from './data/games'
 import { describe, expect, it } from 'vitest'
 import { isPhone, mailtoLink, webComposeLink } from './email'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
@@ -68,6 +68,21 @@ describe('translations', () => {
   const pages = LOCALES.flatMap((l) => ['privacy', 'terms'].map((name) => [l.code, name] as const))
   it.each(pages)('%s %s page has the same structure and links as English', (code, name) => {
     expect(shape(read(`./content/legal/${code}/${name}.md`))).toEqual(shape(read(`./content/legal/en/${name}.md`)))
+  })
+})
+
+describe('the hand of cards on the home page', () => {
+  const of = (count: number) => Array.from({ length: count }, (_, n) => ({ ...games[0], id: `g${n}` }))
+
+  it.each([1, 2, 5, 12, 20])('shows every one of %i games, and stays a hand', (count) => {
+    const screens = heroScreens(of(count), 'en', 'dark')
+    for (const game of of(count)) expect(screens.some((s) => s.includes(`/${game.id}/`))).toBe(true)
+    expect(new Set(screens).size).toBe(screens.length)
+    expect(screens.length).toBeLessThanOrEqual(Math.max(HERO_CARDS, count))
+  })
+
+  it('takes the games in turn', () => {
+    expect(heroScreens(of(3), 'en', 'light').slice(0, 4).map((s) => s.split('/')[2])).toEqual(['g0', 'g1', 'g2', 'g0'])
   })
 })
 
