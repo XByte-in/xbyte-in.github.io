@@ -180,6 +180,9 @@ opens in a new tab. Phones use `mailto:` alone (`src/email.ts`).
 
 `.github/workflows/deploy.yml` tests, builds and deploys every push to `main` to GitHub Pages.
 
+Publishing replaces the site's script and text files, so a page a visitor already had open asks for files that are gone.
+It then loads its address again and gets the new version (`vite:preloadError` in `src/main.tsx`).
+
 ## Content: where to change what
 
 | What | Where |

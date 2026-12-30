@@ -39,3 +39,10 @@ else {
   root.textContent = ''
   createRoot(root).render(app)
 }
+
+// Publishing replaces the site's files. A page opened before that still asks for the old ones when the visitor
+// moves to a legal page or picks another language, and they are gone. Loading the address again gets the new
+// version. This starts only after the first paint, so a file that is really missing cannot cause endless reloads.
+window.addEventListener('vite:preloadError', () => {
+  if (navigator.onLine) window.location.reload()
+})
