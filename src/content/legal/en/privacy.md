@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Published by XByte · Effective 30 December 2026*
+*Published by XByte · Effective 31 December 2026*
 
 This policy explains what information is handled when you play one of XByte's games for Android (the "game") or visit the XByte website (xbyte-in.github.io), and the choices you have. The general sections apply to every game. What is particular to one game is in its own section under "Information about each game"; where the two differ, the game's own section applies.
 
@@ -9,7 +9,7 @@ This policy explains what information is handled when you play one of XByte's ga
 - The game has no accounts and we do not collect your name, email address, contacts, photos or precise location.
 - Your progress and settings are stored on your device. If you use Android's backup, your phone also keeps a copy in your own Google account; we never receive it.
 - The game shows no ads and contains no advertising or analytics software.
-- This website uses no cookies, no analytics and no ads.
+- This website shows no ads. It uses Google Analytics and its cookies only if you agree.
 
 ## Information stored on your device
 
@@ -41,7 +41,11 @@ The game currently shows no ads and contains no advertising software, so no data
 
 ## This website
 
-The XByte website shows no ads and uses no cookies or analytics. If you choose a language or a light or dark theme, that choice is saved in your browser's local storage so the site can remember it; it is not sent to us. The site is hosted on GitHub Pages, and GitHub may record technical data such as your IP address in its server logs, under the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). If you send us an email, we use your address and message only to reply to you.
+The XByte website shows no ads. If you choose a language or a light or dark theme, that choice is saved in your browser's local storage so the site can remember it; it is not sent to us. The site is hosted on GitHub Pages, and GitHub may record technical data such as your IP address in its server logs, under the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). If you send us an email, we use your address and message only to reply to you.
+
+**Google Analytics (only if you agree):** the site asks whether it may count your visit with Google Analytics. Nothing is loaded from Google unless you choose "Accept". If you do, Google sets cookies (their names begin with "_ga") that recognise your browser for up to 2 years. Google receives the pages you open, how far you scroll and which links you click, the page you came from, your browser, device type and language, and your approximate location, which it works out from your IP address. According to Google, Analytics does not store the IP address itself. We use this only to see how many people visit and which pages are useful, never for advertising. Google processes the data for us, possibly in countries other than your own, including the United States, and keeps the data about individual visits for up to 14 months. More: [How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
+
+**Your choice:** it is saved in your browser's local storage. You can change it at any time with "Cookie settings" at the bottom of every page. Choosing "Decline" stops Google Analytics and deletes its cookies from your browser.
 
 ## Children
 

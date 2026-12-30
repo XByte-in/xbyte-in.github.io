@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư
 
-*Do XByte công bố · Có hiệu lực từ ngày 30 tháng 12 năm 2026*
+*Do XByte công bố · Có hiệu lực từ ngày 31 tháng 12 năm 2026*
 
 Chính sách này giải thích những thông tin nào được xử lý khi bạn chơi một trong các trò chơi của XByte trên Android ("trò chơi") hoặc truy cập trang web XByte (xbyte-in.github.io), cũng như các lựa chọn bạn có. Các mục chung áp dụng cho mọi trò chơi. Nội dung riêng của từng trò chơi nằm trong mục của trò chơi đó, dưới phần "Thông tin về từng trò chơi"; nếu có khác biệt, mục của trò chơi sẽ được áp dụng.
 
@@ -9,7 +9,7 @@ Chính sách này giải thích những thông tin nào được xử lý khi b�
 - Trò chơi không có tài khoản và chúng tôi không thu thập tên, địa chỉ email, danh bạ, ảnh hay vị trí chính xác của bạn.
 - Tiến độ và cài đặt của bạn được lưu trên thiết bị của bạn. Nếu bạn dùng tính năng sao lưu của Android, điện thoại của bạn cũng giữ một bản sao trong Tài khoản Google của chính bạn; chúng tôi không bao giờ nhận được bản sao đó.
 - Trò chơi không hiển thị quảng cáo và không chứa phần mềm quảng cáo hay phân tích.
-- Trang web này không dùng cookie, không có công cụ phân tích và không có quảng cáo.
+- Trang web này không hiển thị quảng cáo. Trang web chỉ dùng Google Analytics và cookie của dịch vụ này nếu bạn đồng ý.
 
 ## Thông tin được lưu trên thiết bị của bạn
 
@@ -41,7 +41,11 @@ Hiện tại trò chơi không hiển thị quảng cáo và không chứa phầ
 
 ## Trang web này
 
-Trang web XByte không hiển thị quảng cáo và không dùng cookie hay công cụ phân tích. Nếu bạn chọn một ngôn ngữ hoặc giao diện sáng hay tối, lựa chọn đó được lưu trong bộ nhớ cục bộ của trình duyệt để trang web có thể ghi nhớ; lựa chọn đó không được gửi cho chúng tôi. Trang web được lưu trữ trên GitHub Pages, và GitHub có thể ghi lại dữ liệu kỹ thuật như địa chỉ IP của bạn trong nhật ký máy chủ của họ, theo [Tuyên bố về quyền riêng tư của GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Nếu bạn gửi email cho chúng tôi, chúng tôi chỉ dùng địa chỉ và nội dung thư của bạn để trả lời bạn.
+Trang web XByte không hiển thị quảng cáo. Nếu bạn chọn một ngôn ngữ hoặc giao diện sáng hay tối, lựa chọn đó được lưu trong bộ nhớ cục bộ của trình duyệt để trang web có thể ghi nhớ; lựa chọn đó không được gửi cho chúng tôi. Trang web được lưu trữ trên GitHub Pages, và GitHub có thể ghi lại dữ liệu kỹ thuật như địa chỉ IP của bạn trong nhật ký máy chủ của họ, theo [Tuyên bố về quyền riêng tư của GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Nếu bạn gửi email cho chúng tôi, chúng tôi chỉ dùng địa chỉ và nội dung thư của bạn để trả lời bạn.
+
+**Google Analytics (chỉ khi bạn đồng ý):** trang web hỏi liệu có thể tính lượt truy cập của bạn bằng Google Analytics hay không. Không có gì được tải từ Google trừ khi bạn chọn "Chấp nhận". Nếu bạn chọn, Google sẽ đặt cookie (có tên bắt đầu bằng "_ga") để nhận ra trình duyệt của bạn trong tối đa 2 năm. Google nhận được các trang bạn mở, mức độ bạn cuộn trang và những liên kết bạn nhấp vào, trang mà bạn đến từ đó, trình duyệt, loại thiết bị và ngôn ngữ của bạn, cùng vị trí gần đúng được suy ra từ địa chỉ IP của bạn. Theo Google, Analytics không lưu trữ chính địa chỉ IP đó. Chúng tôi chỉ dùng thông tin này để biết có bao nhiêu người truy cập và trang nào hữu ích, không bao giờ dùng cho quảng cáo. Google xử lý dữ liệu thay cho chúng tôi, có thể ở các quốc gia khác với quốc gia của bạn, bao gồm Hoa Kỳ, và giữ dữ liệu về từng lượt truy cập trong tối đa 14 tháng. Xem thêm: [Cách Google sử dụng thông tin từ các trang web dùng dịch vụ của Google](https://policies.google.com/technologies/partner-sites).
+
+**Lựa chọn của bạn:** được lưu trong bộ nhớ cục bộ của trình duyệt. Bạn có thể thay đổi bất cứ lúc nào bằng "Cài đặt cookie" ở cuối mỗi trang. Chọn "Từ chối" sẽ dừng Google Analytics và xóa cookie của dịch vụ này khỏi trình duyệt của bạn.
 
 ## Trẻ em
 

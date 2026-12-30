@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*Yayıncı: XByte · Yürürlük tarihi: 30 Aralık 2026*
+*Yayıncı: XByte · Yürürlük tarihi: 31 Aralık 2026*
 
 Bu politika, XByte'ın Android oyunlarından birini ("oyun") oynadığınızda veya XByte web sitesini (xbyte-in.github.io) ziyaret ettiğinizde hangi bilgilerin işlendiğini ve hangi seçeneklere sahip olduğunuzu açıklar. Genel bölümler her oyun için geçerlidir. Yalnızca bir oyunu ilgilendiren bilgiler, "Her oyunla ilgili bilgiler" altında o oyunun kendi bölümündedir; farklılık olduğunda oyunun bölümü geçerlidir.
 
@@ -9,7 +9,7 @@ Bu politika, XByte'ın Android oyunlarından birini ("oyun") oynadığınızda v
 - Oyunda hesap yoktur ve adınızı, e-posta adresinizi, kişilerinizi, fotoğraflarınızı veya kesin konumunuzu toplamayız.
 - İlerlemeniz ve ayarlarınız cihazınızda saklanır. Android'in yedekleme özelliğini kullanıyorsanız telefonunuz kendi Google Hesabınızda da bir kopya tutar; bu kopya bize hiçbir zaman ulaşmaz.
 - Oyun reklam göstermez; reklam veya analiz yazılımı içermez.
-- Bu web sitesi çerez, analiz aracı veya reklam kullanmaz.
+- Bu web sitesi reklam göstermez. Google Analytics'i ve çerezlerini yalnızca onay verirseniz kullanır.
 
 ## Cihazınızda saklanan bilgiler
 
@@ -41,7 +41,11 @@ Oyun şu anda reklam göstermez ve reklam yazılımı içermez; bu nedenle rekla
 
 ## Bu web sitesi
 
-XByte web sitesi reklam göstermez, çerez veya analiz aracı kullanmaz. Bir dil ya da açık veya koyu tema seçerseniz bu seçim, sitenin hatırlayabilmesi için tarayıcınızın yerel depolama alanına kaydedilir; bize gönderilmez. Site GitHub Pages üzerinde barındırılır ve GitHub, [GitHub Gizlilik Bildirimi](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) kapsamında IP adresiniz gibi teknik verileri sunucu günlüklerine kaydedebilir. Bize e-posta gönderirseniz adresinizi ve mesajınızı yalnızca size yanıt vermek için kullanırız.
+XByte web sitesi reklam göstermez. Bir dil ya da açık veya koyu tema seçerseniz bu seçim, sitenin hatırlayabilmesi için tarayıcınızın yerel depolama alanına kaydedilir; bize gönderilmez. Site GitHub Pages üzerinde barındırılır ve GitHub, [GitHub Gizlilik Bildirimi](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) kapsamında IP adresiniz gibi teknik verileri sunucu günlüklerine kaydedebilir. Bize e-posta gönderirseniz adresinizi ve mesajınızı yalnızca size yanıt vermek için kullanırız.
+
+**Google Analytics (yalnızca onay verirseniz):** site, ziyaretinizi Google Analytics ile sayıp sayamayacağını sorar. "Kabul et" seçeneğini seçmediğiniz sürece Google'dan hiçbir şey yüklenmez. Seçerseniz Google, tarayıcınızı en fazla 2 yıl boyunca tanıyan çerezler (adları "_ga" ile başlar) yerleştirir. Google; açtığınız sayfaları, sayfayı ne kadar kaydırdığınızı ve hangi bağlantılara tıkladığınızı, geldiğiniz sayfayı, tarayıcınızı, cihaz türünüzü ve dilinizi, ayrıca IP adresinizden çıkarılan yaklaşık konumunuzu alır. Google'a göre Analytics, IP adresinin kendisini saklamaz. Bunu yalnızca kaç kişinin ziyaret ettiğini ve hangi sayfaların yararlı olduğunu görmek için kullanırız, asla reklam için kullanmayız. Google verileri bizim adımıza, Amerika Birleşik Devletleri dahil olmak üzere kendi ülkeniz dışındaki ülkelerde de işleyebilir ve tek tek ziyaretlere ilişkin verileri en fazla 14 ay saklar. Daha fazla bilgi: [Google, hizmetlerini kullanan sitelerden gelen bilgileri nasıl kullanır](https://policies.google.com/technologies/partner-sites).
+
+**Seçiminiz:** tarayıcınızın yerel depolama alanına kaydedilir. Her sayfanın altındaki "Çerez ayarları" ile istediğiniz zaman değiştirebilirsiniz. "Reddet" seçeneği Google Analytics'i durdurur ve çerezlerini tarayıcınızdan siler.
 
 ## Çocuklar
 

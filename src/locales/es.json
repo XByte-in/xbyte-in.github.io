@@ -76,7 +76,7 @@
   "services.l10n.title": "Localización",
   "services.l10n.text": "Productos entregados en 18 idiomas, incluidos los que se escriben de derecha a izquierda, para que cada persona pueda usarlos en su propio idioma.",
   "services.privacy.title": "Privacidad desde el diseño",
-  "services.privacy.text": "Sin cuentas y sin rastreo propio. Siempre que es posible, tus datos se quedan en tu dispositivo.",
+  "services.privacy.text": "Sin cuentas, y estadísticas de visitas en este sitio web solo si estás de acuerdo. Siempre que es posible, tus datos se quedan en tu dispositivo.",
 
   "approach.title": "Nuestro enfoque",
   "approach.subtitle": "Tres principios detrás de todo lo que publicamos.",
@@ -102,6 +102,11 @@
   "footer.terms": "Términos de uso",
   "footer.rights": "© {year} XByte. Todos los derechos reservados.",
   "footer.trademark": "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+
+  "consent.settings": "Configuración de cookies",
+  "consent.text": "¿Podemos contar tu visita con Google Analytics? Usa cookies y nos muestra qué páginas son útiles. No se carga nada de Google si no aceptas.",
+  "consent.accept": "Aceptar",
+  "consent.decline": "Rechazar",
 
   "legal.back": "Volver al inicio",
   "legal.translationNote": "Esta traducción se ofrece para su comodidad. Si difiere de la versión en inglés, prevalece la versión en inglés.",

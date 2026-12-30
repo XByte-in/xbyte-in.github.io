@@ -4,6 +4,9 @@ export const company = {
   siteUrl: 'https://xbyte-in.github.io',
 }
 
+/** The site's Google Analytics Measurement ID. It is public: every page that uses it shows it. See src/analytics.ts. */
+export const analyticsId = 'G-2WW3HNX0BR'
+
 /**
  * Whether the site shows the contact section, its menu links and the email address in the footer.
  * Off since 30 December 2026 (the owner's decision). Set to true to bring everything back.

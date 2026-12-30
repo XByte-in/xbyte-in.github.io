@@ -1,6 +1,6 @@
 # 隐私政策
 
-*发布者：XByte · 生效日期：2026年12月30日*
+*发布者：XByte · 生效日期：2026年12月31日*
 
 本政策说明当你游玩 XByte 的任一 Android 游戏（以下简称“游戏”）或访问 XByte 网站（xbyte-in.github.io）时，会处理哪些信息，以及你可以作出的选择。通用章节适用于所有游戏。某款游戏特有的内容，请见“各游戏的信息”下该游戏的专门部分；如有不同，以该游戏的部分为准。
 
@@ -9,7 +9,7 @@
 - 游戏没有账号，我们不会收集你的姓名、电子邮件地址、通讯录、照片或精确位置。
 - 你的进度和设置保存在你的设备上。如果你使用 Android 的备份功能，你的手机还会在你自己的 Google 账号中保留一份副本；我们绝不会收到它。
 - 游戏不展示广告，也不包含广告或分析软件。
-- 本网站不使用 Cookie，不使用分析工具，也不投放广告。
+- 本网站不展示广告。只有在你同意后，才会使用 Google Analytics 及其 Cookie。
 
 ## 保存在你设备上的信息
 
@@ -41,7 +41,11 @@
 
 ## 本网站
 
-XByte 网站不展示广告，也不使用 Cookie 或分析工具。如果你选择了语言或浅色／深色主题，该选择会保存在浏览器的本地存储中，以便网站记住它；它不会发送给我们。本网站托管在 GitHub Pages 上，GitHub 可能会根据 [GitHub 隐私声明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)在其服务器日志中记录你的 IP 地址等技术数据。如果你给我们发送电子邮件，我们只会把你的地址和邮件内容用于回复你。
+XByte 网站不展示广告。如果你选择了语言或浅色／深色主题，该选择会保存在浏览器的本地存储中，以便网站记住它；它不会发送给我们。本网站托管在 GitHub Pages 上，GitHub 可能会根据 [GitHub 隐私声明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)在其服务器日志中记录你的 IP 地址等技术数据。如果你给我们发送电子邮件，我们只会把你的地址和邮件内容用于回复你。
+
+**Google Analytics（仅在你同意时）：** 本网站会询问是否可以用 Google Analytics 统计你的访问。除非你选择“接受”，否则不会从 Google 加载任何内容。如果你选择接受，Google 会设置 Cookie（名称以“_ga”开头），在最长 2 年内识别你的浏览器。Google 会收到你打开的页面、滚动的深度和点击的链接、你来自哪个页面、你的浏览器、设备类型和语言，以及根据 IP 地址推断的大致位置。据 Google 称，Analytics 不会存储 IP 地址本身。我们仅用这些信息了解有多少人访问以及哪些页面有用，绝不用于广告。Google 代表我们处理这些数据，处理地点可能在你所在国家／地区以外，包括美国；有关单次访问的数据最长保留 14 个月。了解详情：[Google 如何使用来自采用其服务的网站的信息](https://policies.google.com/technologies/partner-sites)。
+
+**你的选择：** 保存在浏览器的本地存储中。你可以随时通过每个页面底部的“Cookie 设置”进行更改。选择“拒绝”会停止 Google Analytics，并从你的浏览器中删除其 Cookie。
 
 ## 儿童
 

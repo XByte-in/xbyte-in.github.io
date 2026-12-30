@@ -76,7 +76,7 @@
   "services.l10n.title": "在地化",
   "services.l10n.text": "產品支援 18 種語言，包括由右至左的版面配置，讓每個人都能用自己的語言使用。",
   "services.privacy.title": "隱私納入設計",
-  "services.privacy.text": "沒有帳號，我們自己也不做任何追蹤。只要可能，你的資料都留在你的裝置上。",
+  "services.privacy.text": "沒有帳號；只有在你同意後，本網站才會統計造訪情況。只要可能，你的資料都留在你的裝置上。",
 
   "approach.title": "我們的理念",
   "approach.subtitle": "我們每一款產品背後的三項原則。",
@@ -102,6 +102,11 @@
   "footer.terms": "使用條款",
   "footer.rights": "© {year} XByte。版權所有。",
   "footer.trademark": "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+
+  "consent.settings": "Cookie 設定",
+  "consent.text": "可以用 Google Analytics 統計你的造訪嗎？它使用 Cookie，讓我們了解哪些頁面有用。除非你接受，否則不會從 Google 載入任何內容。",
+  "consent.accept": "接受",
+  "consent.decline": "拒絕",
 
   "legal.back": "返回首頁",
   "legal.translationNote": "本譯文僅為方便閱讀而提供。如與英文版不一致，以英文版為準。",

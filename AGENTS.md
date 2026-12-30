@@ -39,11 +39,12 @@ missed once.
    writes it in every language with its own title, description, canonical address and language links
    (`src/seo.ts`). Check the built page with `npm run build` and `npm run preview`: the dev server does not
    produce that HTML. The browser console must show no errors on a built page.
-6. **Privacy policy stays true.** The site has no cookies, no analytics, no ads and makes no request to another
-   company's server. If a change stores anything in the browser, contacts another server or collects anything,
-   update the "This website" section of the privacy policy in all 18 languages in the same change, and tell the
-   owner if it now needs a consent banner. Do not add analytics, ads, fonts or scripts loaded from elsewhere
-   without the owner asking for it.
+6. **Privacy policy stays true.** The site has no ads. Google Analytics (the owner's decision of 30 December 2026)
+   loads only after the visitor chooses "Accept"; before that there are no cookies and no request to another company's
+   server. Keep it that way: never put Google's tag or a Tag Manager snippet in `index.html`. If a change stores
+   anything in the browser, contacts another server or collects anything, update the "This website" section of the
+   privacy policy in all 18 languages in the same change, and make it wait for consent if the law asks for that. Do
+   not add other analytics, ads, fonts or scripts loaded from elsewhere without the owner asking for it.
 7. **Tests and build pass.** `npm test` and `npm run build` both succeed. Add or update a test with every change
    in behaviour.
 8. **Documents agree.** If the change alters how something works, update `README.md`; if it finishes or adds an

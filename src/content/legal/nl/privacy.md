@@ -1,6 +1,6 @@
 # Privacybeleid
 
-*Uitgegeven door XByte · Geldig vanaf 30 december 2026*
+*Uitgegeven door XByte · Geldig vanaf 31 december 2026*
 
 Dit beleid legt uit welke informatie wordt verwerkt wanneer u een van de games van XByte voor Android (de "game") speelt of de website van XByte (xbyte-in.github.io) bezoekt, en welke keuzes u hebt. De algemene gedeelten gelden voor elke game. Wat alleen voor één game geldt, staat in het eigen gedeelte van die game onder "Informatie per game"; bij verschillen geldt het gedeelte van de game.
 
@@ -9,7 +9,7 @@ Dit beleid legt uit welke informatie wordt verwerkt wanneer u een van de games v
 - De game heeft geen accounts en wij verzamelen niet uw naam, e-mailadres, contacten, foto's of exacte locatie.
 - Uw voortgang en instellingen worden op uw apparaat opgeslagen. Als u de back-up van Android gebruikt, bewaart uw telefoon ook een kopie in uw eigen Google-account; wij ontvangen die nooit.
 - De game toont geen advertenties en bevat geen advertentie- of analysesoftware.
-- Deze website gebruikt geen cookies, geen analytics en geen advertenties.
+- Deze website toont geen advertenties. Google Analytics en de bijbehorende cookies worden alleen gebruikt als u akkoord gaat.
 
 ## Informatie die op uw apparaat wordt opgeslagen
 
@@ -41,7 +41,11 @@ De game toont momenteel geen advertenties en bevat geen advertentiesoftware, dus
 
 ## Deze website
 
-De website van XByte toont geen advertenties en gebruikt geen cookies of analytics. Als u een taal of een licht of donker thema kiest, wordt die keuze opgeslagen in de lokale opslag van uw browser zodat de site haar kan onthouden; ze wordt niet naar ons verzonden. De site wordt gehost op GitHub Pages, en GitHub kan technische gegevens zoals uw IP-adres vastleggen in zijn serverlogboeken, volgens de [privacyverklaring van GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Als u ons een e-mail stuurt, gebruiken wij uw adres en bericht alleen om u te antwoorden.
+De website van XByte toont geen advertenties. Als u een taal of een licht of donker thema kiest, wordt die keuze opgeslagen in de lokale opslag van uw browser zodat de site haar kan onthouden; ze wordt niet naar ons verzonden. De site wordt gehost op GitHub Pages, en GitHub kan technische gegevens zoals uw IP-adres vastleggen in zijn serverlogboeken, volgens de [privacyverklaring van GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Als u ons een e-mail stuurt, gebruiken wij uw adres en bericht alleen om u te antwoorden.
+
+**Google Analytics (alleen als u akkoord gaat):** de site vraagt of zij uw bezoek met Google Analytics mag tellen. Er wordt niets van Google geladen tenzij u "Accepteren" kiest. Doet u dat, dan plaatst Google cookies (de namen beginnen met "_ga") die uw browser tot 2 jaar lang herkennen. Google ontvangt de pagina's die u opent, hoe ver u scrolt en op welke links u klikt, de pagina waar u vandaan komt, uw browser, apparaattype en taal, en uw locatie bij benadering, afgeleid van uw IP-adres. Volgens Google slaat Analytics het IP-adres zelf niet op. Wij gebruiken dit alleen om te zien hoeveel mensen de site bezoeken en welke pagina's nuttig zijn, nooit voor advertenties. Google verwerkt de gegevens namens ons, mogelijk in andere landen dan het uwe, waaronder de Verenigde Staten, en bewaart de gegevens over afzonderlijke bezoeken maximaal 14 maanden. Meer informatie: [Hoe Google informatie gebruikt van sites die zijn services gebruiken](https://policies.google.com/technologies/partner-sites).
+
+**Uw keuze:** deze wordt opgeslagen in de lokale opslag van uw browser. U kunt haar op elk moment wijzigen via "Cookie-instellingen" onderaan elke pagina. Als u "Weigeren" kiest, stopt Google Analytics en worden de cookies ervan uit uw browser verwijderd.
 
 ## Kinderen
 
