@@ -113,8 +113,8 @@ export const HERO_CARDS = 8
  * The screens in the home page's hand of cards. Every game is in it: with two games each has four screens, and as
  * games are added each one gets fewer, but never none. The games take turns, so no part of the hand is one game's.
  */
-export function heroScreens(list: Game[], locale: string, theme: 'dark' | 'light'): string[] {
+export function heroScreens(list: Game[], locale: string, theme: 'dark' | 'light'): { id: string; src: string }[] {
   const each = Math.max(1, Math.floor(HERO_CARDS / list.length))
-  const sets = list.map((game) => screenshotUrls(game, locale, theme).slice(0, each))
+  const sets = list.map((game) => screenshotUrls(game, locale, theme).slice(0, each).map((src) => ({ id: game.id, src })))
   return Array.from({ length: each }, (_, n) => sets.flatMap((set) => set.slice(n, n + 1))).flat()
 }

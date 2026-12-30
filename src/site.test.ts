@@ -76,13 +76,13 @@ describe('the hand of cards on the home page', () => {
 
   it.each([1, 2, 5, 12, 20])('shows every one of %i games, and stays a hand', (count) => {
     const screens = heroScreens(of(count), 'en', 'dark')
-    for (const game of of(count)) expect(screens.some((s) => s.includes(`/${game.id}/`))).toBe(true)
-    expect(new Set(screens).size).toBe(screens.length)
+    for (const game of of(count)) expect(screens.some((s) => s.id === game.id && s.src.includes(`/${game.id}/`))).toBe(true)
+    expect(new Set(screens.map((s) => s.src)).size).toBe(screens.length)
     expect(screens.length).toBeLessThanOrEqual(Math.max(HERO_CARDS, count))
   })
 
   it('takes the games in turn', () => {
-    expect(heroScreens(of(3), 'en', 'light').slice(0, 4).map((s) => s.split('/')[2])).toEqual(['g0', 'g1', 'g2', 'g0'])
+    expect(heroScreens(of(3), 'en', 'light').slice(0, 4).map((s) => s.id)).toEqual(['g0', 'g1', 'g2', 'g0'])
   })
 })
 

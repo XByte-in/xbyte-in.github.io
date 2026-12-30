@@ -98,8 +98,8 @@ export function headTags(meta: PageMeta, locale: string, route: Route, t: Transl
     ...(meta.canonical ? [`<meta property="og:url" content="${meta.canonical}" />`] : []),
     `<meta property="og:locale" content="${locale.replace('-', '_')}" />`,
     `<meta property="og:image" content="${image}" />`,
-    `<meta property="og:image:width" content="1024" />`,
-    `<meta property="og:image:height" content="500" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
   ]
   if (route === 'home') {

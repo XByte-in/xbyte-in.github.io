@@ -170,6 +170,7 @@ p { text-wrap: pretty; }
 .fan-card.top { z-index: 1; transform: rotate(calc(var(--angle) * 0.85)) scale(1.2); box-shadow: 0 24px 44px -14px rgb(20 10 60 / 0.7); }
 .fan-touch { z-index: 2; border-color: transparent; background: none; box-shadow: none; }
 @media (prefers-reduced-motion: reduce) { .fan-card { transition: none; } }
+@media (min-width: 1200px) { .hero-art { margin-inline: -45px; } }
 
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }
@@ -195,10 +196,13 @@ p { text-wrap: pretty; }
 .game { border: 1px solid var(--line); border-radius: 24px; background: var(--surface); box-shadow: var(--shadow); overflow: hidden; }
 .game + .game { margin-top: 16px; }
 .game-main { padding: clamp(22px, 3.4vw, 40px); }
-.game-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 18px; align-items: center; padding: 20px clamp(18px, 3.4vw, 40px); }
+.game-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; column-gap: 18px; align-items: center; padding: 20px clamp(18px, 3.4vw, 40px); }
 .game-head > * { grid-column: 2; }
 .game-head .game-icon { grid-column: 1; grid-row: 1 / span 3; }
-.game-head .chevron { grid-column: 3; grid-row: 1 / span 3; }
+.game-head .chevron { grid-column: 4; grid-row: 1 / span 3; }
+.game-head .game-peek { grid-column: 3; grid-row: 1 / span 3; display: none; gap: 10px; }
+.game-peek img { width: 66px; height: 100px; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 10px; }
+@media (min-width: 941px) { .game:not([open]) .game-peek { display: flex; } }
 summary { cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 summary:hover { background: var(--tint); }
@@ -232,6 +236,8 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 
 @media (max-width: 940px) {
   .game-body { grid-template-columns: 1fr; }
+  .game-head { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .game-head .chevron { grid-column: 3; }
   .shots img { width: clamp(150px, 42vw, 200px); }
 }
 @media (max-width: 520px) {
@@ -239,7 +245,9 @@ details[open] > summary .chevron { transform: rotate(180deg); }
   .game-head { column-gap: 14px; }
   .game-head .game-icon { width: 56px; height: 56px; border-radius: 14px; grid-row: 1 / span 2; }
   .game-head .game-tagline { grid-column: 1 / -1; }
-  .game-head .chevron { grid-row: 1 / span 2; }
+  .game-head .chips { grid-column: 2 / -1; gap: 4px; }
+  .game-head .chips > * { padding: 1px 7px; font-size: 0.74rem; }
+  .game-head .chevron { grid-row: 1; }
   .game-actions .button { flex: 1 1 100%; }
 }
 
@@ -295,14 +303,14 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 .back { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; }
 .back-arrow { transform: scaleX(-1); }
 [dir="rtl"] .back-arrow { transform: none; }
-.legal article { margin-top: 28px; }
+.legal article { margin-top: 28px; font-size: 1.1rem; line-height: 1.7; }
 .legal h1 { font-size: clamp(1.9rem, 4.4vw, 2.7rem); font-weight: 800; letter-spacing: -0.025em; }
-.legal h2 { margin-top: 2.4rem; font-size: 1.3rem; }
+.legal h2 { margin-top: 2.6rem; font-size: 1.45rem; }
 .legal p, .legal ul, .legal .table-wrap { margin-top: 1rem; }
 .legal-game { margin-top: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); overflow: hidden; }
 .legal h2 + .legal-game { margin-top: 1rem; }
 .legal-game summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 18px; }
-.legal-game h3 { font-size: 1.08rem; }
+.legal-game h3 { font-size: 1.18rem; }
 .legal-game > div { padding: 2px 18px 18px; border-top: 1px solid var(--line); }
 .legal .meta { margin-top: 8px; color: var(--muted); }
 .legal .meta em { font-style: normal; }

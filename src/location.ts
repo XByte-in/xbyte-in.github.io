@@ -29,9 +29,12 @@ export function useLocation(): { locale: string | null; route: Route; key: strin
 
 /** Goes to an address on this site without reloading the page. */
 export function navigate(to: string, options: { replace?: boolean } = {}) {
+  const before = browserAddress()
   if (options.replace) window.history.replaceState(null, '', to)
   else window.history.pushState(null, '', to)
   listeners.forEach((listener) => listener())
+  // A second click on the same #section changes nothing in the address, but the visitor may have scrolled away.
+  if (browserAddress() === before) scrollToTarget()
 }
 
 /** Scrolls to the address's #section if it has one, opening it if it is closed, otherwise to the top. Call after the page has rendered. */

@@ -39,8 +39,6 @@ Not needed, but each would improve the site. Ask the agent for any of them.
   font has no Arabic, Thai, Chinese, Japanese or Korean letters, so those need other lettering.
 - **Light-theme captures of Memory and the sticker album.** The light screenshot set has five screens, the dark
   one six. Needs two more captures in the game's screenshot tool.
-- **A link-preview picture for XByte itself.** Shared links show the Block Unblock banner (1024 × 500). A
-  1200 × 630 picture with the XByte name would suit the company's home page better.
 - **Newer versions of the GitHub Actions used for publishing.** The workflow runs with a warning that
   `actions/checkout@v4`, `actions/setup-node@v4` and the upload step were written for Node.js 20. It works today.
 - **A speed and accessibility report** (Lighthouse) on the live site, and fixes for what it finds.
@@ -90,18 +88,20 @@ If the workflow fails, the live site stays as it was. Read the failed step's log
    each game") and in the terms of use ("Terms for each game"), in all 18 languages, with a new effective date.
    Say there what the game saves, which phone features it uses, and its price, age and ads. If a general section is
    not true for the new game, correct that too. `npm test` fails while a game has no section.
+5. `python3 scripts/link-preview.py`, so that the game is in the picture shown when a page is shared.
 
 ### The hand of cards at the top of the home page
 
 It shows screens of every game in `src/data/games.ts`, so a new game joins it by itself. It holds up to 8 cards:
 four screens of each of two games, then fewer of each as games are added, but at least one (`heroScreens`). The card
-under the pointer, or the one tapped on a phone, comes to the top (`src/components/HeroFan.tsx`).
+under the pointer, or the one tapped on a phone, comes to the top (`src/components/HeroFan.tsx`). A click on it,
+or a second tap, opens that game's section.
 
 ### Games open and close
 
 Each game is a section that opens and closes, on the home page and in both legal pages, so the pages stay short as
-games are added. On the home page every game starts closed; in the legal pages every game starts open. A link to a game's section opens it: `/#brainiac`,
-`/privacy/#brainiac`, `/terms/#brainiac`. The general parts of the legal pages apply to every game.
+games are added. On the home page every game starts closed; in the legal pages every game starts open. A link to a
+game's section opens it: `/#brainiac`, `/privacy/#brainiac`, `/terms/#brainiac`. The general parts of the legal pages apply to every game.
 
 ## Commands
 
@@ -115,6 +115,7 @@ games are added. On the home page every game starts closed; in the legal pages e
 | Remake Block Unblock's screenshots (18 languages, 2 themes) | `python3 scripts/game-screens.py <game project>` |
 | Remake Brainiac's pictures and texts (18 languages) | `python3 scripts/brainiac.py <brainiac project>` |
 | Redraw Block Unblock's light banner | `python3 scripts/feature-light.py <game project>` |
+| Redraw the picture shown when a page is shared (`og.jpg`, 1200 × 630) | `python3 scripts/link-preview.py` |
 | Remake the logo and tab icons | `python3 scripts/logo.py <game project>` |
 
 The Python scripts need Pillow (`pip install pillow`) and the path to the game project: Brainiac's for

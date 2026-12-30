@@ -20,6 +20,14 @@ export function GameCard({ game }: { game: Game }) {
           <span>{t('games.free')}</span>
         </span>
         <span className="game-tagline">{t(game.taglineKey)}</span>
+        {/* A look inside, shown on wide screens while the game is closed. */}
+        <span className="game-peek" aria-hidden="true" dir="ltr">
+          {(['dark', 'light'] as const).flatMap((theme) =>
+            screenshotUrls(game, locale, theme).slice(1, 4).map((src) => (
+              <img key={src} className={`only-${theme}`} src={src} alt="" width={540} height={game.screenHeight} loading="lazy" />
+            )),
+          )}
+        </span>
         <ChevronIcon className="chevron" />
       </summary>
       <div className="game-body">
