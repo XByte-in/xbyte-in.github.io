@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { analyticsCookies, isLiveSite, readConsent } from './analytics'
 import { SECTIONS } from './components/Header'
-import { analyticsId, contact, showContact } from './config'
+import { analyticsId, contact, showContact, showEmail } from './config'
 import { games, HERO_CARDS, heroScreens, screenshotUrls } from './data/games'
 import { GUIDE_LOCALE, guides } from './data/guides'
 import { describe, expect, it } from 'vitest'
@@ -9,7 +9,7 @@ import { isPhone, mailtoLink, webComposeLink } from './email'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
 import { parseMarkdown, sectionId } from './markdown'
 import { buildPath, localizeHref, parsePath, routeLocales, ROUTES } from './paths'
-import { excerpt, pageMeta, sitemapXml } from './seo'
+import { excerpt, headTags, pageMeta, sitemapXml } from './seo'
 import { choiceToSave, resolveTheme } from './theme'
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8')
@@ -244,6 +244,17 @@ describe('contact details', () => {
     expect(SECTIONS.some((s) => s.id === 'contact')).toBe(showContact)
   })
 
+  it('do not give the email address to search engines while the owner has it off', () => {
+    expect(JSON.stringify(headTags(pageMeta('en', 'home', (key) => key), 'en', 'home', (key) => key)).includes(contact.email)).toBe(showEmail)
+  })
+
+  it.each(LOCALES.map((l) => l.code))('%s page for clients has its own title and a whole description', (code) => {
+    const meta = pageMeta(code, 'work-with-us', (key) => messages(code)[key])
+    expect(meta.title).toBe(`${messages(code)['work.title']} – XByte`)
+    expect(meta.description.length).toBeLessThanOrEqual(160)
+    expect(parsePath(buildPath(code, 'work-with-us')).route).toBe('work-with-us')
+  })
+
   it.each(LOCALES.map((l) => l.code))('%s legal pages always name a contact address: Google Play requires one', (code) => {
     for (const page of ['privacy', 'terms']) expect(read(`./content/legal/${code}/${page}.md`)).toContain(`mailto:${contact.email}`)
   })
@@ -302,7 +313,7 @@ describe('what search engines read', () => {
 
   it('lists every page in every language in the sitemap', () => {
     const xml = sitemapXml('2026-12-19')
-    expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * (3 + games.length) + guides.length)
+    expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * (4 + games.length) + guides.length)
     expect(xml).toContain('<loc>https://xbyte-in.github.io/ko/terms/</loc>')
   })
 })

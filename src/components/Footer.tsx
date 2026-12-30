@@ -1,5 +1,5 @@
 import { reopenConsent } from '../analytics'
-import { company, contact, showContact } from '../config'
+import { company, contact, showEmail } from '../config'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { SECTIONS } from './Header'
@@ -22,13 +22,14 @@ export function Footer() {
         <nav aria-label={t('footer.company')}>
           <h2>{t('footer.company')}</h2>
           {SECTIONS.map((s) => <Link key={s.id} href={`/#${s.id}`}>{t(s.key)}</Link>)}
+          <Link href="/work-with-us/">{t('work.nav')}</Link>
         </nav>
         <nav aria-label={t('footer.legal')}>
           <h2>{t('footer.legal')}</h2>
           <Link href="/privacy/">{t('footer.privacy')}</Link>
           <Link href="/terms/">{t('footer.terms')}</Link>
           <button type="button" onClick={reopenConsent}>{t('consent.settings')}</button>
-          {showContact && <a href={`mailto:${contact.email}`}>{contact.email}</a>}
+          {showEmail && <a href={`mailto:${contact.email}`}>{contact.email}</a>}
         </nav>
       </div>
       <div className="container footer-bottom">

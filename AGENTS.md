@@ -75,8 +75,8 @@ missed once.
 - **This repository is public.** Never commit a password, key, token or private file. The game's repository is
   private because it holds the signing key: copy only pictures and text from it, never anything from `signing/`
   or any `keystore` file.
-- **Personal details.** The owner had the contact email and LinkedIn link taken off the site for now
-  (30 December 2026, `showContact` in `src/config.ts`): switch them on only when the owner asks. The email stays
+- **Personal details.** The site offers LinkedIn as the only contact, at the owner's request (30 December 2026).
+  Do not show the email address (`showEmail` in `src/config.ts`) unless the owner asks. It stays
   in the privacy policy and terms, because Google Play requires it there. The owner
   had the link to the GitHub account taken off the site (29 December 2026): do not put it back. Do not add
   a phone number, a postal address or anything else personal unless the owner gives it for that purpose.

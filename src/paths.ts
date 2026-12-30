@@ -6,9 +6,9 @@ import { FALLBACK, isSupported, LOCALES } from './i18n/locales'
  * Page addresses. Every language has its own address so search engines can index each one: English is at the
  * root ("/", "/privacy/", "/games/brainiac/") and every other language under its code ("/fr/", "/fr/privacy/").
  */
-export type Route = 'home' | 'privacy' | 'terms' | 'notFound' | `games/${string}` | `guides/${string}`
+export type Route = 'home' | 'work-with-us' | 'privacy' | 'terms' | 'notFound' | `games/${string}` | `guides/${string}`
 export const ROUTES: Exclude<Route, 'notFound'>[] = [
-  'home', 'privacy', 'terms',
+  'home', 'work-with-us', 'privacy', 'terms',
   ...games.map((game) => `games/${game.id}` as const),
   ...guides.map((guide) => `guides/${guide.id}` as const),
 ]

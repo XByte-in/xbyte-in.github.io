@@ -7,6 +7,7 @@ import { Header } from './components/Header'
 import { Home } from './components/Home'
 import { LegalPage } from './components/LegalPage'
 import type { PageDocument } from './content/documents'
+import { WorkPage } from './components/WorkPage'
 import { games } from './data/games'
 import { guides } from './data/guides'
 import { useI18n } from './i18n/I18nProvider'
@@ -43,6 +44,7 @@ export function App({ initialDocument }: { initialDocument?: PageDocument }) {
       <Header />
       <main id="main">
         {route === 'home' && <Home />}
+        {route === 'work-with-us' && <WorkPage />}
         {(route === 'privacy' || route === 'terms') && <LegalPage route={route} initial={initialDocument} onDocument={onDocument} />}
         {game && <GamePage key={game.id} game={game} route={`games/${game.id}`} initial={initialDocument} onDocument={onDocument} />}
         {guide && <GuidePage key={guide.id} guide={guide} route={`guides/${guide.id}`} initial={initialDocument} onDocument={onDocument} />}

@@ -18,11 +18,11 @@ Things only the owner can do, or that need the owner's decision. Most important 
 
 | # | What | Why | How |
 |---|---|---|---|
-| 1 | In Google Search Console, check that the sitemap was read | The site was verified, the sitemap submitted and indexing of the home page requested on 19 December 2026. The sitemap showed "Couldn't fetch" at first, which is usual for a new site | <https://search.google.com/search-console> → Sitemaps: the status should become "Success" with 93 pages (90 before the guides were added). If it has not after a day, remove it and submit `https://xbyte-in.github.io/sitemap.xml` again. Later, look at Pages for anything Google could not index |
+| 1 | In Google Search Console, check that the sitemap was read | The site was verified, the sitemap submitted and indexing of the home page requested on 19 December 2026. The sitemap showed "Couldn't fetch" at first, which is usual for a new site | <https://search.google.com/search-console> → Sitemaps: the status should become "Success" with 111 pages (90 before 30 December 2026). If it has not after a day, remove it and submit `https://xbyte-in.github.io/sitemap.xml` again. Later, look at Pages for anything Google could not index |
 | 2 | When the Play Console account opens, create the app and fill in its forms | The US$25 registration was paid on 19 December 2026 and Google was still activating the account. Everything to enter is prepared | The game project's `golive.md`, Parts 3 to 6. Privacy policy address: `https://xbyte-in.github.io/privacy/`. Build to upload: version 1.0.17 or later (older builds contain the ads software, which the privacy policy no longer describes). If the Console still shows the sign-up page 48 hours after payment, contact Google Play developer support with the transaction ID from <https://pay.google.com> → Activity |
 | 3 | Have the terms of use read by someone with legal knowledge | They were drafted for this site, not reviewed. They state: free games, no in-app purchases, ages 13+, governed by the laws of India | `src/content/legal/en/terms.md` |
 | 4 | When Block Unblock is live on Google Play, switch on its store button | The card says "Coming soon on Google Play" until then | Set `published: true` in `src/data/games.ts` (or ask the agent) |
-| 5 | Check the tab icon and the "Send an email" button on your own computer | Neither can be tested without a visible browser | Tab icon: correct in light and dark browser theme. Button: opens your email app, or Gmail compose if no app opens |
+| 5 | Check the tab icon and the LinkedIn button on your own computer | Neither can be tested without a visible browser | Tab icon: correct in light and dark browser theme. Button: opens your LinkedIn profile, and a stranger can message you there |
 | 6 | Have the translations proofread, the legal pages first | All 17 translations were written without a native-speaker review | Page text: `src/locales/`. Legal pages: `src/content/legal/` |
 | 7 | Only when ads return to the game: have the privacy policy and the terms of use updated first, then check the consent message and the app-ads.txt status in AdMob | Ads were removed from Block Unblock on 29 December 2026, and both legal pages now say there are none. The site keeps serving `app-ads.txt` for later | AdMob → Privacy & messaging (message published), and Apps → app-ads.txt (status "Authorized") |
 | 8 | In Google Analytics, check two settings, and after publishing check that visits arrive | The privacy policy says that data about individual visits is kept for up to 14 months and is not used for advertising | <https://analytics.google.com> → Admin → Data collection and modification. Data retention: 2 or 14 months. Data collection: Google signals off. Then open the live site, choose "Accept", and look at Reports → Realtime |
@@ -172,7 +172,7 @@ tab bars, a light X for dark ones. The header shows the whole badge.
 
 ### Search engines
 
-- The build writes real HTML for every page in every language (`scripts/prerender.mjs`, 93 pages), so crawlers
+- The build writes real HTML for every page in every language (`scripts/prerender.mjs`, 111 pages), so crawlers
   read the text without running JavaScript. In the browser React takes that HTML over.
 - Each page has its own title and description in its language, a canonical address, `hreflang` links to the same
   page in every other language, Open Graph tags for link previews, and (on the home page) structured data about
@@ -197,13 +197,19 @@ and what the privacy policy says; Google's tag ignored a shorter `cookie_expires
   events). Keep it on in the property, and do not add page views in the code: each move would count twice.
 - Do not add the Tag Manager container `GTM-PL67N5PV`, which holds the same Measurement ID, for the same reason.
 
-### Contact details are switched off
+### Contact: LinkedIn only
 
-The owner had the contact section, its menu links, the email address and the LinkedIn link taken off the site on
-30 December 2026, for now. `showContact` in `src/config.ts` brings them all back. The privacy policy and the terms
-keep the email address: Google Play requires a contact in a game's privacy policy.
+Since 30 December 2026 the contact section, its menu links and the contact buttons lead to LinkedIn, at the owner's request.
+`showEmail` in `src/config.ts` adds the email address back everywhere, and `showContact` switches all of it off. The privacy
+policy and the terms keep the email address: Google Play requires a contact in a game's privacy policy.
 
-### The "Send an email" button (part of the contact section)
+### The page for clients
+
+`/work-with-us/`, in every language (`src/components/WorkPage.tsx`, texts `work.*`): what XByte can build, how a project
+runs, examples and the contact button. It promises that scope, schedule and price are agreed before work starts and that
+the client gets versions to try; keep it to what the owner really does.
+
+### The "Send an email" button (only while `showEmail` is on)
 
 It is a `mailto:` link, which opens the visitor's own email app. A computer with no email app set up does
 nothing with such a link, and a page cannot find that out in advance. So on a computer the page checks about a

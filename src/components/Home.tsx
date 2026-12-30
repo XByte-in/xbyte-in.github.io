@@ -1,14 +1,14 @@
-import type { ReactNode } from 'react'
-import { contact, showContact } from '../config'
-import { mailtoLink, openWebComposeIfNothingOpens } from '../email'
+import { contact, showContact, showEmail } from '../config'
 import { games } from '../data/games'
 import { guides } from '../data/guides'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
+import { ContactButton } from './ContactButton'
 import { GameCard } from './GameCard'
 import { GuideLinks } from './GuideLinks'
 import { HeroFan } from './HeroFan'
-import { ArrowIcon, DevicesIcon, GamepadIcon, LanguagesIcon, LinkedinIcon, MailIcon, ShieldIcon } from './icons'
+import { ArrowIcon, GamepadIcon, LinkedinIcon, MailIcon } from './icons'
+import { Services } from './Services'
 
 function SectionHead({ title, subtitle }: { title: string; subtitle: string }) {
   return (
@@ -18,13 +18,6 @@ function SectionHead({ title, subtitle }: { title: string; subtitle: string }) {
     </div>
   )
 }
-
-const SERVICES: { id: string; icon: ReactNode; tone: string }[] = [
-  { id: 'games', icon: <GamepadIcon />, tone: 'red' },
-  { id: 'apps', icon: <DevicesIcon />, tone: 'blue' },
-  { id: 'l10n', icon: <LanguagesIcon />, tone: 'green' },
-  { id: 'privacy', icon: <ShieldIcon />, tone: 'yellow' },
-]
 
 const PRINCIPLES = ['simple', 'respect', 'everyone']
 
@@ -73,15 +66,8 @@ export function Home() {
       <section id="services" className="section tinted">
         <div className="container">
           <SectionHead title={t('services.title')} subtitle={t('services.subtitle')} />
-          <div className="cards four">
-            {SERVICES.map((s) => (
-              <article key={s.id} className="card">
-                <span className={`card-icon ${s.tone}`}>{s.icon}</span>
-                <h3>{t(`services.${s.id}.title`)}</h3>
-                <p>{t(`services.${s.id}.text`)}</p>
-              </article>
-            ))}
-          </div>
+          <Services />
+          <Link className="button primary services-more" href="/work-with-us/">{t('work.nav')}<ArrowIcon width={18} height={18} className="flip" /></Link>
         </div>
       </section>
 
@@ -113,18 +99,18 @@ function Contact() {
         <div className="contact-copy">
           <h2>{t('contact.title')}</h2>
           <p>{t('contact.text')}</p>
-          <a className="button primary" href={mailtoLink(contact.email)} onClick={() => openWebComposeIfNothingOpens(contact.email)}>
-            <MailIcon width={18} height={18} />{t('contact.emailButton')}
-          </a>
+          <ContactButton />
         </div>
         <ul className="contact-list">
-          <li>
-            <span className="card-icon blue"><MailIcon /></span>
-            <div>
-              <h3>{t('contact.emailLabel')}</h3>
-              <a href={`mailto:${contact.email}`} dir="ltr">{contact.email}</a>
-            </div>
-          </li>
+          {showEmail && (
+            <li>
+              <span className="card-icon blue"><MailIcon /></span>
+              <div>
+                <h3>{t('contact.emailLabel')}</h3>
+                <a href={`mailto:${contact.email}`} dir="ltr">{contact.email}</a>
+              </div>
+            </li>
+          )}
           <li>
             <span className="card-icon red"><GamepadIcon /></span>
             <div>
