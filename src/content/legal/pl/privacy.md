@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Wydawca: XByte · Obowiązuje od 30 grudnia 2026 r.*
+*Wydawca: XByte · Obowiązuje od 31 grudnia 2026 r.*
 
 Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w jedną z gier XByte na Androida („gra”) lub odwiedzasz stronę internetową XByte (xbyte-in.github.io), oraz jakie masz możliwości wyboru. Sekcje ogólne dotyczą każdej gry. To, co dotyczy tylko jednej gry, znajduje się w jej własnej sekcji w części „Informacje o poszczególnych grach”; w razie różnic obowiązuje sekcja danej gry.
 
@@ -9,7 +9,7 @@ Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w jed
 - Gra nie ma kont, a my nie zbieramy Twojego imienia i nazwiska, adresu e-mail, kontaktów, zdjęć ani dokładnej lokalizacji.
 - Twoje postępy i ustawienia są przechowywane na Twoim urządzeniu. Jeśli korzystasz z kopii zapasowej Androida, Twój telefon przechowuje także kopię na Twoim własnym koncie Google; my nigdy jej nie otrzymujemy.
 - Gra nie wyświetla reklam i nie zawiera oprogramowania reklamowego ani analitycznego.
-- Ta strona internetowa nie używa plików cookie, narzędzi analitycznych ani reklam.
+- Ta strona internetowa nie wyświetla reklam. Używa Google Analytics i jego plików cookie tylko za Twoją zgodą.
 
 ## Informacje przechowywane na Twoim urządzeniu
 
@@ -41,7 +41,11 @@ Obecnie gra nie wyświetla reklam i nie zawiera oprogramowania reklamowego, wię
 
 ## Ta strona internetowa
 
-Strona internetowa XByte nie wyświetla reklam i nie używa plików cookie ani narzędzi analitycznych. Jeśli wybierzesz język albo jasny lub ciemny motyw, ten wybór zostanie zapisany w pamięci lokalnej Twojej przeglądarki, aby strona mogła go zapamiętać; nie jest on do nas wysyłany. Strona jest hostowana w GitHub Pages, a GitHub może zapisywać dane techniczne, takie jak Twój adres IP, w dziennikach swoich serwerów, zgodnie z [Oświadczeniem o ochronie prywatności GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Jeśli wyślesz do nas e-mail, wykorzystamy Twój adres i wiadomość wyłącznie po to, aby Ci odpowiedzieć.
+Strona internetowa XByte nie wyświetla reklam. Jeśli wybierzesz język albo jasny lub ciemny motyw, ten wybór zostanie zapisany w pamięci lokalnej Twojej przeglądarki, aby strona mogła go zapamiętać; nie jest on do nas wysyłany. Strona jest hostowana w GitHub Pages, a GitHub może zapisywać dane techniczne, takie jak Twój adres IP, w dziennikach swoich serwerów, zgodnie z [Oświadczeniem o ochronie prywatności GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Jeśli wyślesz do nas e-mail, wykorzystamy Twój adres i wiadomość wyłącznie po to, aby Ci odpowiedzieć.
+
+**Google Analytics (tylko za Twoją zgodą):** strona pyta, czy może policzyć Twoją wizytę za pomocą Google Analytics. Nic nie jest wczytywane z Google, dopóki nie wybierzesz „Akceptuję”. Jeśli to zrobisz, Google zapisze pliki cookie (ich nazwy zaczynają się od „_ga”), które rozpoznają Twoją przeglądarkę przez maksymalnie 2 lata. Google otrzymuje informacje o otwieranych stronach, o tym, jak daleko je przewijasz i które linki klikasz, o stronie, z której przychodzisz, o Twojej przeglądarce, typie urządzenia i języku oraz o Twojej przybliżonej lokalizacji, ustalanej na podstawie adresu IP. Według Google usługa Analytics nie przechowuje samego adresu IP. Używamy tych danych wyłącznie po to, aby wiedzieć, ile osób nas odwiedza i które strony są przydatne, nigdy do celów reklamowych. Google przetwarza dane w naszym imieniu, być może w krajach innych niż Twój, w tym w Stanach Zjednoczonych, i przechowuje dane o poszczególnych wizytach przez maksymalnie 14 miesięcy. Więcej: [Jak Google wykorzystuje informacje z witryn, które korzystają z jego usług](https://policies.google.com/technologies/partner-sites).
+
+**Twój wybór:** jest zapisywany w pamięci lokalnej Twojej przeglądarki. Możesz go zmienić w każdej chwili za pomocą „Ustawienia plików cookie” na dole każdej strony. Wybór „Odrzucam” zatrzymuje Google Analytics i usuwa jego pliki cookie z Twojej przeglądarki.
 
 ## Dzieci
 

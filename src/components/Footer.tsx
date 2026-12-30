@@ -1,3 +1,4 @@
+import { reopenConsent } from '../analytics'
 import { company, contact, showContact } from '../config'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
@@ -26,6 +27,7 @@ export function Footer() {
           <h2>{t('footer.legal')}</h2>
           <Link href="/privacy/">{t('footer.privacy')}</Link>
           <Link href="/terms/">{t('footer.terms')}</Link>
+          <button type="button" onClick={reopenConsent}>{t('consent.settings')}</button>
           {showContact && <a href={`mailto:${contact.email}`}>{contact.email}</a>}
         </nav>
       </div>

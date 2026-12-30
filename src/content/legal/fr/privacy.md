@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Publiée par XByte · En vigueur à compter du 30 décembre 2026*
+*Publiée par XByte · En vigueur à compter du 31 décembre 2026*
 
 Cette politique explique quelles informations sont traitées lorsque vous jouez à l'un des jeux de XByte pour Android (le « jeu ») ou que vous consultez le site web de XByte (xbyte-in.github.io), ainsi que les choix dont vous disposez. Les sections générales s'appliquent à tous les jeux. Ce qui est propre à un jeu figure dans sa section, sous « Informations sur chaque jeu » ; en cas de différence, la section du jeu s'applique.
 
@@ -9,7 +9,7 @@ Cette politique explique quelles informations sont traitées lorsque vous jouez 
 - Le jeu ne comporte aucun compte et nous ne collectons ni votre nom, ni votre adresse e-mail, ni vos contacts, ni vos photos, ni votre position précise.
 - Votre progression et vos réglages sont enregistrés sur votre appareil. Si vous utilisez la sauvegarde Android, votre téléphone en conserve également une copie dans votre propre compte Google ; nous ne la recevons jamais.
 - Le jeu n'affiche aucune publicité et ne contient aucun logiciel publicitaire ni outil d'analyse.
-- Ce site web n'utilise ni cookies, ni outils d'analyse d'audience, ni publicités.
+- Ce site web n'affiche aucune publicité. Il n'utilise Google Analytics et ses cookies que si vous êtes d'accord.
 
 ## Informations enregistrées sur votre appareil
 
@@ -41,7 +41,11 @@ Le jeu n'affiche actuellement aucune publicité et ne contient aucun logiciel pu
 
 ## Ce site web
 
-Le site web de XByte n'affiche aucune publicité et n'utilise ni cookies ni outils d'analyse d'audience. Si vous choisissez une langue ou un thème clair ou sombre, ce choix est enregistré dans le stockage local de votre navigateur afin que le site puisse le mémoriser ; il ne nous est pas transmis. Le site est hébergé sur GitHub Pages, et GitHub peut enregistrer des données techniques, telles que votre adresse IP, dans les journaux de ses serveurs, conformément à la [Déclaration de confidentialité de GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Si vous nous envoyez un e-mail, nous utilisons votre adresse et votre message uniquement pour vous répondre.
+Le site web de XByte n'affiche aucune publicité. Si vous choisissez une langue ou un thème clair ou sombre, ce choix est enregistré dans le stockage local de votre navigateur afin que le site puisse le mémoriser ; il ne nous est pas transmis. Le site est hébergé sur GitHub Pages, et GitHub peut enregistrer des données techniques, telles que votre adresse IP, dans les journaux de ses serveurs, conformément à la [Déclaration de confidentialité de GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Si vous nous envoyez un e-mail, nous utilisons votre adresse et votre message uniquement pour vous répondre.
+
+**Google Analytics (uniquement si vous êtes d'accord) :** le site demande s'il peut compter votre visite avec Google Analytics. Rien n'est chargé depuis Google tant que vous ne choisissez pas « Accepter ». Si vous le faites, Google dépose des cookies (leurs noms commencent par « _ga ») qui reconnaissent votre navigateur pendant 2 ans au maximum. Google reçoit les pages que vous ouvrez, jusqu'où vous les faites défiler et les liens sur lesquels vous cliquez, la page d'où vous venez, votre navigateur, votre type d'appareil et votre langue, ainsi que votre position approximative, déduite de votre adresse IP. Selon Google, Analytics ne conserve pas l'adresse IP elle-même. Nous utilisons ces données uniquement pour savoir combien de personnes visitent le site et quelles pages sont utiles, jamais pour la publicité. Google traite les données pour notre compte, éventuellement dans d'autres pays que le vôtre, y compris aux États-Unis, et conserve les données relatives aux visites individuelles pendant 14 mois au maximum. En savoir plus : [Comment Google utilise les informations provenant des sites qui utilisent ses services](https://policies.google.com/technologies/partner-sites).
+
+**Votre choix :** il est enregistré dans le stockage local de votre navigateur. Vous pouvez le modifier à tout moment avec « Paramètres des cookies » en bas de chaque page. Choisir « Refuser » arrête Google Analytics et supprime ses cookies de votre navigateur.
 
 ## Enfants
 

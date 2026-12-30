@@ -1,6 +1,6 @@
 # Kebijakan Privasi
 
-*Diterbitkan oleh XByte · Berlaku sejak 30 Desember 2026*
+*Diterbitkan oleh XByte · Berlaku sejak 31 Desember 2026*
 
 Kebijakan ini menjelaskan informasi apa saja yang ditangani saat Anda memainkan salah satu game XByte untuk Android ("game") atau mengunjungi situs web XByte (xbyte-in.github.io), serta pilihan yang Anda miliki. Bagian umum berlaku untuk semua game. Hal yang khusus untuk satu game tercantum di bagiannya sendiri di bawah "Informasi tentang setiap game"; jika ada perbedaan, bagian game tersebut yang berlaku.
 
@@ -9,7 +9,7 @@ Kebijakan ini menjelaskan informasi apa saja yang ditangani saat Anda memainkan 
 - Game ini tidak memiliki akun dan kami tidak mengumpulkan nama, alamat email, kontak, foto, atau lokasi akurat Anda.
 - Kemajuan dan pengaturan Anda disimpan di perangkat Anda. Jika Anda menggunakan pencadangan Android, ponsel Anda juga menyimpan salinannya di Akun Google Anda sendiri; kami tidak pernah menerimanya.
 - Game ini tidak menampilkan iklan dan tidak berisi perangkat lunak iklan atau analitik.
-- Situs web ini tidak menggunakan cookie, analitik, maupun iklan.
+- Situs web ini tidak menampilkan iklan. Situs ini menggunakan Google Analytics dan cookie-nya hanya jika Anda setuju.
 
 ## Informasi yang disimpan di perangkat Anda
 
@@ -41,7 +41,11 @@ Saat ini game tidak menampilkan iklan dan tidak berisi perangkat lunak iklan, se
 
 ## Situs web ini
 
-Situs web XByte tidak menampilkan iklan dan tidak menggunakan cookie maupun analitik. Jika Anda memilih bahasa atau tema terang atau gelap, pilihan itu disimpan di penyimpanan lokal browser Anda agar situs dapat mengingatnya; pilihan itu tidak dikirim kepada kami. Situs ini dihosting di GitHub Pages, dan GitHub dapat mencatat data teknis seperti alamat IP Anda dalam log servernya, berdasarkan [Pernyataan Privasi GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Jika Anda mengirim email kepada kami, kami menggunakan alamat dan pesan Anda hanya untuk membalas Anda.
+Situs web XByte tidak menampilkan iklan. Jika Anda memilih bahasa atau tema terang atau gelap, pilihan itu disimpan di penyimpanan lokal browser Anda agar situs dapat mengingatnya; pilihan itu tidak dikirim kepada kami. Situs ini dihosting di GitHub Pages, dan GitHub dapat mencatat data teknis seperti alamat IP Anda dalam log servernya, berdasarkan [Pernyataan Privasi GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Jika Anda mengirim email kepada kami, kami menggunakan alamat dan pesan Anda hanya untuk membalas Anda.
+
+**Google Analytics (hanya jika Anda setuju):** situs ini menanyakan apakah boleh menghitung kunjungan Anda dengan Google Analytics. Tidak ada yang dimuat dari Google kecuali Anda memilih "Terima". Jika Anda memilihnya, Google memasang cookie (namanya diawali dengan "_ga") yang mengenali browser Anda hingga 2 tahun. Google menerima halaman yang Anda buka, seberapa jauh Anda menggulir dan tautan mana yang Anda klik, halaman asal Anda, browser, jenis perangkat, dan bahasa Anda, serta perkiraan lokasi Anda, yang diperoleh dari alamat IP Anda. Menurut Google, Analytics tidak menyimpan alamat IP itu sendiri. Kami menggunakannya hanya untuk melihat berapa banyak orang yang berkunjung dan halaman mana yang berguna, tidak pernah untuk iklan. Google memproses data tersebut untuk kami, mungkin di negara selain negara Anda, termasuk Amerika Serikat, dan menyimpan data tentang setiap kunjungan hingga 14 bulan. Selengkapnya: [Cara Google menggunakan informasi dari situs yang menggunakan layanannya](https://policies.google.com/technologies/partner-sites).
+
+**Pilihan Anda:** disimpan di penyimpanan lokal browser Anda. Anda dapat mengubahnya kapan saja melalui "Pengaturan cookie" di bagian bawah setiap halaman. Memilih "Tolak" akan menghentikan Google Analytics dan menghapus cookie-nya dari browser Anda.
 
 ## Anak-anak
 

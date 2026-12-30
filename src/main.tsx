@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
+import { startAnalytics } from './analytics'
 import { App } from './App'
 import { hasDocument, loadDocument } from './content/documents'
 import { detectLocale, I18nProvider } from './i18n/I18nProvider'
@@ -22,6 +23,8 @@ if (!addressLocale && route !== 'notFound') {
 // Everything the first paint needs is loaded before it, so the page never flashes in English or half-empty.
 const messages = await loadMessages(locale)
 const initialDocument = hasDocument(route) ? await loadDocument(route, locale) : undefined
+
+startAnalytics()
 
 const app = (
   <StrictMode>

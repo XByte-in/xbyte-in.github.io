@@ -76,7 +76,7 @@
   "services.l10n.title": "현지화",
   "services.l10n.text": "오른쪽에서 왼쪽으로 쓰는 언어의 레이아웃을 포함해 18개 언어로 제품을 제공하여, 누구나 자신의 언어로 사용할 수 있습니다.",
   "services.privacy.title": "개인정보 보호 중심 설계",
-  "services.privacy.text": "계정이 없고 자체 추적도 하지 않습니다. 가능한 한 데이터는 사용자의 기기에만 남습니다.",
+  "services.privacy.text": "계정이 없으며, 이 웹사이트의 방문 집계는 동의한 경우에만 합니다. 가능한 한 데이터는 사용자의 기기에만 남습니다.",
 
   "approach.title": "우리의 원칙",
   "approach.subtitle": "우리가 내놓는 모든 것에 담긴 세 가지 원칙.",
@@ -102,6 +102,11 @@
   "footer.terms": "이용약관",
   "footer.rights": "© {year} XByte. All rights reserved.",
   "footer.trademark": "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+
+  "consent.settings": "쿠키 설정",
+  "consent.text": "Google 애널리틱스로 방문을 집계해도 될까요? 쿠키를 사용하며 어떤 페이지가 유용한지 알려 줍니다. 동의하지 않으면 Google에서 아무것도 불러오지 않습니다.",
+  "consent.accept": "동의",
+  "consent.decline": "거부",
 
   "legal.back": "홈으로 돌아가기",
   "legal.translationNote": "이 번역본은 편의를 위해 제공됩니다. 영어 버전과 차이가 있는 경우 영어 버전이 적용됩니다.",

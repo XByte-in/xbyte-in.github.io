@@ -76,7 +76,7 @@
   "services.l10n.title": "Bản địa hóa",
   "services.l10n.text": "Sản phẩm có 18 ngôn ngữ, gồm cả bố cục từ phải sang trái, để ai cũng dùng được bằng ngôn ngữ của mình.",
   "services.privacy.title": "Quyền riêng tư ngay từ thiết kế",
-  "services.privacy.text": "Không tài khoản và chúng tôi không tự theo dõi gì. Bất cứ khi nào có thể, dữ liệu của bạn ở lại trên thiết bị của bạn.",
+  "services.privacy.text": "Không tài khoản, và chỉ thống kê lượt truy cập trang web này nếu bạn đồng ý. Bất cứ khi nào có thể, dữ liệu của bạn ở lại trên thiết bị của bạn.",
 
   "approach.title": "Cách làm của chúng tôi",
   "approach.subtitle": "Ba nguyên tắc đằng sau mọi sản phẩm chúng tôi phát hành.",
@@ -102,6 +102,11 @@
   "footer.terms": "Điều khoản sử dụng",
   "footer.rights": "© {year} XByte. Bảo lưu mọi quyền.",
   "footer.trademark": "Google Play và biểu trưng Google Play là nhãn hiệu của Google LLC.",
+
+  "consent.settings": "Cài đặt cookie",
+  "consent.text": "Chúng tôi có thể tính lượt truy cập của bạn bằng Google Analytics không? Dịch vụ này dùng cookie và cho chúng tôi biết trang nào hữu ích. Không có gì được tải từ Google nếu bạn không chấp nhận.",
+  "consent.accept": "Chấp nhận",
+  "consent.decline": "Từ chối",
 
   "legal.back": "Về trang chủ",
   "legal.translationNote": "Bản dịch này được cung cấp để bạn tiện theo dõi. Nếu có khác biệt so với bản tiếng Anh thì bản tiếng Anh được áp dụng.",

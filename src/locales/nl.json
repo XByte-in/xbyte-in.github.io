@@ -76,7 +76,7 @@
   "services.l10n.title": "Lokalisatie",
   "services.l10n.text": "Producten in 18 talen, inclusief lay-outs van rechts naar links, zodat iedereen ze in de eigen taal kan gebruiken.",
   "services.privacy.title": "Privacy vanaf het ontwerp",
-  "services.privacy.text": "Geen accounts en geen eigen tracking. Waar mogelijk blijven je gegevens op je apparaat.",
+  "services.privacy.text": "Geen accounts, en bezoekcijfers op deze website alleen als je akkoord gaat. Waar mogelijk blijven je gegevens op je apparaat.",
 
   "approach.title": "Onze aanpak",
   "approach.subtitle": "Drie principes achter alles wat we uitbrengen.",
@@ -102,6 +102,11 @@
   "footer.terms": "Gebruiksvoorwaarden",
   "footer.rights": "© {year} XByte. Alle rechten voorbehouden.",
   "footer.trademark": "Google Play en het Google Play-logo zijn handelsmerken van Google LLC.",
+
+  "consent.settings": "Cookie-instellingen",
+  "consent.text": "Mogen we je bezoek tellen met Google Analytics? Het gebruikt cookies en laat ons zien welke pagina's nuttig zijn. Er wordt niets van Google geladen tenzij je accepteert.",
+  "consent.accept": "Accepteren",
+  "consent.decline": "Weigeren",
 
   "legal.back": "Terug naar de startpagina",
   "legal.translationNote": "Deze vertaling is bedoeld voor uw gemak. Als ze afwijkt van de Engelse versie, geldt de Engelse versie.",

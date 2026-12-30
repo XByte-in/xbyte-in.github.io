@@ -76,7 +76,7 @@
   "services.l10n.title": "本地化",
   "services.l10n.text": "产品支持 18 种语言，包括从右到左的版式，让每个人都能用自己的语言使用。",
   "services.privacy.title": "隐私融入设计",
-  "services.privacy.text": "没有账号，我们自己也不做任何跟踪。只要可能，你的数据都留在你的设备上。",
+  "services.privacy.text": "没有账号；只有在你同意后，本网站才会统计访问情况。只要可能，你的数据都留在你的设备上。",
 
   "approach.title": "我们的理念",
   "approach.subtitle": "我们每一款产品背后的三条原则。",
@@ -102,6 +102,11 @@
   "footer.terms": "使用条款",
   "footer.rights": "© {year} XByte。保留所有权利。",
   "footer.trademark": "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+
+  "consent.settings": "Cookie 设置",
+  "consent.text": "可以用 Google Analytics 统计你的访问吗？它使用 Cookie，让我们了解哪些页面有用。除非你接受，否则不会从 Google 加载任何内容。",
+  "consent.accept": "接受",
+  "consent.decline": "拒绝",
 
   "legal.back": "返回首页",
   "legal.translationNote": "本译文仅为方便阅读而提供。如与英文版不一致，以英文版为准。",

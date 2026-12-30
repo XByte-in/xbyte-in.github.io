@@ -76,7 +76,7 @@
   "services.l10n.title": "Yerelleştirme",
   "services.l10n.text": "Sağdan sola düzenler dahil 18 dilde sunulan ürünler; böylece herkes onları kendi dilinde kullanabilir.",
   "services.privacy.title": "Tasarımdan itibaren gizlilik",
-  "services.privacy.text": "Hesap yok, bize ait bir izleme yok. Mümkün olan her durumda verileriniz cihazınızda kalır.",
+  "services.privacy.text": "Hesap yok; bu web sitesinde ziyaretler yalnızca onay verirseniz sayılır. Mümkün olan her durumda verileriniz cihazınızda kalır.",
 
   "approach.title": "Yaklaşımımız",
   "approach.subtitle": "Yayınladığımız her şeyin ardındaki üç ilke.",
@@ -102,6 +102,11 @@
   "footer.terms": "Kullanım koşulları",
   "footer.rights": "© {year} XByte. Tüm hakları saklıdır.",
   "footer.trademark": "Google Play ve Google Play logosu, Google LLC'nin ticari markalarıdır.",
+
+  "consent.settings": "Çerez ayarları",
+  "consent.text": "Ziyaretinizi Google Analytics ile sayabilir miyiz? Çerez kullanır ve hangi sayfaların yararlı olduğunu bize gösterir. Kabul etmediğiniz sürece Google'dan hiçbir şey yüklenmez.",
+  "consent.accept": "Kabul et",
+  "consent.decline": "Reddet",
 
   "legal.back": "Ana sayfaya dön",
   "legal.translationNote": "Bu çeviri size kolaylık sağlamak için sunulmuştur. İngilizce sürümden farklıysa İngilizce sürüm geçerlidir.",

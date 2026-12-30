@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-*Publicada pela XByte · Em vigor a partir de 30 de dezembro de 2026*
+*Publicada pela XByte · Em vigor a partir de 31 de dezembro de 2026*
 
 Esta política explica quais informações são tratadas quando você joga um dos jogos da XByte para Android (o "jogo") ou visita o site da XByte (xbyte-in.github.io), e quais são as suas opções. As seções gerais valem para todos os jogos. O que é próprio de um jogo está na seção dele, em "Informações sobre cada jogo"; se houver diferença, vale a seção do jogo.
 
@@ -9,7 +9,7 @@ Esta política explica quais informações são tratadas quando você joga um do
 - O jogo não tem contas e não coletamos seu nome, endereço de e-mail, contatos, fotos nem localização precisa.
 - Seu progresso e suas configurações ficam armazenados no seu aparelho. Se você usa o backup do Android, seu celular também mantém uma cópia na sua própria Conta do Google; nós nunca a recebemos.
 - O jogo não exibe anúncios e não contém software de publicidade nem de análise.
-- Este site não usa cookies, ferramentas de análise nem anúncios.
+- Este site não exibe anúncios. Ele usa o Google Analytics e os cookies dele somente se você concordar.
 
 ## Informações armazenadas no seu aparelho
 
@@ -41,7 +41,11 @@ Atualmente, o jogo não exibe anúncios e não contém software de publicidade; 
 
 ## Este site
 
-O site da XByte não exibe anúncios e não usa cookies nem ferramentas de análise. Se você escolher um idioma ou um tema claro ou escuro, essa escolha é salva no armazenamento local do seu navegador para que o site possa lembrá-la; ela não é enviada para nós. O site é hospedado no GitHub Pages, e o GitHub pode registrar dados técnicos, como seu endereço IP, nos registros dos servidores dele, de acordo com a [Declaração de Privacidade do GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Se você nos enviar um e-mail, usaremos seu endereço e sua mensagem somente para responder a você.
+O site da XByte não exibe anúncios. Se você escolher um idioma ou um tema claro ou escuro, essa escolha é salva no armazenamento local do seu navegador para que o site possa lembrá-la; ela não é enviada para nós. O site é hospedado no GitHub Pages, e o GitHub pode registrar dados técnicos, como seu endereço IP, nos registros dos servidores dele, de acordo com a [Declaração de Privacidade do GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Se você nos enviar um e-mail, usaremos seu endereço e sua mensagem somente para responder a você.
+
+**Google Analytics (somente se você concordar):** o site pergunta se pode contar sua visita com o Google Analytics. Nada é carregado do Google a menos que você escolha "Aceitar". Se escolher, o Google define cookies (com nomes que começam com "_ga") que reconhecem seu navegador por até 2 anos. O Google recebe as páginas que você abre, até onde você rola a página e em quais links clica, a página de onde você veio, seu navegador, tipo de aparelho e idioma, e sua localização aproximada, deduzida do seu endereço IP. Segundo o Google, o Analytics não armazena o endereço IP em si. Usamos isso apenas para saber quantas pessoas visitam o site e quais páginas são úteis, nunca para publicidade. O Google processa os dados em nosso nome, possivelmente em países diferentes do seu, incluindo os Estados Unidos, e guarda os dados sobre visitas individuais por até 14 meses. Saiba mais: [Como o Google usa informações de sites que utilizam os serviços dele](https://policies.google.com/technologies/partner-sites).
+
+**Sua escolha:** ela é salva no armazenamento local do seu navegador. Você pode mudá-la a qualquer momento em "Configurações de cookies", no fim de cada página. Escolher "Recusar" interrompe o Google Analytics e exclui os cookies dele do seu navegador.
 
 ## Crianças
 

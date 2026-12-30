@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-*Veröffentlicht von XByte · Gültig ab 30. Dezember 2026*
+*Veröffentlicht von XByte · Gültig ab 31. Dezember 2026*
 
 Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie eines der Android-Spiele von XByte (das „Spiel“) spielen oder die XByte-Website (xbyte-in.github.io) besuchen, und welche Wahlmöglichkeiten Sie haben. Die allgemeinen Abschnitte gelten für jedes Spiel. Was nur ein bestimmtes Spiel betrifft, steht in dessen eigenem Abschnitt unter „Informationen zu den einzelnen Spielen“; bei Abweichungen gilt der Abschnitt des Spiels.
 
@@ -9,7 +9,7 @@ Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie e
 - Das Spiel hat keine Konten, und wir erfassen weder Ihren Namen noch Ihre E-Mail-Adresse, Ihre Kontakte, Ihre Fotos oder Ihren genauen Standort.
 - Ihr Fortschritt und Ihre Einstellungen werden auf Ihrem Gerät gespeichert. Wenn Sie die Android-Sicherung verwenden, bewahrt Ihr Handy zusätzlich eine Kopie in Ihrem eigenen Google-Konto auf; wir erhalten sie nie.
 - Das Spiel zeigt keine Werbung und enthält keine Werbe- oder Analysesoftware.
-- Diese Website verwendet keine Cookies, keine Analysedienste und keine Werbung.
+- Diese Website zeigt keine Werbung. Google Analytics und dessen Cookies verwendet sie nur, wenn Sie zustimmen.
 
 ## Auf Ihrem Gerät gespeicherte Informationen
 
@@ -41,7 +41,11 @@ Das Spiel zeigt derzeit keine Werbung und enthält keine Werbesoftware; es werde
 
 ## Diese Website
 
-Die XByte-Website zeigt keine Werbung und verwendet weder Cookies noch Analysedienste. Wenn Sie eine Sprache oder ein helles oder dunkles Design auswählen, wird diese Auswahl im lokalen Speicher Ihres Browsers gespeichert, damit die Website sie sich merken kann; sie wird nicht an uns gesendet. Die Website wird auf GitHub Pages gehostet, und GitHub kann technische Daten wie Ihre IP-Adresse in seinen Serverprotokollen aufzeichnen, gemäß der [Datenschutzerklärung von GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Wenn Sie uns eine E-Mail senden, verwenden wir Ihre Adresse und Ihre Nachricht nur, um Ihnen zu antworten.
+Die XByte-Website zeigt keine Werbung. Wenn Sie eine Sprache oder ein helles oder dunkles Design auswählen, wird diese Auswahl im lokalen Speicher Ihres Browsers gespeichert, damit die Website sie sich merken kann; sie wird nicht an uns gesendet. Die Website wird auf GitHub Pages gehostet, und GitHub kann technische Daten wie Ihre IP-Adresse in seinen Serverprotokollen aufzeichnen, gemäß der [Datenschutzerklärung von GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Wenn Sie uns eine E-Mail senden, verwenden wir Ihre Adresse und Ihre Nachricht nur, um Ihnen zu antworten.
+
+**Google Analytics (nur mit Ihrer Zustimmung):** Die Website fragt, ob sie Ihren Besuch mit Google Analytics zählen darf. Es wird nichts von Google geladen, solange Sie nicht „Akzeptieren“ wählen. Wenn Sie zustimmen, setzt Google Cookies (ihre Namen beginnen mit „_ga“), die Ihren Browser bis zu 2 Jahre lang wiedererkennen. Google erhält die von Ihnen geöffneten Seiten, wie weit Sie scrollen und welche Links Sie anklicken, die Seite, von der Sie kommen, Ihren Browser, Gerätetyp und Ihre Sprache sowie Ihren ungefähren Standort, den Google aus Ihrer IP-Adresse ableitet. Nach Angaben von Google speichert Analytics die IP-Adresse selbst nicht. Wir verwenden dies nur, um zu sehen, wie viele Menschen die Website besuchen und welche Seiten nützlich sind, niemals für Werbung. Google verarbeitet die Daten in unserem Auftrag, möglicherweise in anderen Ländern als Ihrem eigenen, einschließlich der USA, und bewahrt die Daten zu einzelnen Besuchen bis zu 14 Monate auf. Mehr dazu: [Wie Google Informationen von Websites verwendet, die Google-Dienste nutzen](https://policies.google.com/technologies/partner-sites).
+
+**Ihre Wahl:** Sie wird im lokalen Speicher Ihres Browsers gespeichert. Sie können sie jederzeit über „Cookie-Einstellungen“ am Ende jeder Seite ändern. Mit „Ablehnen“ wird Google Analytics beendet, und seine Cookies werden aus Ihrem Browser gelöscht.
 
 ## Kinder
 

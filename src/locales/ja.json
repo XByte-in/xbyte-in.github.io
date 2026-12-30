@@ -76,7 +76,7 @@
   "services.l10n.title": "ローカライズ",
   "services.l10n.text": "右から左に書く言語のレイアウトを含め、18言語で製品を提供。誰もが自分の言語で使えます。",
   "services.privacy.title": "プライバシー・バイ・デザイン",
-  "services.privacy.text": "アカウントは不要で、当社独自のトラッキングも行いません。データは可能な限りお使いの端末内にとどまります。",
+  "services.privacy.text": "アカウントは不要で、このウェブサイトの訪問の集計は同意いただいた場合のみ行います。データは可能な限りお使いの端末内にとどまります。",
 
   "approach.title": "私たちの考え方",
   "approach.subtitle": "私たちが届けるすべてのものを支える3つの原則。",
@@ -102,6 +102,11 @@
   "footer.terms": "利用規約",
   "footer.rights": "© {year} XByte. All rights reserved.",
   "footer.trademark": "Google Play および Google Play ロゴは Google LLC の商標です。",
+
+  "consent.settings": "Cookie の設定",
+  "consent.text": "Google アナリティクスで訪問を集計してもよろしいですか？Cookie を使用し、どのページが役立っているかを把握します。同意しない限り、Google からは何も読み込まれません。",
+  "consent.accept": "同意する",
+  "consent.decline": "拒否する",
 
   "legal.back": "ホームに戻る",
   "legal.translationNote": "この翻訳は参考のために提供しています。英語版と内容が異なる場合は、英語版が適用されます。",

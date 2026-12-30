@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import { ConsentBanner } from './components/ConsentBanner'
 import { Footer } from './components/Footer'
 import { GamePage } from './components/GamePage'
 import { Header } from './components/Header'
@@ -51,6 +52,7 @@ export function App({ initialDocument }: { initialDocument?: PageDocument }) {
         )}
       </main>
       <Footer />
+      <ConsentBanner />
     </>
   )
 }

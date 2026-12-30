@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { analyticsCookies, isLiveSite, readConsent } from './analytics'
 import { SECTIONS } from './components/Header'
-import { contact, showContact } from './config'
+import { analyticsId, contact, showContact } from './config'
 import { games, HERO_CARDS, heroScreens, screenshotUrls } from './data/games'
 import { describe, expect, it } from 'vitest'
 import { isPhone, mailtoLink, webComposeLink } from './email'
@@ -167,6 +168,35 @@ describe('choosing a theme', () => {
     expect(choiceToSave('light', true)).toBe('light')
     expect(choiceToSave('dark', true)).toBeNull()
     expect(choiceToSave('light', false)).toBeNull()
+  })
+})
+
+describe('visitor numbers', () => {
+  it('count only a visitor who said yes: anything else saved means the question is asked', () => {
+    expect(readConsent('granted')).toBe('granted')
+    expect(readConsent('denied')).toBe('denied')
+    for (const other of [null, '', 'true']) expect(readConsent(other)).toBeNull()
+  })
+
+  it('count the published site only', () => {
+    expect(isLiveSite('https://xbyte-in.github.io')).toBe(true)
+    for (const other of ['http://localhost:5173', 'http://xbyte-in.github.io', 'https://example.com']) expect(isLiveSite(other)).toBe(false)
+  })
+
+  it('find Google’s cookies, and no others, to delete', () => {
+    expect(analyticsCookies('a=1; _ga=GA1.1.2.3; _ga_2WW3HNX0BR=GS2.1; _gab=2')).toEqual(['_ga', '_ga_2WW3HNX0BR'])
+    expect(analyticsCookies('')).toEqual([])
+  })
+
+  it('load Google’s tag from the code that waits for consent, never from the page itself', () => {
+    expect(analyticsId).toMatch(/^G-[A-Z0-9]+$/)
+    expect(read('../index.html')).not.toMatch(/googletagmanager|gtag|GTM-/)
+  })
+
+  it.each(LOCALES.map((l) => l.code))('%s privacy policy explains them, with the buttons’ own names', (code) => {
+    const policy = read(`./content/legal/${code}/privacy.md`)
+    expect(policy).toContain('**Google ')
+    for (const key of ['consent.accept', 'consent.decline', 'consent.settings']) expect(policy, key).toContain(messages(code)[key])
   })
 })
 

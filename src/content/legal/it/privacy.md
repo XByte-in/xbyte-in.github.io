@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-*Pubblicata da XByte · In vigore dal 30 dicembre 2026*
+*Pubblicata da XByte · In vigore dal 31 dicembre 2026*
 
 La presente informativa spiega quali informazioni vengono trattate quando l'utente gioca a uno dei giochi di XByte per Android (il "gioco") o visita il sito web di XByte (xbyte-in.github.io), e quali scelte ha a disposizione. Le sezioni generali valgono per tutti i giochi. Ciò che riguarda un solo gioco si trova nella sua sezione, sotto "Informazioni sui singoli giochi"; in caso di differenze, vale la sezione del gioco.
 
@@ -9,7 +9,7 @@ La presente informativa spiega quali informazioni vengono trattate quando l'uten
 - Il gioco non prevede account e non raccogliamo nome, indirizzo email, contatti, foto o posizione esatta dell'utente.
 - I progressi e le impostazioni dell'utente sono memorizzati sul suo dispositivo. Se l'utente usa il backup di Android, il suo telefono ne conserva anche una copia nel suo Account Google; noi non la riceviamo mai.
 - Il gioco non mostra annunci e non contiene software pubblicitari o di analisi.
-- Questo sito web non utilizza cookie, strumenti di analisi né annunci.
+- Questo sito web non mostra annunci. Utilizza Google Analytics e i suoi cookie solo se l'utente è d'accordo.
 
 ## Informazioni memorizzate sul dispositivo dell'utente
 
@@ -41,7 +41,11 @@ Attualmente il gioco non mostra annunci e non contiene software pubblicitari, qu
 
 ## Questo sito web
 
-Il sito web di XByte non mostra annunci e non utilizza cookie né strumenti di analisi. Se l'utente sceglie una lingua o un tema chiaro o scuro, tale scelta viene salvata nell'archiviazione locale del browser affinché il sito possa ricordarla; non ci viene inviata. Il sito è ospitato su GitHub Pages e GitHub può registrare dati tecnici, come l'indirizzo IP dell'utente, nei log dei propri server, in base all'[Informativa sulla privacy di GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Se l'utente ci invia un'email, utilizziamo il suo indirizzo e il suo messaggio solo per rispondergli.
+Il sito web di XByte non mostra annunci. Se l'utente sceglie una lingua o un tema chiaro o scuro, tale scelta viene salvata nell'archiviazione locale del browser affinché il sito possa ricordarla; non ci viene inviata. Il sito è ospitato su GitHub Pages e GitHub può registrare dati tecnici, come l'indirizzo IP dell'utente, nei log dei propri server, in base all'[Informativa sulla privacy di GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Se l'utente ci invia un'email, utilizziamo il suo indirizzo e il suo messaggio solo per rispondergli.
+
+**Google Analytics (solo con il consenso dell'utente):** il sito chiede se può contare la visita con Google Analytics. Nulla viene caricato da Google a meno che l'utente non scelga "Accetta". In tal caso Google imposta dei cookie (i cui nomi iniziano con "_ga") che riconoscono il browser per un massimo di 2 anni. Google riceve le pagine aperte, quanto si scorre la pagina e quali link vengono selezionati, la pagina di provenienza, il browser, il tipo di dispositivo e la lingua, e la posizione approssimativa, ricavata dall'indirizzo IP. Secondo Google, Analytics non memorizza l'indirizzo IP stesso. Utilizziamo questi dati solo per sapere quante persone visitano il sito e quali pagine sono utili, mai per la pubblicità. Google tratta i dati per nostro conto, eventualmente in paesi diversi da quello dell'utente, compresi gli Stati Uniti, e conserva i dati sulle singole visite per un massimo di 14 mesi. Per saperne di più: [Come Google utilizza le informazioni provenienti dai siti che usano i suoi servizi](https://policies.google.com/technologies/partner-sites).
+
+**La scelta dell'utente:** viene salvata nell'archiviazione locale del browser. È possibile modificarla in qualsiasi momento con "Impostazioni dei cookie" in fondo a ogni pagina. Scegliendo "Rifiuta", Google Analytics viene interrotto e i suoi cookie vengono eliminati dal browser.
 
 ## Minori
 

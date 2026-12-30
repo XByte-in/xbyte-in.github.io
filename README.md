@@ -3,8 +3,8 @@
 The company site at <https://xbyte-in.github.io/>: who XByte is, every published game, contact details, the
 privacy policy (`/privacy/`) and the terms of use (`/terms/`).
 
-React + Vite + TypeScript with no other runtime libraries. No cookies, no analytics, no ads, and no request to
-any other company's server. Hosted on GitHub Pages; every push to `main` is published automatically.
+React + Vite + TypeScript with no other runtime libraries. No ads. Google Analytics counts visitors who agree
+to it; for everyone else there are no cookies and no request to any other company's server. Hosted on GitHub Pages; every push to `main` is published automatically.
 
 AI agents working here: read [AGENTS.md](AGENTS.md) first. It has the checklist every change must pass.
 
@@ -25,6 +25,7 @@ Things only the owner can do, or that need the owner's decision. Most important 
 | 5 | Check the tab icon and the "Send an email" button on your own computer | Neither can be tested without a visible browser | Tab icon: correct in light and dark browser theme. Button: opens your email app, or Gmail compose if no app opens |
 | 6 | Have the translations proofread, the legal pages first | All 17 translations were written without a native-speaker review | Page text: `src/locales/`. Legal pages: `src/content/legal/` |
 | 7 | Only when ads return to the game: have the privacy policy and the terms of use updated first, then check the consent message and the app-ads.txt status in AdMob | Ads were removed from Block Unblock on 29 December 2026, and both legal pages now say there are none. The site keeps serving `app-ads.txt` for later | AdMob → Privacy & messaging (message published), and Apps → app-ads.txt (status "Authorized") |
+| 8 | In Google Analytics, check two settings, and after publishing check that visits arrive | The privacy policy says that data about individual visits is kept for up to 14 months and is not used for advertising | <https://analytics.google.com> → Admin → Data collection and modification. Data retention: 2 or 14 months. Data collection: Google signals off. Then open the live site, choose "Accept", and look at Reports → Realtime |
 
 ## Good to have
 
@@ -42,8 +43,6 @@ Not needed, but each would improve the site. Ask the agent for any of them.
 - **Newer versions of the GitHub Actions used for publishing.** The workflow runs with a warning that
   `actions/checkout@v4`, `actions/setup-node@v4` and the upload step were written for Node.js 20. It works today.
 - **A speed and accessibility report** (Lighthouse) on the live site, and fixes for what it finds.
-- **Visitor numbers.** There are none by design. A privacy-friendly counter would need the privacy policy
-  updated in all 18 languages first, and possibly a consent banner.
 
 ## Go-live steps
 
@@ -172,6 +171,19 @@ tab bars, a light X for dark ones. The header shows the whole badge.
 - A new page address needs an entry in `ROUTES` and `parsePath` in `src/paths.ts`; the build then writes it in
   every language. `404.html` covers any other address and is kept out of search results.
 
+### Visitor numbers (Google Analytics)
+
+`src/analytics.ts`, with the Measurement ID in `src/config.ts`. A first visit shows a question at the bottom of the
+window (`src/components/ConsentBanner.tsx`). Nothing is requested from Google before "Accept". The answer is kept in the
+browser's local storage; "Cookie settings" in the footer asks again, and "Decline" then stops the count and deletes
+Google's cookies. Advertising features are switched off in the code. The cookies last up to 2 years, Google's default
+and what the privacy policy says; Google's tag ignored a shorter `cookie_expires` set in the code (tried 30 December 2026).
+
+- Only `https://xbyte-in.github.io` is counted. On the local server the question shows, but nothing is sent.
+- Moves between pages are counted by Analytics' own "Enhanced measurement" (Page changes based on browser history
+  events). Keep it on in the property, and do not add page views in the code: each move would count twice.
+- Do not add the Tag Manager container `GTM-PL67N5PV`, which holds the same Measurement ID, for the same reason.
+
 ### Contact details are switched off
 
 The owner had the contact section, its menu links, the email address and the LinkedIn link taken off the site on
@@ -243,4 +255,5 @@ translated pages say so at the top. A change to a policy needs a new effective d
   browser, the Gmail tab may open as well.
 - **Banner tagline** is English in every language.
 - **Light-theme screenshots** have five screens, dark ones six.
-- **No visitor statistics**, by design.
+- **Visitor numbers are lower than the real traffic.** Visitors who decline, do not answer or block Google Analytics
+  are not counted.

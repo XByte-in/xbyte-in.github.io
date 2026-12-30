@@ -76,7 +76,7 @@
   "services.l10n.title": "Pelokalan",
   "services.l10n.text": "Produk yang hadir dalam 18 bahasa, termasuk tata letak kanan-ke-kiri, agar semua orang bisa memakainya dalam bahasanya sendiri.",
   "services.privacy.title": "Privasi sejak rancangan",
-  "services.privacy.text": "Tanpa akun dan tanpa pelacakan dari kami. Sebisa mungkin, datamu tetap berada di perangkatmu.",
+  "services.privacy.text": "Tanpa akun, dan jumlah pengunjung situs web ini hanya dihitung jika kamu setuju. Sebisa mungkin, datamu tetap berada di perangkatmu.",
 
   "approach.title": "Pendekatan kami",
   "approach.subtitle": "Tiga prinsip di balik semua yang kami rilis.",
@@ -102,6 +102,11 @@
   "footer.terms": "Ketentuan penggunaan",
   "footer.rights": "© {year} XByte. Semua hak dilindungi undang-undang.",
   "footer.trademark": "Google Play dan logo Google Play adalah merek dagang Google LLC.",
+
+  "consent.settings": "Pengaturan cookie",
+  "consent.text": "Bolehkah kami menghitung kunjunganmu dengan Google Analytics? Layanan ini menggunakan cookie dan menunjukkan halaman mana yang berguna. Tidak ada yang dimuat dari Google kecuali kamu menerima.",
+  "consent.accept": "Terima",
+  "consent.decline": "Tolak",
 
   "legal.back": "Kembali ke beranda",
   "legal.translationNote": "Terjemahan ini disediakan untuk memudahkan Anda. Jika terdapat perbedaan dengan versi bahasa Inggris, versi bahasa Inggris yang berlaku.",
