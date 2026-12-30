@@ -1,6 +1,6 @@
 # Kebijakan Privasi
 
-*Diterbitkan oleh XByte · Berlaku sejak 31 Desember 2026*
+*Diterbitkan oleh XByte · Berlaku sejak 30 Desember 2026*
 
 Kebijakan ini menjelaskan informasi apa saja yang ditangani saat Anda memainkan salah satu game XByte untuk Android ("game") atau mengunjungi situs web XByte (xbyte-in.github.io), serta pilihan yang Anda miliki. Bagian umum berlaku untuk semua game. Hal yang khusus untuk satu game tercantum di bagiannya sendiri di bawah "Informasi tentang setiap game"; jika ada perbedaan, bagian game tersebut yang berlaku.
 

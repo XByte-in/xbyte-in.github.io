@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-*Veröffentlicht von XByte · Gültig ab 31. Dezember 2026*
+*Veröffentlicht von XByte · Gültig ab 30. Dezember 2026*
 
 Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie eines der Android-Spiele von XByte (das „Spiel“) spielen oder die XByte-Website (xbyte-in.github.io) besuchen, und welche Wahlmöglichkeiten Sie haben. Die allgemeinen Abschnitte gelten für jedes Spiel. Was nur ein bestimmtes Spiel betrifft, steht in dessen eigenem Abschnitt unter „Informationen zu den einzelnen Spielen“; bei Abweichungen gilt der Abschnitt des Spiels.
 

@@ -176,7 +176,8 @@ tab bars, a light X for dark ones. The header shows the whole badge.
 `src/analytics.ts`, with the Measurement ID in `src/config.ts`. A first visit shows a question at the bottom of the
 window (`src/components/ConsentBanner.tsx`). Nothing is requested from Google before "Accept". The answer is kept in the
 browser's local storage; "Cookie settings" in the footer asks again, and "Decline" then stops the count and deletes
-Google's cookies. Advertising features are switched off in the code. The cookies last up to 2 years, Google's default
+Google's cookies; the browser is also told to refuse requests to other servers, so events Google's tag had not sent
+yet are dropped. Advertising features are switched off in the code. The cookies last up to 2 years, Google's default
 and what the privacy policy says; Google's tag ignored a shorter `cookie_expires` set in the code (tried 30 December 2026).
 
 - Only `https://xbyte-in.github.io` is counted. On the local server the question shows, but nothing is sent.

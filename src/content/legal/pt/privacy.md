@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-*Publicada pela XByte · Em vigor a partir de 31 de dezembro de 2026*
+*Publicada pela XByte · Em vigor a partir de 30 de dezembro de 2026*
 
 Esta política explica quais informações são tratadas quando você joga um dos jogos da XByte para Android (o "jogo") ou visita o site da XByte (xbyte-in.github.io), e quais são as suas opções. As seções gerais valem para todos os jogos. O que é próprio de um jogo está na seção dele, em "Informações sobre cada jogo"; se houver diferença, vale a seção do jogo.
 

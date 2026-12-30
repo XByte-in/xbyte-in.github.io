@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*Yayıncı: XByte · Yürürlük tarihi: 31 Aralık 2026*
+*Yayıncı: XByte · Yürürlük tarihi: 30 Aralık 2026*
 
 Bu politika, XByte'ın Android oyunlarından birini ("oyun") oynadığınızda veya XByte web sitesini (xbyte-in.github.io) ziyaret ettiğinizde hangi bilgilerin işlendiğini ve hangi seçeneklere sahip olduğunuzu açıklar. Genel bölümler her oyun için geçerlidir. Yalnızca bir oyunu ilgilendiren bilgiler, "Her oyunla ilgili bilgiler" altında o oyunun kendi bölümündedir; farklılık olduğunda oyunun bölümü geçerlidir.
 

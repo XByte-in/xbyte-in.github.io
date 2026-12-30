@@ -1,6 +1,6 @@
 # Privacybeleid
 
-*Uitgegeven door XByte · Geldig vanaf 31 december 2026*
+*Uitgegeven door XByte · Geldig vanaf 30 december 2026*
 
 Dit beleid legt uit welke informatie wordt verwerkt wanneer u een van de games van XByte voor Android (de "game") speelt of de website van XByte (xbyte-in.github.io) bezoekt, en welke keuzes u hebt. De algemene gedeelten gelden voor elke game. Wat alleen voor één game geldt, staat in het eigen gedeelte van die game onder "Informatie per game"; bij verschillen geldt het gedeelte van de game.
 
