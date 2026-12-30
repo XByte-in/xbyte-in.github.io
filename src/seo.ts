@@ -1,4 +1,4 @@
-import { company } from './config'
+import { company, contact, showContact } from './config'
 import { games, screenshotUrls } from './data/games'
 import { FALLBACK, LOCALES } from './i18n/locales'
 import { parseMarkdown } from './markdown'
@@ -56,8 +56,7 @@ function structuredData(locale: string, t: Translate): object[] {
     name: company.name,
     url: `${company.siteUrl}/`,
     logo: `${company.siteUrl}/images/logo.png`,
-    email: company.email,
-    sameAs: [company.linkedin],
+    ...(showContact ? { email: contact.email, sameAs: [contact.linkedin] } : {}),
   }
   const site = {
     '@type': 'WebSite',

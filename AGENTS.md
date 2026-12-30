@@ -1,7 +1,7 @@
 # XByte website: instructions for AI agents
 
 The company website at <https://xbyte-in.github.io/>, built with React, Vite and TypeScript and hosted on GitHub
-Pages. It presents XByte, lists every published game, gives contact details, and holds the privacy policy and the
+Pages. It presents XByte, lists every published game, and holds the privacy policy and the
 terms of use. [README.md](README.md) explains how each part works, and has the owner's TODO list and the go-live
 steps. Read it before changing anything.
 
@@ -74,7 +74,9 @@ missed once.
 - **This repository is public.** Never commit a password, key, token or private file. The game's repository is
   private because it holds the signing key: copy only pictures and text from it, never anything from `signing/`
   or any `keystore` file.
-- **Personal details.** The contact email and LinkedIn link are public by the owner's choice. The owner
+- **Personal details.** The owner had the contact email and LinkedIn link taken off the site for now
+  (30 December 2026, `showContact` in `src/config.ts`): switch them on only when the owner asks. The email stays
+  in the privacy policy and terms, because Google Play requires it there. The owner
   had the link to the GitHub account taken off the site (29 December 2026): do not put it back. Do not add
   a phone number, a postal address or anything else personal unless the owner gives it for that purpose.
 

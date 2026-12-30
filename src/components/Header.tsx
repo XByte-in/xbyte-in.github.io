@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { company } from '../config'
+import { company, showContact } from '../config'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { CloseIcon, MenuIcon } from './icons'
@@ -10,7 +10,7 @@ export const SECTIONS = [
   { id: 'games', key: 'nav.games' },
   { id: 'services', key: 'nav.services' },
   { id: 'approach', key: 'nav.approach' },
-  { id: 'contact', key: 'nav.contact' },
+  ...(showContact ? [{ id: 'contact', key: 'nav.contact' }] : []),
 ]
 
 export function Header() {

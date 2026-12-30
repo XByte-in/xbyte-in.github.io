@@ -147,7 +147,13 @@ tab bars, a light X for dark ones. The header shows the whole badge.
 - A new page address needs an entry in `ROUTES` and `parsePath` in `src/paths.ts`; the build then writes it in
   every language. `404.html` covers any other address and is kept out of search results.
 
-### The "Send an email" button
+### Contact details are switched off
+
+The owner had the contact section, its menu links, the email address and the LinkedIn link taken off the site on
+30 December 2026, for now. `showContact` in `src/config.ts` brings them all back. The privacy policy and the terms
+keep the email address: Google Play requires a contact in a game's privacy policy.
+
+### The "Send an email" button (part of the contact section)
 
 It is a `mailto:` link, which opens the visitor's own email app. A computer with no email app set up does
 nothing with such a link, and a page cannot find that out in advance. So on a computer the page checks about a

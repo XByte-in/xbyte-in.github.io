@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { company } from '../config'
+import { contact, showContact } from '../config'
 import { mailtoLink, openWebComposeIfNothingOpens } from '../email'
 import { games, screenshotUrls } from '../data/games'
 import { useI18n } from '../i18n/I18nProvider'
@@ -38,7 +38,7 @@ export function Home() {
             <p className="lead">{t('hero.subtitle')}</p>
             <div className="hero-actions">
               <Link className="button primary" href="/#games">{t('hero.ctaGames')}<ArrowIcon width={18} height={18} className="flip" /></Link>
-              <Link className="button ghost" href="/#contact">{t('hero.ctaContact')}</Link>
+              {showContact && <Link className="button ghost" href="/#contact">{t('hero.ctaContact')}</Link>}
             </div>
             <dl className="facts">
               {[1, 2, 3].map((n) => (
@@ -105,40 +105,47 @@ export function Home() {
         </div>
       </section>
 
-      <section id="contact" className="section tinted">
-        <div className="container contact">
-          <div className="contact-copy">
-            <h2>{t('contact.title')}</h2>
-            <p>{t('contact.text')}</p>
-            <a className="button primary" href={mailtoLink(company.email)} onClick={() => openWebComposeIfNothingOpens(company.email)}>
-              <MailIcon width={18} height={18} />{t('contact.emailButton')}
-            </a>
-          </div>
-          <ul className="contact-list">
-            <li>
-              <span className="card-icon blue"><MailIcon /></span>
-              <div>
-                <h3>{t('contact.emailLabel')}</h3>
-                <a href={`mailto:${company.email}`} dir="ltr">{company.email}</a>
-              </div>
-            </li>
-            <li>
-              <span className="card-icon red"><GamepadIcon /></span>
-              <div>
-                <h3>{t('contact.supportTitle')}</h3>
-                <p>{t('contact.supportText')}</p>
-              </div>
-            </li>
-            <li>
-              <span className="card-icon yellow"><LinkedinIcon /></span>
-              <div>
-                <h3>{t('contact.linkedinLabel')}</h3>
-                <a href={company.linkedin} target="_blank" rel="noopener noreferrer" dir="ltr">{company.linkedin.replace('https://www.', '').replace(/\/$/, '')}</a>
-              </div>
-            </li>
-          </ul>
-        </div>
-      </section>
+      {showContact && <Contact />}
     </>
+  )
+}
+
+function Contact() {
+  const { t } = useI18n()
+  return (
+    <section id="contact" className="section tinted">
+      <div className="container contact">
+        <div className="contact-copy">
+          <h2>{t('contact.title')}</h2>
+          <p>{t('contact.text')}</p>
+          <a className="button primary" href={mailtoLink(contact.email)} onClick={() => openWebComposeIfNothingOpens(contact.email)}>
+            <MailIcon width={18} height={18} />{t('contact.emailButton')}
+          </a>
+        </div>
+        <ul className="contact-list">
+          <li>
+            <span className="card-icon blue"><MailIcon /></span>
+            <div>
+              <h3>{t('contact.emailLabel')}</h3>
+              <a href={`mailto:${contact.email}`} dir="ltr">{contact.email}</a>
+            </div>
+          </li>
+          <li>
+            <span className="card-icon red"><GamepadIcon /></span>
+            <div>
+              <h3>{t('contact.supportTitle')}</h3>
+              <p>{t('contact.supportText')}</p>
+            </div>
+          </li>
+          <li>
+            <span className="card-icon yellow"><LinkedinIcon /></span>
+            <div>
+              <h3>{t('contact.linkedinLabel')}</h3>
+              <a href={contact.linkedin} target="_blank" rel="noopener noreferrer" dir="ltr">{contact.linkedin.replace('https://www.', '').replace(/\/$/, '')}</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
   )
 }

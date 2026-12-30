@@ -1,4 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { SECTIONS } from './components/Header'
+import { contact, showContact } from './config'
 import { games, screenshotUrls } from './data/games'
 import { describe, expect, it } from 'vitest'
 import { isPhone, mailtoLink, webComposeLink } from './email'
@@ -118,6 +120,16 @@ describe('choosing a theme', () => {
     expect(choiceToSave('light', true)).toBe('light')
     expect(choiceToSave('dark', true)).toBeNull()
     expect(choiceToSave('light', false)).toBeNull()
+  })
+})
+
+describe('contact details', () => {
+  it('are in the menu only when the owner has them switched on', () => {
+    expect(SECTIONS.some((s) => s.id === 'contact')).toBe(showContact)
+  })
+
+  it.each(LOCALES.map((l) => l.code))('%s legal pages always name a contact address: Google Play requires one', (code) => {
+    for (const page of ['privacy', 'terms']) expect(read(`./content/legal/${code}/${page}.md`)).toContain(`mailto:${contact.email}`)
   })
 })
 
