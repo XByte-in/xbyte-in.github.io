@@ -1,6 +1,8 @@
 /** Company details shown on the site. Change them here; nothing else needs editing. */
 export const company = {
   name: 'XByte',
+  /** A second name for search engines, which may show it when another company is called XByte too. */
+  alternateName: 'XByte Games',
   siteUrl: 'https://xbyte-in.github.io',
 }
 

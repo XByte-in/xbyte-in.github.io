@@ -251,7 +251,8 @@ It then loads its address again and gets the new version (`vite:preloadError` in
 | Page text | `src/locales/<code>.json`: one flat file per language, same keys as `en.json` |
 | Privacy policy, terms of use | `src/content/legal/<code>/privacy.md` and `terms.md` |
 | Guides | `src/data/guides.ts` and `src/content/guides/<code>/<id>.md` |
-| Games, their modes, features and store link | `src/data/games.ts` |
+| Games, their modes, features and store link | `src/data/games.ts`. The line above the games on the home page (`games.subtitle`) names each game, in every language |
+| The second name search engines read ("XByte Games") | `alternateName` in `src/config.ts` |
 | Sections of the home page | `src/components/Home.tsx` |
 | Colours, spacing, layout | `src/styles.css` |
 | Titles, descriptions, link previews, structured data | `src/seo.ts` |

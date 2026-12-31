@@ -354,3 +354,16 @@ describe('llms.txt', () => {
     expect(text).not.toMatch(/\((?:meta|work|footer|bu|br)\./)
   })
 })
+
+describe('who makes the games', () => {
+  it.each(LOCALES.map((l) => l.code))('%s names XByte and every game above the list of games', (code) => {
+    for (const name of ['XByte', ...games.map((game) => game.name)]) expect(messages(code)['games.subtitle']).toContain(name)
+  })
+
+  it('tells search engines both names of the site', () => {
+    const head = headTags(pageMeta('en', 'home', (key) => key), 'en', 'home', (key) => key)
+    const graph = JSON.parse(head.match(/<script type="application\/ld\+json">(.*)<\/script>/)![1])['@graph'] as Record<string, unknown>[]
+    for (const type of ['Organization', 'WebSite'])
+      expect(graph.find((item) => item['@type'] === type)).toMatchObject({ name: 'XByte', alternateName: 'XByte Games' })
+  })
+})
