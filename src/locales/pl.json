@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "szybka runda na czas",
   "shot.brainiac.07_badges": "ekran postępów z poziomami i odznakami",
 
+  "guides.title": "Poradniki o łamigłówkach",
+  "guides.more": "Więcej poradników",
+  "guide.how-to-solve-sliding-block-puzzles.title": "Jak rozwiązywać łamigłówki z przesuwaniem bloków",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "Zacznij od wyjścia: prosta metoda na łamigłówki z przesuwaniem bloków, wskazówki, jak robić mniej ruchów, i co zrobić, gdy utkniesz.",
+  "guide.block-puzzle-tips.title": "Układanka z klocków: jak zdobyć więcej punktów",
+  "guide.block-puzzle-tips.summary": "Więcej punktów w układankach z klocków: zostaw miejsce na duże klocki, unikaj pojedynczych dziur, czyść kilka linii naraz i buduj kombosy.",
+  "guide.offline-puzzle-games.title": "Jak wybrać łamigłówkę offline",
+  "guide.offline-puzzle-games.summary": "Jak sprawdzić, czy łamigłówka naprawdę działa bez Wi-Fi i danych komórkowych, na co zwrócić uwagę i jaki rodzaj będzie dla ciebie.",
+
   "faq.title": "Pytania i odpowiedzi",
   "faq.offline.q": "Czy w {game} można grać bez internetu?",
   "faq.offline.a": "Tak. Cała gra działa offline, więc nie potrzebujesz Wi-Fi ani danych komórkowych.",

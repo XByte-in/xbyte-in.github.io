@@ -6,7 +6,7 @@ import { hasDocument, loadDocument } from './content/documents'
 import { detectLocale, I18nProvider } from './i18n/I18nProvider'
 import { FALLBACK } from './i18n/locales'
 import { loadMessages } from './i18n/messages'
-import { buildPath, parsePath, routeLocales } from './paths'
+import { buildPath, parsePath } from './paths'
 import './styles.css'
 
 // Which language? An address with a language in it ("/fr/…") says so itself. An address without one is the
@@ -15,8 +15,7 @@ import './styles.css'
 const { locale: addressLocale, route } = parsePath(window.location.pathname)
 let locale = addressLocale ?? FALLBACK
 if (!addressLocale && route !== 'notFound') {
-  const wanted = detectLocale()
-  if (routeLocales(route).includes(wanted)) locale = wanted // a guide stays in English for everyone
+  locale = detectLocale()
   if (locale !== FALLBACK || window.location.search)
     window.history.replaceState(null, '', buildPath(locale, route) + window.location.hash)
 }

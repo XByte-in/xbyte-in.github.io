@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "speed round against the clock",
   "shot.brainiac.07_badges": "progress screen with levels and badges",
 
+  "guides.title": "Puzzle guides",
+  "guides.more": "More guides",
+  "guide.how-to-solve-sliding-block-puzzles.title": "How to solve sliding block puzzles",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "Work backwards from the exit: a simple method for solving sliding block puzzles, tips that save moves, and what to do when you are stuck.",
+  "guide.block-puzzle-tips.title": "Block puzzle tips for a higher score",
+  "guide.block-puzzle-tips.summary": "How to score higher in block puzzle games: keep room for big pieces, avoid single holes, clear several lines at once and build combos.",
+  "guide.offline-puzzle-games.title": "How to choose an offline puzzle game",
+  "guide.offline-puzzle-games.summary": "How to check that a puzzle game really works without Wi-Fi or mobile data, what to look for, and which kind of puzzle suits you.",
+
   "faq.title": "Questions and answers",
   "faq.offline.q": "Can I play {game} without internet?",
   "faq.offline.a": "Yes. The whole game works offline, so you need no Wi-Fi or mobile data to play.",

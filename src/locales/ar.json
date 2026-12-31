@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "جولة السرعة ضد الوقت",
   "shot.brainiac.07_badges": "شاشة التقدم مع المستويات والشارات",
 
+  "guides.title": "أدلة الألغاز",
+  "guides.more": "أدلة أخرى",
+  "guide.how-to-solve-sliding-block-puzzles.title": "كيف تحل ألغاز تحريك الأعمدة",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "ابدأ من المخرج: طريقة بسيطة لحل ألغاز تحريك الأعمدة، ونصائح توفر الحركات، وما الذي تفعله عندما تتعثر.",
+  "guide.block-puzzle-tips.title": "نصائح ألغاز المكعبات لنتيجة أعلى",
+  "guide.block-puzzle-tips.summary": "كيف تحقق نتيجة أعلى في ألغاز المكعبات: اترك مكانا للقطع الكبيرة، وتجنب الفراغات المفردة، وأزل عدة صفوف معا، واصنع الكومبو.",
+  "guide.offline-puzzle-games.title": "كيف تختار لعبة ألغاز بدون إنترنت",
+  "guide.offline-puzzle-games.summary": "كيف تتأكد أن لعبة الألغاز تعمل فعلا بدون Wi-Fi أو بيانات الهاتف، وما الذي تنتبه إليه، وأي نوع من الألغاز يناسبك.",
+
   "faq.title": "أسئلة وأجوبة",
   "faq.offline.q": "هل يمكنني لعب {game} بدون إنترنت؟",
   "faq.offline.a": "نعم. تعمل اللعبة كلها بدون اتصال، فلا تحتاج إلى Wi-Fi أو بيانات الهاتف للعب.",

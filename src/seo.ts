@@ -3,7 +3,7 @@ import { games, screenshotUrls, type Game } from './data/games'
 import { guides } from './data/guides'
 import { FALLBACK, LOCALES } from './i18n/locales'
 import { parseMarkdown } from './markdown'
-import { buildPath, routeLocales, ROUTES, type Route } from './paths'
+import { buildPath, ROUTES, type Route } from './paths'
 
 /**
  * What search engines and link previews read about a page: its title and description in the page's language,
@@ -41,13 +41,12 @@ export function pageMeta(locale: string, route: Route, t: Translate, source?: st
   const url = (code: string) => company.siteUrl + buildPath(code, route)
   const game = games.find((g) => route === `games/${g.id}`)
   const guide = guides.find((g) => route === `guides/${g.id}`)
-  const codes = routeLocales(route)
   return {
     title: route === 'home' ? t('meta.title') : `${title} – ${company.name}`,
     // A game's or a guide's own short line is shown whole; the first paragraph of its text would be cut off.
-    description: game ? t(game.taglineKey) : guide ? guide.summary : route === 'work-with-us' ? t('work.description') : route === 'home' || !source ? t('meta.description') : excerpt(source),
+    description: game ? t(game.taglineKey) : guide ? t(`guide.${guide.id}.summary`) : route === 'work-with-us' ? t('work.description') : route === 'home' || !source ? t('meta.description') : excerpt(source),
     canonical: url(locale),
-    alternates: codes.length > 1 ? [...codes.map((code) => ({ hreflang: code, href: url(code) })), { hreflang: 'x-default', href: url(FALLBACK) }] : [],
+    alternates: [...LOCALES.map(({ code }) => ({ hreflang: code, href: url(code) })), { hreflang: 'x-default', href: url(FALLBACK) }],
   }
 }
 
@@ -99,7 +98,7 @@ function structuredData(locale: string, route: Route, t: Translate): object[] {
     const url = company.siteUrl + buildPath(locale, route)
     const publisher = { '@id': organisation['@id'] }
     return [organisation, {
-      '@type': 'Article', '@id': `${url}#article`, headline: guide.title, description: guide.summary, mainEntityOfPage: url,
+      '@type': 'Article', '@id': `${url}#article`, headline: t(`guide.${guide.id}.title`), description: t(`guide.${guide.id}.summary`), mainEntityOfPage: url,
       image: `${company.siteUrl}/images/og.jpg`, datePublished: guide.published, inLanguage: locale, author: publisher, publisher,
     }]
   }
@@ -179,7 +178,7 @@ export function llmsText(t: Translate): string {
   return [
     `# ${company.name}`, '', `> ${t('meta.description')}`, '',
     '## Games', '', ...games.map((game) => link(game.name, `games/${game.id}` as Route, t(game.taglineKey))), '',
-    '## Guides', '', ...guides.map((guide) => link(guide.title, `guides/${guide.id}` as Route, guide.summary)), '',
+    '## Guides', '', ...guides.map((guide) => link(t(`guide.${guide.id}.title`), `guides/${guide.id}` as Route, t(`guide.${guide.id}.summary`))), '',
     '## Company', '', link(t('work.title'), 'work-with-us', t('work.description')),
     `- [${t('footer.privacy')}](${company.siteUrl}/privacy/)`, `- [${t('footer.terms')}](${company.siteUrl}/terms/)`, '',
   ].join('\n')
@@ -188,9 +187,9 @@ export function llmsText(t: Translate): string {
 /** Every page address with its language versions, for sitemap.xml. */
 export function sitemapXml(date: string): string {
   const entries = ROUTES.flatMap((route) =>
-    routeLocales(route).map((locale, _, codes) => {
+    LOCALES.map(({ code: locale }) => {
       const url = (code: string) => company.siteUrl + buildPath(code, route)
-      const links = (codes.length > 1 ? [...codes.map((code) => [code, url(code)]), ['x-default', url(FALLBACK)]] : [])
+      const links = [...LOCALES.map(({ code }) => [code, url(code)]), ['x-default', url(FALLBACK)]]
         .map(([code, href]) => `    <xhtml:link rel="alternate" hreflang="${code}" href="${href}" />\n`)
         .join('')
       return `  <url>\n    <loc>${url(locale)}</loc>\n    <lastmod>${date}</lastmod>\n${links}  </url>`

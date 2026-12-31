@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "与时间赛跑的极速模式",
   "shot.brainiac.07_badges": "显示等级和徽章的进度画面",
 
+  "guides.title": "解谜攻略",
+  "guides.more": "更多攻略",
+  "guide.how-to-solve-sliding-block-puzzles.title": "滑块谜题怎么解",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "从出口倒着想：一个解开滑块谜题的简单方法，几条节省步数的技巧，以及卡住时该怎么办。",
+  "guide.block-puzzle-tips.title": "方块消除高分技巧",
+  "guide.block-puzzle-tips.summary": "方块消除游戏怎样拿更高分：为大方块留出空间，避免单格空洞，一次消除多行，并保持连击。",
+  "guide.offline-puzzle-games.title": "怎样挑选离线益智游戏",
+  "guide.offline-puzzle-games.summary": "怎样确认一款益智游戏没有 Wi-Fi 和移动数据也真的能玩，挑选时该看什么，以及哪种谜题适合你。",
+
   "faq.title": "常见问题",
   "faq.offline.q": "没有网络可以玩 {game} 吗？",
   "faq.offline.a": "可以。整个游戏都能离线运行，不需要 Wi-Fi 或移动数据。",

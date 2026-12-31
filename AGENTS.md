@@ -25,7 +25,7 @@ missed once.
 
 1. **Every language.** Any text a visitor can read is in all 18 files in `src/locales/`, and any change to a
    legal page is made in all 18 folders in `src/content/legal/`. English is written first and is the version
-   that applies. The one exception is the guides (`src/data/guides.ts`), which the owner has in English only. `npm test` fails when a language is missing a text, a placeholder, or a section of a legal page.
+   that applies. The guides (`src/content/guides/`) too are in all 18 languages, at the owner's request (31 December 2026). `npm test` fails when a language is missing a text, a placeholder, or a section of a legal page.
 2. **Pictures follow the language.** A picture that shows the game's screen exists in every language
    (`scripts/game-screens.py`). Never show an English game screen on a page in another language.
 3. **Pictures follow the theme.** Anything that exists in a dark and a light version is put in the page twice,

@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "ronda rápida contra el reloj",
   "shot.brainiac.07_badges": "pantalla de progreso con niveles e insignias",
 
+  "guides.title": "Guías de puzles",
+  "guides.more": "Más guías",
+  "guide.how-to-solve-sliding-block-puzzles.title": "Cómo resolver puzles de bloques deslizantes",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "Empieza por la salida: un método sencillo para resolver puzles de bloques deslizantes, trucos para ahorrar movimientos y qué hacer si te atascas.",
+  "guide.block-puzzle-tips.title": "Trucos de puzles de bloques para sumar más puntos",
+  "guide.block-puzzle-tips.summary": "Cómo sumar más en los puzles de bloques: deja sitio para las piezas grandes, evita huecos sueltos, elimina varias líneas a la vez y haz combos.",
+  "guide.offline-puzzle-games.title": "Cómo elegir un juego de puzles sin conexión",
+  "guide.offline-puzzle-games.summary": "Cómo comprobar que un juego de puzles funciona de verdad sin wifi ni datos, en qué fijarte y qué tipo de puzle va contigo.",
+
   "faq.title": "Preguntas y respuestas",
   "faq.offline.q": "¿Puedo jugar a {game} sin internet?",
   "faq.offline.a": "Sí. Todo el juego funciona sin conexión, así que no necesitas wifi ni datos móviles para jugar.",

@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "時間と競うスピードラウンド",
   "shot.brainiac.07_badges": "レベルとバッジが並ぶ進み具合の画面",
 
+  "guides.title": "パズルのコツ",
+  "guides.more": "ほかのガイド",
+  "guide.how-to-solve-sliding-block-puzzles.title": "スライドパズルの解き方",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "出口から逆に考えるのがコツ。スライドパズルのかんたんな解き方、手数を減らすヒント、行きづまったときの対処法を紹介します。",
+  "guide.block-puzzle-tips.title": "ブロックパズルでハイスコアを出すコツ",
+  "guide.block-puzzle-tips.summary": "大きなピースの場所を残す、1マスの穴を作らない、複数のラインを同時に消す、コンボをつなぐ。ブロックパズルのスコアを伸ばすコツを紹介します。",
+  "guide.offline-puzzle-games.title": "オフラインで遊べるパズルゲームの選び方",
+  "guide.offline-puzzle-games.summary": "Wi-Fi やモバイル通信なしで本当に遊べるかを確かめる方法、選ぶときのポイント、自分に合うパズルの種類を紹介します。",
+
   "faq.title": "よくある質問",
   "faq.offline.q": "{game} はインターネットなしで遊べますか？",
   "faq.offline.a": "はい。ゲーム全体がオフラインで動くので、Wi-Fi もモバイルデータ通信も必要ありません。",
