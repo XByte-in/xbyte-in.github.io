@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Wydawca: XByte · Obowiązuje od 30 grudnia 2026 r.*
+*Wydawca: XByte · Obowiązuje od 31 grudnia 2026 r.*
 
 Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane, gdy grasz w jedną z gier XByte na Androida („gra”) lub odwiedzasz stronę internetową XByte (xbyte-in.github.io), oraz jakie masz możliwości wyboru. Sekcje ogólne dotyczą każdej gry. To, co dotyczy tylko jednej gry, znajduje się w jej własnej sekcji w części „Informacje o poszczególnych grach”; w razie różnic obowiązuje sekcja danej gry.
 
@@ -34,6 +34,11 @@ Gra zapisuje Twoje postępy i ustawienia na Twoim urządzeniu, aby mogła je zap
 - **Gdzie są przechowywane:** na Twoim urządzeniu oraz, jeśli z niej korzystasz, w Twojej własnej kopii zapasowej Androida, jak opisano powyżej. My nigdy ich nie otrzymujemy.
 - **Usuwanie:** „Usuń gracza” usuwa gracza, a „Zresetuj postęp” w Ustawieniach kasuje postępy. Wyczyszczenie danych aplikacji lub odinstalowanie gry usuwa wszystko z urządzenia, z wyjątkiem udostępnionych obrazków z wynikami.
 - **Udostępnianie wyniku:** ta opcja otwiera systemowy arkusz udostępniania Androida z krótkim tekstem i obrazkiem z Twoim wynikiem. W Androidzie 10 i nowszych obrazek jest też zapisywany w folderze Pictures/Brainiac w telefonie i pozostaje tam, dopóki go nie usuniesz. To Ty wybierasz aplikację i odbiorcę; my niczego nie otrzymujemy.
+
+### Bloopsies
+
+- **Postępy:** gra zapisuje na Twoim urządzeniu gwiazdki z każdego poziomu, rozpoczęty poziom i ustawienia (dźwięk, wibracje, motyw, język, niewygaszanie ekranu). Te dane nie są do nas wysyłane: gra nie ma uprawnienia do korzystania z internetu. „Zresetuj postęp” w Ustawieniach usuwa gwiazdki; wyczyszczenie danych aplikacji lub odinstalowanie gry usuwa wszystko.
+- **Wibracje:** gra może wywołać krótką wibrację telefonu po wygranej. Możesz to wyłączyć w Ustawieniach. Żadne dane nie są zbierane.
 
 ## Reklamy
 

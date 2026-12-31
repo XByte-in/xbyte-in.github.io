@@ -65,6 +65,10 @@
   "br.mode.speed": "Eén minuut op de klok. Hoeveel heb je er goed?",
   "br.feature.subjects": "Twaalf onderwerpen, één game",
   "br.feature.level": "Vragen op jouw niveau",
+  "bl.tagline": "Sorteer de figuurtjes, wek de slapers. 500 puzzels, ook offline te spelen.",
+  "bl.description": "Een gezellige sorteerpuzzel: zet vier dezelfde figuurtjes op één toren en kijk hoe ze juichen en wegspringen. Makkelijk te leren en lastiger dan het lijkt.",
+  "bl.feature.levels": "500 levels op één pad",
+  "bl.feature.sleepers": "Maak de slapers wakker",
 
   "shot.block-unblock.01_home": "startscherm met de vier manieren om te spelen",
   "shot.block-unblock.02_block": "bord met lachende blokken en drie stukken om te plaatsen",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "geschiedenisvraag: zet gebeurtenissen in de juiste volgorde",
   "shot.brainiac.05_speed": "snelle ronde tegen de klok",
   "shot.brainiac.07_badges": "voortgangsscherm met levels en badges",
+  "shot.bloopsies.01_home": "500 levels op één pad",
+  "shot.bloopsies.02_sort": "Vier dezelfde op één toren",
+  "shot.bloopsies.03_asleep": "Maak de slapers wakker",
+  "shot.bloopsies.04_picture": "Een toren voor één soort",
+  "shot.bloopsies.05_lock": "Verzamel er vier, open het slot",
+  "shot.bloopsies.06_hard": "Klaar voor de moeilijke?",
 
   "guides.title": "Puzzelgidsen",
   "guides.more": "Meer gidsen",

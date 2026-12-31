@@ -1,6 +1,6 @@
 # Terms of Use
 
-*Published by XByte · Effective 30 December 2026*
+*Published by XByte · Effective 31 December 2026*
 
 These terms apply to the XByte website (xbyte-in.github.io) and to the games and apps published by XByte (together, the "services"). By installing or using the services you agree to these terms. If you do not agree, please do not use them.
 
@@ -32,6 +32,12 @@ Our games have no accounts. Your progress is saved on your device and, if you us
 - **Age:** 13 and over. The game asks for each player's date of birth to check this.
 - **Internet:** you can play without a connection.
 - **Questions and answers:** they are for fun and learning. They may contain mistakes and are not professional advice.
+
+### Bloopsies
+
+- **Price:** free to download and play. It currently has no in-app purchases and no ads.
+- **Age:** 13 and over.
+- **Internet:** you can play without a connection.
 
 ## What you must not do
 

@@ -65,6 +65,10 @@
   "br.mode.speed": "Waktumu satu menit. Berapa banyak yang bisa kamu jawab benar?",
   "br.feature.subjects": "Dua belas pelajaran, satu game",
   "br.feature.level": "Pertanyaan sesuai levelmu",
+  "bl.tagline": "Sortir karakter, bangunkan yang tidur. 500 level logika, bisa offline.",
+  "bl.description": "Puzzle menyortir yang santai: kumpulkan empat karakter yang sama di satu menara, lalu lihat mereka bersorak dan melompat pergi. Mudah dipelajari, lebih sulit dari kelihatannya.",
+  "bl.feature.levels": "500 level di satu jalan",
+  "bl.feature.sleepers": "Bangunkan yang tidur",
 
   "shot.block-unblock.01_home": "layar utama dengan empat cara bermain",
   "shot.block-unblock.02_block": "papan dengan balok tersenyum dan tiga kepingan untuk ditaruh",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "pertanyaan sejarah: urutkan peristiwa dengan benar",
   "shot.brainiac.05_speed": "ronde kilat melawan waktu",
   "shot.brainiac.07_badges": "layar kemajuan dengan level dan lencana",
+  "shot.bloopsies.01_home": "500 level di satu jalan",
+  "shot.bloopsies.02_sort": "Empat yang sama di satu menara",
+  "shot.bloopsies.03_asleep": "Bangunkan yang tidur",
+  "shot.bloopsies.04_picture": "Menara untuk satu jenis saja",
+  "shot.bloopsies.05_lock": "Kumpulkan empat, buka gembok",
+  "shot.bloopsies.06_hard": "Siap untuk yang sulit?",
 
   "guides.title": "Panduan teka-teki",
   "guides.more": "Panduan lainnya",

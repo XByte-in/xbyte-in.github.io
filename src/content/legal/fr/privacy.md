@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Publiée par XByte · En vigueur à compter du 30 décembre 2026*
+*Publiée par XByte · En vigueur à compter du 31 décembre 2026*
 
 Cette politique explique quelles informations sont traitées lorsque vous jouez à l'un des jeux de XByte pour Android (le « jeu ») ou que vous consultez le site web de XByte (xbyte-in.github.io), ainsi que les choix dont vous disposez. Les sections générales s'appliquent à tous les jeux. Ce qui est propre à un jeu figure dans sa section, sous « Informations sur chaque jeu » ; en cas de différence, la section du jeu s'applique.
 
@@ -34,6 +34,11 @@ Le jeu enregistre votre progression et vos réglages sur votre appareil afin de 
 - **Lieu de conservation :** sur votre appareil et, si vous l'utilisez, dans votre propre sauvegarde Android, comme décrit ci-dessus. Nous ne les recevons jamais.
 - **Suppression :** « Supprimer le joueur » supprime un joueur, et « Réinitialiser la progression » dans les paramètres efface la progression. Effacer les données de l'application ou désinstaller le jeu supprime tout de votre appareil, sauf les images de résultats que vous avez partagées.
 - **Partager un résultat :** cette fonction ouvre le menu de partage d'Android avec un court texte et une image de votre résultat. Sous Android 10 et versions ultérieures, l'image est aussi enregistrée dans le dossier Pictures/Brainiac de votre téléphone et y reste jusqu'à ce que vous la supprimiez. Vous choisissez l'application et le destinataire ; nous ne recevons rien.
+
+### Bloopsies
+
+- **Progression :** le jeu enregistre sur votre appareil les étoiles de chaque niveau, le niveau en cours et vos réglages (son, vibration, thème, langue, écran toujours allumé). Ces données ne nous sont pas envoyées : le jeu n'a pas l'autorisation d'utiliser internet. « Réinitialiser la progression », dans les Réglages, efface les étoiles ; effacer les données de l'application ou désinstaller le jeu supprime tout.
+- **Vibration :** le jeu peut faire vibrer brièvement votre téléphone lorsque vous gagnez. Vous pouvez désactiver cette fonction dans les Réglages. Aucune donnée n'est collectée.
 
 ## Publicité
 

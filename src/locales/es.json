@@ -65,6 +65,10 @@
   "br.mode.speed": "Un minuto en el reloj. ¿Cuántas puedes acertar?",
   "br.feature.subjects": "Doce temas, un solo juego",
   "br.feature.level": "Preguntas a tu nivel",
+  "bl.tagline": "Ordena personajes y despierta a los dormilones. 500 niveles sin conexión.",
+  "bl.description": "Un puzle de ordenar muy acogedor: pon cuatro personajes iguales en una torre y mira cómo celebran y se van saltando. Fácil de aprender y más difícil de lo que parece.",
+  "bl.feature.levels": "500 niveles en un camino",
+  "bl.feature.sleepers": "Despierta a los dormilones",
 
   "shot.block-unblock.01_home": "pantalla de inicio con las cuatro formas de jugar",
   "shot.block-unblock.02_block": "tablero con bloques sonrientes y tres piezas para colocar",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "pregunta de historia: ordena los acontecimientos",
   "shot.brainiac.05_speed": "ronda rápida contra el reloj",
   "shot.brainiac.07_badges": "pantalla de progreso con niveles e insignias",
+  "shot.bloopsies.01_home": "500 niveles en un camino",
+  "shot.bloopsies.02_sort": "Cuatro iguales en una torre",
+  "shot.bloopsies.03_asleep": "Despierta a los dormilones",
+  "shot.bloopsies.04_picture": "Una torre para un solo tipo",
+  "shot.bloopsies.05_lock": "Reúne cuatro, abre el candado",
+  "shot.bloopsies.06_hard": "¿Te atreves con los difíciles?",
 
   "guides.title": "Guías de puzles",
   "guides.more": "Más guías",

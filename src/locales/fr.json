@@ -65,6 +65,10 @@
   "br.mode.speed": "Une minute au chrono. Combien de bonnes réponses peux-tu donner ?",
   "br.feature.subjects": "Douze matières, un seul jeu",
   "br.feature.level": "Des questions à ton niveau",
+  "bl.tagline": "Trie les personnages, réveille les dormeurs. 500 niveaux jouables hors ligne.",
+  "bl.description": "Un puzzle de tri tout doux : réunis quatre personnages identiques sur une tour et regarde-les faire la fête puis s'envoler. Facile à apprendre, plus corsé qu'il n'y paraît.",
+  "bl.feature.levels": "500 niveaux, un long chemin",
+  "bl.feature.sleepers": "Réveille les dormeurs",
 
   "shot.block-unblock.01_home": "écran d'accueil avec les quatre façons de jouer",
   "shot.block-unblock.02_block": "plateau avec des blocs souriants et trois pièces à placer",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "question d'histoire : remettre les événements dans l'ordre",
   "shot.brainiac.05_speed": "mode éclair contre la montre",
   "shot.brainiac.07_badges": "écran de progression avec niveaux et badges",
+  "shot.bloopsies.01_home": "500 niveaux, un long chemin",
+  "shot.bloopsies.02_sort": "Quatre identiques sur une tour",
+  "shot.bloopsies.03_asleep": "Réveille les dormeurs",
+  "shot.bloopsies.04_picture": "Une tour pour un seul ami",
+  "shot.bloopsies.05_lock": "Réunis-en quatre, ouvre le cadenas",
+  "shot.bloopsies.06_hard": "Prêt pour les plus durs ?",
 
   "guides.title": "Guides de puzzles",
   "guides.more": "Autres guides",

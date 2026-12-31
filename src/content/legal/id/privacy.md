@@ -1,6 +1,6 @@
 # Kebijakan Privasi
 
-*Diterbitkan oleh XByte · Berlaku sejak 30 Desember 2026*
+*Diterbitkan oleh XByte · Berlaku sejak 31 Desember 2026*
 
 Kebijakan ini menjelaskan informasi apa saja yang ditangani saat Anda memainkan salah satu game XByte untuk Android ("game") atau mengunjungi situs web XByte (xbyte-in.github.io), serta pilihan yang Anda miliki. Bagian umum berlaku untuk semua game. Hal yang khusus untuk satu game tercantum di bagiannya sendiri di bawah "Informasi tentang setiap game"; jika ada perbedaan, bagian game tersebut yang berlaku.
 
@@ -34,6 +34,11 @@ Game menyimpan kemajuan dan pengaturan Anda di perangkat Anda agar dapat menging
 - **Tempat penyimpanan:** di perangkat Anda dan, jika Anda menggunakannya, di cadangan Android milik Anda sendiri, seperti dijelaskan di atas. Kami tidak pernah menerimanya.
 - **Menghapus:** "Hapus pemain" menghapus seorang pemain, dan "Reset kemajuan" di Setelan menghapus kemajuan. Menghapus data aplikasi atau mencopot game akan menghapus semuanya dari perangkat Anda, kecuali gambar hasil yang telah Anda bagikan.
 - **Membagikan hasil:** fitur ini membuka lembar berbagi bawaan Android dengan teks singkat dan gambar hasil Anda. Di Android 10 dan yang lebih baru, gambar juga disimpan di folder Pictures/Brainiac di ponsel Anda dan tetap ada di sana sampai Anda menghapusnya. Anda yang memilih aplikasi dan penerimanya; kami tidak menerimanya.
+
+### Bloopsies
+
+- **Kemajuan:** game menyimpan bintang setiap level, level yang sedang dimainkan, dan pengaturan Anda (suara, getaran, tema, bahasa, layar tetap menyala) di perangkat Anda. Data ini tidak dikirim kepada kami: game tidak memiliki izin untuk menggunakan internet. "Reset kemajuan" di Pengaturan menghapus bintang; menghapus data aplikasi atau mencopot pemasangan game menghapus semuanya.
+- **Getaran:** game dapat membuat ponsel Anda bergetar sebentar saat Anda menang. Anda dapat menonaktifkannya di Pengaturan. Tidak ada data yang dikumpulkan.
 
 ## Iklan
 

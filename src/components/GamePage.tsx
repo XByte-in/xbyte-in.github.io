@@ -42,10 +42,12 @@ export function GamePage({ game, ...props }: DocumentProps & { game: Game }) {
 
       <div className="game-media" dir="ltr"><GameShots game={game} /></div>
 
-      <section>
-        <h2>{t('games.modesTitle')}</h2>
-        <GameModes game={game} />
-      </section>
+      {game.modes.length > 0 && (
+        <section>
+          <h2>{t('games.modesTitle')}</h2>
+          <GameModes game={game} />
+        </section>
+      )}
 
       {doc && (
         <div className="game-sections" {...own}>

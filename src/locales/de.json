@@ -65,6 +65,10 @@
   "br.mode.speed": "Eine Minute auf der Uhr. Wie viele schaffst du richtig?",
   "br.feature.subjects": "Zwölf Themen, ein Spiel",
   "br.feature.level": "Fragen auf deinem Niveau",
+  "bl.tagline": "Figuren sortieren, Schläfer wecken. 500 Level zum Knobeln, auch offline.",
+  "bl.description": "Ein gemütliches Sortier-Puzzle: Staple vier gleiche Figuren auf einem Turm, dann jubeln sie und hüpfen davon. Leicht zu lernen und kniffliger, als es aussieht.",
+  "bl.feature.levels": "500 Level auf einem Weg",
+  "bl.feature.sleepers": "Weck die Schläfer auf",
 
   "shot.block-unblock.01_home": "Startbildschirm mit den vier Spielweisen",
   "shot.block-unblock.02_block": "Spielfeld mit lächelnden Blöcken und drei Teilen zum Platzieren",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "Geschichtsfrage: Ereignisse in die richtige Reihenfolge bringen",
   "shot.brainiac.05_speed": "Schnellrunde gegen die Uhr",
   "shot.brainiac.07_badges": "Fortschrittsanzeige mit Leveln und Abzeichen",
+  "shot.bloopsies.01_home": "500 Level auf einem Weg",
+  "shot.bloopsies.02_sort": "Vier gleiche auf einen Turm",
+  "shot.bloopsies.03_asleep": "Weck die Schläfer auf",
+  "shot.bloopsies.04_picture": "Ein Turm nur für eine Figur",
+  "shot.bloopsies.05_lock": "Vier sammeln, Schloss öffnen",
+  "shot.bloopsies.06_hard": "Bereit für die schweren?",
 
   "guides.title": "Rätsel-Ratgeber",
   "guides.more": "Weitere Ratgeber",

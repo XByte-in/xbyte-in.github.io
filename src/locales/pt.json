@@ -65,6 +65,10 @@
   "br.mode.speed": "Um minuto no relógio. Quantas você acerta?",
   "br.feature.subjects": "Doze temas, um só jogo",
   "br.feature.level": "Perguntas no seu nível",
+  "bl.tagline": "Organize os personagens e acorde os dorminhocos. 500 níveis para jogar offline.",
+  "bl.description": "Um puzzle de organizar bem aconchegante: junte quatro personagens iguais em uma torre e veja a festa antes de eles saírem pulando. Fácil de aprender e mais difícil do que parece.",
+  "bl.feature.levels": "500 níveis em um caminho",
+  "bl.feature.sleepers": "Acorde os dorminhocos",
 
   "shot.block-unblock.01_home": "tela inicial com os quatro modos de jogar",
   "shot.block-unblock.02_block": "tabuleiro com blocos sorridentes e três peças para colocar",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "pergunta de história: coloque os acontecimentos em ordem",
   "shot.brainiac.05_speed": "rodada rápida contra o relógio",
   "shot.brainiac.07_badges": "tela de progresso com níveis e medalhas",
+  "shot.bloopsies.01_home": "500 níveis em um caminho",
+  "shot.bloopsies.02_sort": "Quatro iguais na mesma torre",
+  "shot.bloopsies.03_asleep": "Acorde os dorminhocos",
+  "shot.bloopsies.04_picture": "Uma torre para um só tipo",
+  "shot.bloopsies.05_lock": "Junte quatro, abra o cadeado",
+  "shot.bloopsies.06_hard": "Pronto para os difíceis?",
 
   "guides.title": "Guias de puzzles",
   "guides.more": "Mais guias",

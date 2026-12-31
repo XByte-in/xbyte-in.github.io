@@ -65,6 +65,10 @@
   "br.mode.speed": "限时一分钟，你能答对多少题？",
   "br.feature.subjects": "十二个主题一款游戏",
   "br.feature.level": "符合你水平的题目",
+  "bl.tagline": "给小伙伴排好队，叫醒贪睡的家伙。500个关卡，无需联网，没有时间限制。",
+  "bl.description": "一款温馨的分类益智游戏：把4个相同的小伙伴放到同一座塔上，看它们欢呼着跳走。上手简单，但比看起来更有挑战。",
+  "bl.feature.levels": "一条小路500个关卡",
+  "bl.feature.sleepers": "叫醒贪睡的小伙伴",
 
   "shot.block-unblock.01_home": "显示四种玩法的主屏幕",
   "shot.block-unblock.02_block": "有笑脸方块的棋盘和三个待放置的方块",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "历史题：按正确顺序排列事件",
   "shot.brainiac.05_speed": "与时间赛跑的极速模式",
   "shot.brainiac.07_badges": "显示等级和徽章的进度画面",
+  "shot.bloopsies.01_home": "一条小路500个关卡",
+  "shot.bloopsies.02_sort": "4个相同的放到一座塔",
+  "shot.bloopsies.03_asleep": "叫醒贪睡的小伙伴",
+  "shot.bloopsies.04_picture": "只给一种小伙伴的塔",
+  "shot.bloopsies.05_lock": "凑齐4个打开锁",
+  "shot.bloopsies.06_hard": "准备好挑战难关了吗？",
 
   "guides.title": "解谜攻略",
   "guides.more": "更多攻略",
