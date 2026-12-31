@@ -18,7 +18,7 @@ export function GuidePage({ guide, ...props }: DocumentProps & { guide: Guide })
     <div className="container legal guide">
       <Link className="back" href={back.href}><ArrowIcon width={18} height={18} className="flip back-arrow" />{back.text}</Link>
       {doc ? <article><Markdown source={doc.source} /></article> : <p className="meta" aria-live="polite">{t('legal.loading')}</p>}
-      <GuideLinks title="More guides" guides={guides.filter((other) => other.id !== guide.id)} />
+      <GuideLinks title={t('guides.more')} guides={guides.filter((other) => other.id !== guide.id)} />
     </div>
   )
 }

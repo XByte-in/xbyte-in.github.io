@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "Schnellrunde gegen die Uhr",
   "shot.brainiac.07_badges": "Fortschrittsanzeige mit Leveln und Abzeichen",
 
+  "guides.title": "Rätsel-Ratgeber",
+  "guides.more": "Weitere Ratgeber",
+  "guide.how-to-solve-sliding-block-puzzles.title": "Schiebepuzzles lösen: so geht's",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "Denk vom Ausgang her: eine einfache Methode, um Schiebepuzzles zu lösen, Tipps für weniger Züge und was hilft, wenn du festhängst.",
+  "guide.block-puzzle-tips.title": "Blockpuzzle-Tipps für mehr Punkte",
+  "guide.block-puzzle-tips.summary": "Mehr Punkte im Blockpuzzle: Platz für große Teile lassen, einzelne Lücken vermeiden, mehrere Reihen auf einmal räumen und Combos aufbauen.",
+  "guide.offline-puzzle-games.title": "So findest du ein gutes Offline-Rätselspiel",
+  "guide.offline-puzzle-games.summary": "So prüfst du, ob ein Rätselspiel wirklich ohne WLAN und mobile Daten läuft, worauf du achten solltest und welche Rätselart zu dir passt.",
+
   "faq.title": "Fragen und Antworten",
   "faq.offline.q": "Kann ich {game} ohne Internet spielen?",
   "faq.offline.a": "Ja. Das ganze Spiel funktioniert offline, du brauchst zum Spielen weder WLAN noch mobile Daten.",

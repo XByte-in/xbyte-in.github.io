@@ -3,12 +3,12 @@ import { analyticsCookies, isLiveSite, readConsent } from './analytics'
 import { SECTIONS } from './components/Header'
 import { analyticsId, contact, showContact, showEmail } from './config'
 import { games, HERO_CARDS, heroScreens, screenshotUrls, screenSizes } from './data/games'
-import { GUIDE_LOCALE, guides } from './data/guides'
+import { guides } from './data/guides'
 import { describe, expect, it } from 'vitest'
 import { isPhone, mailtoLink, webComposeLink } from './email'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
 import { parseMarkdown, sectionId } from './markdown'
-import { buildPath, localizeHref, parsePath, routeLocales, ROUTES } from './paths'
+import { buildPath, localizeHref, parsePath } from './paths'
 import { excerpt, headTags, llmsText, pageMeta, sitemapXml } from './seo'
 import { choiceToSave, resolveTheme } from './theme'
 
@@ -130,22 +130,31 @@ describe('questions and screenshots of each game', () => {
 })
 
 describe('guides', () => {
-  it.each(guides.map((guide) => [guide.id, guide] as const))('%s has its text, a short summary and links that work', (id, guide) => {
-    const source = read(`./content/guides/${GUIDE_LOCALE}/${id}.md`)
-    expect(parseMarkdown(source)[0].type).toBe('h1')
-    expect(source).not.toMatch(/^### /m) // shown as a game's section, which a guide has none of
-    expect(guide.summary.length).toBeLessThanOrEqual(160)
-    for (const [, href] of source.matchAll(/\]\((\/[^)#]*)/g)) expect(parsePath(href).route, href).not.toBe('notFound')
-    for (const game of guide.games) expect(games.map((g) => g.id)).toContain(game)
+  const guideText = (code: string, id: string) => read(`./content/guides/${code}/${id}.md`)
+  // What must be the same in every language: the order of headings, lists and tables, the links and the scores.
+  const shape = (source: string) => ({
+    blocks: parseMarkdown(source).map((b) => (b.type === 'ul' || b.type === 'ol' ? `${b.type}${b.items.length}` : b.type)),
+    links: [...source.matchAll(/\]\(([^)]+)\)/g)].map((match) => match[1]),
+    scores: parseMarkdown(source).flatMap((b) => (b.type === 'table' ? b.rows : [])),
   })
 
-  it('have one address, in English, and claim no other language', () => {
-    for (const route of ROUTES) expect(routeLocales(route)).toHaveLength(route.startsWith('guides/') ? 1 : LOCALES.length)
-    const route = `guides/${guides[0].id}` as const
-    expect(parsePath(`/${route}/`)).toEqual({ locale: null, route })
-    expect(parsePath(`/fr/${route}/`).route).toBe('notFound')
-    expect(pageMeta('en', route, (key) => key, '# T')).toMatchObject({ alternates: [], canonical: `https://xbyte-in.github.io/${route}/`, description: guides[0].summary })
-    expect(sitemapXml('2026-12-30')).not.toContain(`/fr/${route}/`)
+  it.each(LOCALES.map((l) => l.code))('%s has every guide, built like the English one, with a short summary', (code) => {
+    for (const { id } of guides) {
+      const source = guideText(code, id)
+      expect(shape(source), id).toEqual(shape(guideText('en', id)))
+      expect(source).not.toMatch(/^### /m) // shown as a game's section, which a guide has none of
+      expect(messages(code)[`guide.${id}.summary`].length, id).toBeLessThanOrEqual(160)
+      if (code !== 'en') expect(source).not.toBe(guideText('en', id))
+    }
+  })
+
+  it('link to pages and games that exist, and have an address in every language', () => {
+    for (const { id, games: about } of guides) {
+      for (const link of shape(guideText('en', id)).links) expect(parsePath(link).route, link).not.toBe('notFound')
+      for (const game of about) expect(games.map((g) => g.id)).toContain(game)
+      expect(parsePath(`/fr/guides/${id}/`)).toEqual({ locale: 'fr', route: `guides/${id}` })
+      expect(pageMeta('fr', `guides/${id}`, (key) => key, '# T').alternates).toHaveLength(LOCALES.length + 1)
+    }
   })
 })
 
@@ -313,7 +322,7 @@ describe('what search engines read', () => {
 
   it('lists every page in every language in the sitemap', () => {
     const xml = sitemapXml('2026-12-19')
-    expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * (4 + games.length) + guides.length)
+    expect(xml.match(/<loc>/g)).toHaveLength(LOCALES.length * (4 + games.length + guides.length))
     expect(xml).toContain('<loc>https://xbyte-in.github.io/ko/terms/</loc>')
   })
 })

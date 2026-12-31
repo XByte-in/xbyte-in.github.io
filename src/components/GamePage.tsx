@@ -65,7 +65,7 @@ export function GamePage({ game, ...props }: DocumentProps & { game: Game }) {
         </div>
       </section>
 
-      <GuideLinks title="Guides" guides={guides.filter((guide) => guide.games.includes(game.id))} />
+      <GuideLinks title={t('guides.title')} guides={guides.filter((guide) => guide.games.includes(game.id))} />
 
       {others.length > 0 && (
         <section>

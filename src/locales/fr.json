@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "mode éclair contre la montre",
   "shot.brainiac.07_badges": "écran de progression avec niveaux et badges",
 
+  "guides.title": "Guides de puzzles",
+  "guides.more": "Autres guides",
+  "guide.how-to-solve-sliding-block-puzzles.title": "Comment résoudre les puzzles de blocs à glisser",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "Pars de la sortie : une méthode simple pour résoudre les puzzles de blocs à glisser, des astuces pour jouer moins de coups et que faire si tu bloques.",
+  "guide.block-puzzle-tips.title": "Puzzle de blocs : astuces pour un meilleur score",
+  "guide.block-puzzle-tips.summary": "Marquer plus aux puzzles de blocs : garde de la place pour les grandes pièces, évite les trous isolés, efface plusieurs lignes et enchaîne les combos.",
+  "guide.offline-puzzle-games.title": "Comment choisir un jeu de puzzle hors ligne",
+  "guide.offline-puzzle-games.summary": "Comment vérifier qu'un jeu de puzzle marche vraiment sans Wi-Fi ni données mobiles, à quoi faire attention et quel type de puzzle te convient.",
+
   "faq.title": "Questions et réponses",
   "faq.offline.q": "Puis-je jouer à {game} sans internet ?",
   "faq.offline.a": "Oui. Tout le jeu fonctionne hors ligne : tu n'as besoin ni de Wi-Fi ni de données mobiles pour jouer.",

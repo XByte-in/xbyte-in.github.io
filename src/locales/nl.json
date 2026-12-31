@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "snelle ronde tegen de klok",
   "shot.brainiac.07_badges": "voortgangsscherm met levels en badges",
 
+  "guides.title": "Puzzelgidsen",
+  "guides.more": "Meer gidsen",
+  "guide.how-to-solve-sliding-block-puzzles.title": "Zo los je schuifpuzzels op",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "Begin bij de uitgang: een eenvoudige manier om schuifpuzzels op te lossen, tips die zetten besparen en wat je doet als je vastzit.",
+  "guide.block-puzzle-tips.title": "Blokpuzzeltips voor een hogere score",
+  "guide.block-puzzle-tips.summary": "Hoger scoren in blokpuzzels: houd ruimte voor grote stukken, vermijd losse gaten, wis meerdere lijnen tegelijk en bouw combo's op.",
+  "guide.offline-puzzle-games.title": "Zo kies je een offline puzzelspel",
+  "guide.offline-puzzle-games.summary": "Zo controleer je of een puzzelspel echt werkt zonder wifi of mobiele data, waar je op let en welk soort puzzel bij je past.",
+
   "faq.title": "Vragen en antwoorden",
   "faq.offline.q": "Kan ik {game} zonder internet spelen?",
   "faq.offline.a": "Ja. De hele game werkt offline, dus je hebt geen wifi of mobiele data nodig om te spelen.",

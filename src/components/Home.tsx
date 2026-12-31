@@ -59,7 +59,7 @@ export function Home() {
               <p>{t('games.more.text')}</p>
             </div>
           </div>
-          <GuideLinks title="Puzzle guides" guides={guides} />
+          <GuideLinks title={t('guides.title')} guides={guides} />
         </div>
       </section>
 

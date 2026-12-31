@@ -80,6 +80,15 @@
   "shot.brainiac.05_speed": "vòng tốc độ chạy đua với thời gian",
   "shot.brainiac.07_badges": "màn hình tiến độ với cấp độ và huy hiệu",
 
+  "guides.title": "Hướng dẫn giải đố",
+  "guides.more": "Hướng dẫn khác",
+  "guide.how-to-solve-sliding-block-puzzles.title": "Cách giải câu đố trượt khối",
+  "guide.how-to-solve-sliding-block-puzzles.summary": "Bắt đầu từ lối ra: cách đơn giản để giải câu đố trượt khối, mẹo tiết kiệm nước đi và việc nên làm khi bị bí.",
+  "guide.block-puzzle-tips.title": "Mẹo xếp khối để đạt điểm cao hơn",
+  "guide.block-puzzle-tips.summary": "Cách ghi nhiều điểm hơn khi xếp khối: chừa chỗ cho mảnh lớn, tránh ô trống lẻ, xóa nhiều hàng cùng lúc và tạo combo.",
+  "guide.offline-puzzle-games.title": "Cách chọn trò chơi giải đố offline",
+  "guide.offline-puzzle-games.summary": "Cách kiểm tra một trò chơi giải đố có thật sự chạy khi không có Wi-Fi hay dữ liệu di động, cần để ý điều gì và loại câu đố nào hợp với bạn.",
+
   "faq.title": "Hỏi và đáp",
   "faq.offline.q": "Tôi có thể chơi {game} mà không cần internet không?",
   "faq.offline.a": "Có. Toàn bộ trò chơi chạy offline, nên bạn không cần Wi-Fi hay dữ liệu di động để chơi.",
