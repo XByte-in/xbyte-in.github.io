@@ -173,6 +173,18 @@ export function applyHead(meta: PageMeta) {
   }
 }
 
+/** llms.txt: a short plain summary of the site, in English, for AI assistants. */
+export function llmsText(t: Translate): string {
+  const link = (title: string, route: Route, text: string) => `- [${title}](${company.siteUrl}${buildPath(FALLBACK, route)}): ${text}`
+  return [
+    `# ${company.name}`, '', `> ${t('meta.description')}`, '',
+    '## Games', '', ...games.map((game) => link(game.name, `games/${game.id}` as Route, t(game.taglineKey))), '',
+    '## Guides', '', ...guides.map((guide) => link(guide.title, `guides/${guide.id}` as Route, guide.summary)), '',
+    '## Company', '', link(t('work.title'), 'work-with-us', t('work.description')),
+    `- [${t('footer.privacy')}](${company.siteUrl}/privacy/)`, `- [${t('footer.terms')}](${company.siteUrl}/terms/)`, '',
+  ].join('\n')
+}
+
 /** Every page address with its language versions, for sitemap.xml. */
 export function sitemapXml(date: string): string {
   const entries = ROUTES.flatMap((route) =>

@@ -186,6 +186,23 @@ tab bars, a light X for dark ones. The header shows the whole badge.
 - A new page address needs an entry in `ROUTES` and `parsePath` in `src/paths.ts`; the build then writes it in
   every language. `404.html` covers any other address and is kept out of search results.
 
+- `llms.txt`, a short summary for AI assistants, is written by the build from the same titles and summaries (`llmsText`).
+
+### Speed and safety
+
+- **Pictures:** every game screen also exists 240 and 360 pixels wide, and the browser takes the one that fits. After making
+  new screens or a new logo, run `python3 scripts/small-pictures.py`; `npm test` fails when a small copy is missing.
+- **Loading:** the build (`scripts/prerender.mjs`) puts the stylesheet into each page and names the page's text files in its
+  head, so the first paint waits for less.
+- **What a page may load:** the build adds a content security policy: only the site's own files, and Google Analytics
+  after consent. A new outside service must be added to `policy` in `scripts/prerender.mjs`, or the browser blocks it. The dev
+  server has no policy, so check with `npm run build` and `npm run preview`.
+- **Compression:** GitHub Pages compresses pages, scripts and texts with gzip by itself. It does not offer Brotli and ignores
+  ready-made `.br` or `.gz` files, so the build makes none.
+- **Not possible on GitHub Pages:** it sends its own headers and has no setting for them. Longer caching (it is always 10
+  minutes), `X-Frame-Options`, `Cross-Origin-Opener-Policy` and a stricter HSTS need the site's own domain behind a
+  service such as Cloudflare. Speed reports list these, and they can be ignored until then.
+
 ### Visitor numbers (Google Analytics)
 
 `src/analytics.ts`, with the Measurement ID in `src/config.ts`. A first visit shows a question at the bottom of the
@@ -247,7 +264,7 @@ translated pages say so at the top. A change to a policy needs a new effective d
 
 | The game changed in | Do this here |
 |---|---|
-| How it looks | Rerun the game's screenshot capture (`ScreenshotTool.CaptureStore`), then `python3 scripts/game-screens.py <game project>` |
+| How it looks | Rerun the game's screenshot capture (`ScreenshotTool.CaptureStore`), then `python3 scripts/game-screens.py <game project>` and `python3 scripts/small-pictures.py` |
 | Features or modes | Update the `bu.*` texts in all 18 languages, from the game's `StoreListing/text/` files, then `python3 scripts/game-pages.py` |
 | Data it handles, ads, permissions | Update the privacy policy in all 18 languages, with a new effective date |
 | Languages | `src/i18n/locales.ts` must match the game's `Languages.cs`; a new language needs its locale file, legal pages and screenshots |

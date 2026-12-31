@@ -50,8 +50,8 @@ export function WorkPage() {
           ))}
           <li>
             <Link href="/">
-              <img className="game-icon only-light" src="/images/logo.png" alt="" width={88} height={88} loading="lazy" />
-              <img className="game-icon only-dark" src="/images/logo-dark.png" alt="" width={88} height={88} loading="lazy" />
+              <img className="game-icon only-light" src="/images/logo-176.webp" alt="" width={88} height={88} loading="lazy" />
+              <img className="game-icon only-dark" src="/images/logo-dark-176.webp" alt="" width={88} height={88} loading="lazy" />
               <span><strong>{t('work.site.title')}</strong>{t('work.site.text')}</span>
             </Link>
           </li>

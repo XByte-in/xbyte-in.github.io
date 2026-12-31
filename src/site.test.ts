@@ -2,14 +2,14 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { analyticsCookies, isLiveSite, readConsent } from './analytics'
 import { SECTIONS } from './components/Header'
 import { analyticsId, contact, showContact, showEmail } from './config'
-import { games, HERO_CARDS, heroScreens, screenshotUrls } from './data/games'
+import { games, HERO_CARDS, heroScreens, screenshotUrls, screenSizes } from './data/games'
 import { GUIDE_LOCALE, guides } from './data/guides'
 import { describe, expect, it } from 'vitest'
 import { isPhone, mailtoLink, webComposeLink } from './email'
 import { LOCALES, matchTag, resolveLocale } from './i18n/locales'
 import { parseMarkdown, sectionId } from './markdown'
 import { buildPath, localizeHref, parsePath, routeLocales, ROUTES } from './paths'
-import { excerpt, headTags, pageMeta, sitemapXml } from './seo'
+import { excerpt, headTags, llmsText, pageMeta, sitemapXml } from './seo'
 import { choiceToSave, resolveTheme } from './theme'
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8')
@@ -323,7 +323,8 @@ describe('game screenshots', () => {
     for (const game of games)
       for (const theme of ['dark', 'light'] as const)
         for (const url of screenshotUrls(game, code, theme))
-          expect(existsSync(new URL(`../public${url}`, import.meta.url)), url).toBe(true)
+          for (const file of screenSizes(url).split(', ').map((size) => size.split(' ')[0]))
+            expect(existsSync(new URL(`../public${file}`, import.meta.url)), file).toBe(true)
   })
 })
 
@@ -332,5 +333,15 @@ describe('IndexNow', () => {
     const keys = readdirSync(new URL('../public/', import.meta.url)).filter((name) => /^[0-9a-f]{32}\.txt$/.test(name))
     expect(keys).toHaveLength(1)
     expect(`${read(`../public/${keys[0]}`)}.txt`).toBe(keys[0])
+  })
+})
+
+describe('llms.txt', () => {
+  it('lists every game and guide with its full address', () => {
+    const text = llmsText((key) => messages('en')[key] ?? key)
+    expect(text.startsWith('# XByte\n')).toBe(true)
+    for (const page of [...games.map((g) => `games/${g.id}`), ...guides.map((g) => `guides/${g.id}`)])
+      expect(text).toContain(`(https://xbyte-in.github.io/${page}/)`)
+    expect(text).not.toMatch(/\((?:meta|work|footer|bu|br)\./)
   })
 })
