@@ -28,6 +28,7 @@ export interface Game {
   genreKey: string
   taglineKey: string
   descriptionKey: string
+  /** The ways to play. Leave it empty for a game with only one: the heading is then left out too. */
   modes: GameMode[]
   featureKeys: string[]
   /** The questions on the game's own page: `faq.<name>.q` and `faq.<name>.a` in every language. */
@@ -39,6 +40,7 @@ export interface Game {
 
 const bu = '/images/block-unblock'
 const br = '/images/brainiac'
+const bl = '/images/bloopsies'
 
 export const games: Game[] = [
   {
@@ -102,6 +104,33 @@ export const games: Game[] = [
     ],
     faq: ['offline', 'free', 'level', 'players', 'account', 'devices'],
     playUrl: 'https://play.google.com/store/apps/details?id=in.xbyte.brainiac',
+    published: false,
+  },
+  {
+    // Pictures and bl.* texts: scripts/bloopsies.py.
+    id: 'bloopsies',
+    name: 'Bloopsies',
+    icon: `${bl}/icon.webp`,
+    feature: { dark: `${bl}/feature.webp`, light: `${bl}/light/feature.webp` },
+    screenshots: {
+      dark: ['01_home', '02_sort', '03_asleep', '04_picture', '05_lock', '06_hard'],
+      light: ['01_home', '02_sort', '03_asleep', '04_picture', '05_lock', '06_hard'],
+    },
+    screenHeight: 960,
+    genreKey: 'games.genre.puzzle',
+    taglineKey: 'bl.tagline',
+    descriptionKey: 'bl.description',
+    modes: [],
+    featureKeys: [
+      'bl.feature.levels',
+      'bl.feature.sleepers',
+      'bu.feature.offline',
+      'bu.feature.languages',
+      'bu.feature.noAccount',
+      'bu.feature.themes',
+    ],
+    faq: ['offline', 'free', 'account', 'devices'],
+    playUrl: 'https://play.google.com/store/apps/details?id=in.xbyte.bloopsies',
     published: false,
   },
 ]

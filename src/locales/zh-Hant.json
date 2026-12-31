@@ -65,6 +65,10 @@
   "br.mode.speed": "限時一分鐘，你能答對多少題？",
   "br.feature.subjects": "十二個主題一款遊戲",
   "br.feature.level": "符合你程度的題目",
+  "bl.tagline": "幫小夥伴排好隊，叫醒貪睡的傢伙。500個關卡，不需連線，沒有時間限制。",
+  "bl.description": "一款溫馨的分類益智遊戲：把4個相同的小夥伴放到同一座塔上，看牠們歡呼著跳走。上手簡單，但比看起來更有挑戰。",
+  "bl.feature.levels": "一條小路500個關卡",
+  "bl.feature.sleepers": "叫醒貪睡的小夥伴",
 
   "shot.block-unblock.01_home": "顯示四種玩法的主畫面",
   "shot.block-unblock.02_block": "有笑臉方塊的棋盤和三個待放置的方塊",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "歷史題：按正確順序排列事件",
   "shot.brainiac.05_speed": "與時間賽跑的極速模式",
   "shot.brainiac.07_badges": "顯示等級和徽章的進度畫面",
+  "shot.bloopsies.01_home": "一條小路500個關卡",
+  "shot.bloopsies.02_sort": "4個相同的放到一座塔",
+  "shot.bloopsies.03_asleep": "叫醒貪睡的小夥伴",
+  "shot.bloopsies.04_picture": "只給一種小夥伴的塔",
+  "shot.bloopsies.05_lock": "湊齊4個打開鎖",
+  "shot.bloopsies.06_hard": "準備好挑戰難關了嗎？",
 
   "guides.title": "解謎攻略",
   "guides.more": "更多攻略",
@@ -86,6 +96,8 @@
   "guide.how-to-solve-sliding-block-puzzles.summary": "從出口倒著想：一個解開滑塊謎題的簡單方法，幾個節省步數的技巧，以及卡關時該怎麼辦。",
   "guide.block-puzzle-tips.title": "方塊消除高分技巧",
   "guide.block-puzzle-tips.summary": "方塊消除遊戲怎樣拿更高分：為大方塊留出空間，避免單格空洞，一次消除多行，並保持連擊。",
+  "guide.sort-puzzle-tips.title": "分類遊戲技巧：提前計畫，節省步數",
+  "guide.sort-puzzle-tips.summary": "分類遊戲怎麼解：先看下面有什麼，留一個空位，選好下一組，以及卡關時該怎麼辦。",
   "guide.offline-puzzle-games.title": "怎樣挑選離線益智遊戲",
   "guide.offline-puzzle-games.summary": "怎樣確認一款益智遊戲沒有 Wi-Fi 和行動數據也真的能玩，挑選時該看什麼，以及哪種謎題適合你。",
 

@@ -65,6 +65,10 @@
   "br.mode.speed": "주어진 시간은 1분. 몇 문제나 맞힐 수 있을까요?",
   "br.feature.subjects": "12개 분야를 게임 하나로",
   "br.feature.level": "내 수준에 맞는 문제",
+  "bl.tagline": "캐릭터를 정리하고 잠든 친구를 깨우세요. 오프라인으로 즐기는 500개 레벨.",
+  "bl.description": "아늑한 정렬 퍼즐이에요. 같은 캐릭터 4명을 한 탑에 모으면 기뻐하며 폴짝 뛰어나가요. 배우기는 쉽지만 보기보다 어려워요.",
+  "bl.feature.levels": "하나의 길에 500개 레벨",
+  "bl.feature.sleepers": "잠든 친구를 깨우세요",
 
   "shot.block-unblock.01_home": "네 가지 플레이 방식이 있는 홈 화면",
   "shot.block-unblock.02_block": "웃는 블록이 놓인 보드와 놓을 조각 세 개",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "역사 문제: 사건을 순서대로 놓기",
   "shot.brainiac.05_speed": "시간과 겨루는 스피드 라운드",
   "shot.brainiac.07_badges": "레벨과 배지가 있는 진행 상황 화면",
+  "shot.bloopsies.01_home": "하나의 길에 500개 레벨",
+  "shot.bloopsies.02_sort": "같은 친구 4명을 한 탑에",
+  "shot.bloopsies.03_asleep": "잠든 친구를 깨우세요",
+  "shot.bloopsies.04_picture": "한 종류만 쓰는 특별한 탑",
+  "shot.bloopsies.05_lock": "4명을 모아 자물쇠를 여세요",
+  "shot.bloopsies.06_hard": "어려운 레벨에 도전해 보세요",
 
   "guides.title": "퍼즐 가이드",
   "guides.more": "다른 가이드",
@@ -86,6 +96,8 @@
   "guide.how-to-solve-sliding-block-puzzles.summary": "출구에서 거꾸로 생각해 보세요. 슬라이드 퍼즐을 푸는 간단한 방법, 이동 수를 줄이는 요령, 막혔을 때 해 볼 일을 알려 드립니다.",
   "guide.block-puzzle-tips.title": "블록 퍼즐 점수를 높이는 요령",
   "guide.block-puzzle-tips.summary": "큰 조각 자리 남기기, 한 칸짜리 구멍 피하기, 여러 줄 한꺼번에 지우기, 콤보 이어 가기. 블록 퍼즐에서 더 높은 점수를 얻는 방법입니다.",
+  "guide.sort-puzzle-tips.title": "정렬 퍼즐 요령: 계획하고 이동 줄이기",
+  "guide.sort-puzzle-tips.summary": "정렬 퍼즐 푸는 방법: 먼저 아래를 보고, 한 자리를 비워 두고, 다음에 모을 종류를 고르는 요령과 막혔을 때 해 볼 일을 알려 드립니다.",
   "guide.offline-puzzle-games.title": "오프라인 퍼즐 게임 고르는 방법",
   "guide.offline-puzzle-games.summary": "와이파이나 모바일 데이터 없이 정말 할 수 있는 퍼즐 게임인지 확인하는 방법, 살펴볼 점, 나에게 맞는 퍼즐 종류를 알려 드립니다.",
 

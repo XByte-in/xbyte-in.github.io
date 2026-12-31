@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Published by XByte · Effective 30 December 2026*
+*Published by XByte · Effective 31 December 2026*
 
 This policy explains what information is handled when you play one of XByte's games for Android (the "game") or visit the XByte website (xbyte-in.github.io), and the choices you have. The general sections apply to every game. What is particular to one game is in its own section under "Information about each game"; where the two differ, the game's own section applies.
 
@@ -34,6 +34,11 @@ The game saves your progress and settings on your device so it can remember them
 - **Where it is kept:** on your device and, if you use it, in your own Android backup, as described above. We never receive it.
 - **Deleting it:** "Delete player" removes a player, and "Reset progress" in Settings clears the progress. Clearing the app's data or uninstalling the game removes everything from your device, except result pictures you have shared.
 - **Sharing a result:** this opens Android's own share sheet with a short text and a picture of your result. On Android 10 and later, the picture is also saved in the Pictures/Brainiac folder on your phone and stays there until you delete it. You choose the app and the person; we do not receive it.
+
+### Bloopsies
+
+- **Progress:** the game saves the stars of each level, the level you are playing and your settings (sound, vibration, theme, language, keep-screen-on) on your device. This data is not sent to us: the game does not have permission to use the internet. "Reset progress" in Settings clears the stars; clearing the app's data or uninstalling the game removes everything.
+- **Vibration:** the game can make your phone vibrate briefly on wins. You can turn this off in Settings. No data is collected.
 
 ## Advertising
 

@@ -22,12 +22,14 @@ Açılıyor, çalışıyor ve ilerlemenizi koruyorsa çevrimdışı çalışıyo
 
 - **Blok bulmacalar** sakindir ve sonu yoktur. [Blok bulmaca ipuçlarımıza](/guides/block-puzzle-tips/) bakın.
 - **Blok kaydırma bulmacalarının** net bir amacı ve bir sonu vardır. [Nasıl çözüldüklerine](/guides/how-to-solve-sliding-block-puzzles/) bakın.
+- **Sıralama bulmacaları** sakindir ve plan yapmayı ödüllendirir. [Sıralama bulmacası ipuçlarımızı](/guides/sort-puzzle-tips/) okuyun.
 - **Hafıza oyunları** çok kısa molalara uygundur.
 - **Bilgi yarışması oyunları**, tek başınıza ya da başkalarıyla bir şeyler öğrenmek istediğinizde iyi gelir.
 
 ## Kendi çevrimdışı oyunlarımız
 
-Android için iki bulmaca oyunu yapıyoruz. İkisi de çevrimdışı çalışır, ücretsizdir ve hesap istemez:
+Android için üç bulmaca oyunu yapıyoruz. Hepsi çevrimdışı çalışır, ücretsizdir ve hesap istemez:
 
 - [Block Unblock](/games/block-unblock/): blok bulmaca, blok kaydırma ve hafıza oyunu bir arada.
 - [Brainiac](/games/brainiac/): seviyenize uyum sağlayan bilgi soruları ile mantık, hafıza ve matematik bulmacaları.
+- [Bloopsies](/games/bloopsies/): 500 seviyeli, uykucuları uyandırdığınız bir sıralama bulmacası.

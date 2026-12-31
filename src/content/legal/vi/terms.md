@@ -1,6 +1,6 @@
 # Điều khoản sử dụng
 
-*Do XByte công bố · Có hiệu lực từ ngày 30 tháng 12 năm 2026*
+*Do XByte công bố · Có hiệu lực từ ngày 31 tháng 12 năm 2026*
 
 Các điều khoản này áp dụng cho trang web XByte (xbyte-in.github.io) và cho các trò chơi và ứng dụng do XByte phát hành (gọi chung là "dịch vụ"). Khi cài đặt hoặc sử dụng dịch vụ, bạn đồng ý với các điều khoản này. Nếu bạn không đồng ý, vui lòng không sử dụng dịch vụ.
 
@@ -32,6 +32,12 @@ Các trò chơi của chúng tôi không có tài khoản. Tiến độ của b�
 - **Độ tuổi:** từ 13 tuổi trở lên. Trò chơi hỏi ngày sinh của từng người chơi để kiểm tra điều này.
 - **Internet:** bạn có thể chơi mà không cần kết nối.
 - **Câu hỏi và câu trả lời:** nhằm mục đích giải trí và học tập. Chúng có thể có sai sót và không phải là tư vấn chuyên môn.
+
+### Bloopsies
+
+- **Giá:** tải về và chơi miễn phí. Hiện không có giao dịch mua trong ứng dụng và không có quảng cáo.
+- **Độ tuổi:** từ 13 tuổi trở lên.
+- **Internet:** bạn có thể chơi mà không cần kết nối.
 
 ## Những việc bạn không được làm
 

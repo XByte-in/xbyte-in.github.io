@@ -22,12 +22,14 @@
 
 - **方块消除**节奏平和，可以一直玩下去。看看我们的[方块消除技巧](/guides/block-puzzle-tips/)。
 - **滑块谜题**目标清楚，有始有终。看看[怎样解开它们](/guides/how-to-solve-sliding-block-puzzles/)。
+- **分类游戏**安静，适合喜欢计划的人。看看我们的[分类游戏技巧](/guides/sort-puzzle-tips/)。
 - **记忆游戏**适合非常短的空闲时间。
 - **问答游戏**适合想学点东西的时候，一个人玩或和大家一起玩都行。
 
 ## 我们自己的离线游戏
 
-我们为 Android 制作了两款益智游戏。它们都可以离线玩，免费，而且不需要账号：
+我们为 Android 制作了三款益智游戏。它们都可以离线玩，免费，而且不需要账号：
 
 - [Block Unblock](/games/block-unblock/)：方块消除、滑块解谜和记忆游戏合一。
 - [Brainiac](/games/brainiac/)：问答以及逻辑、记忆和数学谜题，难度会配合你的水平。
+- [Bloopsies](/games/bloopsies/)：有500个关卡的分类益智游戏，还要叫醒贪睡的小伙伴。

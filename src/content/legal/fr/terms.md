@@ -1,6 +1,6 @@
 # Conditions d'utilisation
 
-*Publiées par XByte · En vigueur à compter du 30 décembre 2026*
+*Publiées par XByte · En vigueur à compter du 31 décembre 2026*
 
 Les présentes conditions s'appliquent au site web de XByte (xbyte-in.github.io) ainsi qu'aux jeux et applications publiés par XByte (ensemble, les « services »). En installant ou en utilisant les services, vous acceptez ces conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser les services.
 
@@ -32,6 +32,12 @@ Nos jeux ne comportent aucun compte. Votre progression est enregistrée sur votr
 - **Âge :** 13 ans et plus. Le jeu demande la date de naissance de chaque joueur pour le vérifier.
 - **Internet :** vous pouvez jouer sans connexion.
 - **Questions et réponses :** elles sont destinées au divertissement et à l'apprentissage. Elles peuvent contenir des erreurs et ne constituent pas un avis professionnel.
+
+### Bloopsies
+
+- **Prix :** téléchargement et jeu gratuits. Il ne comporte actuellement ni achats intégrés ni publicité.
+- **Âge :** 13 ans et plus.
+- **Internet :** vous pouvez jouer sans connexion.
 
 ## Ce que vous ne devez pas faire
 

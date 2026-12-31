@@ -65,6 +65,10 @@
   "br.mode.speed": "Minuta na zegarze. Ile odpowiedzi trafisz?",
   "br.feature.subjects": "Dwanaście dziedzin, jedna gra",
   "br.feature.level": "Pytania na Twoim poziomie",
+  "bl.tagline": "Sortuj postacie i budź śpiochy. 500 poziomów logicznych, także offline.",
+  "bl.description": "Przytulna gra w sortowanie: ustaw cztery takie same postacie na jednej wieży i patrz, jak się cieszą i odskakują. Łatwa do nauczenia, trudniejsza, niż się wydaje.",
+  "bl.feature.levels": "500 poziomów na jednej drodze",
+  "bl.feature.sleepers": "Obudź śpiochy",
 
   "shot.block-unblock.01_home": "ekran główny z czterema trybami gry",
   "shot.block-unblock.02_block": "plansza z uśmiechniętymi klockami i trzema elementami do ułożenia",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "pytanie z historii: ułóż wydarzenia we właściwej kolejności",
   "shot.brainiac.05_speed": "szybka runda na czas",
   "shot.brainiac.07_badges": "ekran postępów z poziomami i odznakami",
+  "shot.bloopsies.01_home": "500 poziomów na jednej drodze",
+  "shot.bloopsies.02_sort": "Cztery takie same na jednej wieży",
+  "shot.bloopsies.03_asleep": "Obudź śpiochy",
+  "shot.bloopsies.04_picture": "Wieża tylko dla jednego rodzaju",
+  "shot.bloopsies.05_lock": "Zbierz cztery, otwórz kłódkę",
+  "shot.bloopsies.06_hard": "Gotowy na trudne poziomy?",
 
   "guides.title": "Poradniki o łamigłówkach",
   "guides.more": "Więcej poradników",
@@ -86,6 +96,8 @@
   "guide.how-to-solve-sliding-block-puzzles.summary": "Zacznij od wyjścia: prosta metoda na łamigłówki z przesuwaniem bloków, wskazówki, jak robić mniej ruchów, i co zrobić, gdy utkniesz.",
   "guide.block-puzzle-tips.title": "Układanka z klocków: jak zdobyć więcej punktów",
   "guide.block-puzzle-tips.summary": "Więcej punktów w układankach z klocków: zostaw miejsce na duże klocki, unikaj pojedynczych dziur, czyść kilka linii naraz i buduj kombosy.",
+  "guide.sort-puzzle-tips.title": "Sortowanie: wskazówki, jak robić mniej ruchów",
+  "guide.sort-puzzle-tips.summary": "Jak rozwiązywać gry w sortowanie: najpierw patrz pod spód, zostaw jedno puste miejsce, wybierz następną grupę i co zrobić, gdy utkniesz.",
   "guide.offline-puzzle-games.title": "Jak wybrać łamigłówkę offline",
   "guide.offline-puzzle-games.summary": "Jak sprawdzić, czy łamigłówka naprawdę działa bez Wi-Fi i danych komórkowych, na co zwrócić uwagę i jaki rodzaj będzie dla ciebie.",
 

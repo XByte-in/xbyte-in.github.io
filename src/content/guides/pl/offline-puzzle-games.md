@@ -22,12 +22,14 @@ Jeśli gra się otwiera, działa i zachowuje postępy, nadaje się do gry offlin
 
 - **Układanki z klocków** są spokojne i nie mają końca. Zobacz nasze [wskazówki do układanek z klocków](/guides/block-puzzle-tips/).
 - **Łamigłówki z przesuwaniem bloków** mają jasny cel i zakończenie. Zobacz, [jak je rozwiązywać](/guides/how-to-solve-sliding-block-puzzles/).
+- **Gry w sortowanie** są spokojne i nagradzają planowanie. Przeczytaj nasze [wskazówki do gier w sortowanie](/guides/sort-puzzle-tips/).
 - **Gry pamięciowe** sprawdzają się w bardzo krótkich przerwach.
 - **Quizy** to dobre towarzystwo, gdy chcesz się czegoś nauczyć, w pojedynkę lub z innymi.
 
 ## Nasze gry offline
 
-Tworzymy dwie łamigłówki na Androida. Obie działają offline, są darmowe i nie wymagają konta:
+Tworzymy trzy łamigłówki na Androida. Wszystkie działają offline, są darmowe i nie wymagają konta:
 
 - [Block Unblock](/games/block-unblock/) łączy układanki z klocków, przesuwanie bloków i grę pamięciową.
 - [Brainiac](/games/brainiac/) ma pytania quizowe oraz zagadki logiczne, pamięciowe i matematyczne, które dopasowują się do twojego poziomu.
+- [Bloopsies](/games/bloopsies/) to gra w sortowanie z 500 poziomami i śpiochami, które trzeba obudzić.

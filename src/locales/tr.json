@@ -65,6 +65,10 @@
   "br.mode.speed": "Bir dakikan var. Kaç doğru yapabilirsin?",
   "br.feature.subjects": "On iki konu, tek oyun",
   "br.feature.level": "Seviyene uygun sorular",
+  "bl.tagline": "Karakterleri sırala, uykucuları uyandır. Çevrimdışı oynanan 500 seviye.",
+  "bl.description": "Sıcacık bir sıralama bulmacası: aynı türden dört karakteri bir kulede topla, sevinip zıplayarak gitmelerini izle. Öğrenmesi kolay, göründüğünden daha zor.",
+  "bl.feature.levels": "Tek yolda 500 seviye",
+  "bl.feature.sleepers": "Uykucuları uyandır",
 
   "shot.block-unblock.01_home": "dört oynanış biçiminin olduğu ana ekran",
   "shot.block-unblock.02_block": "gülümseyen bloklar ve yerleştirilecek üç parça olan oyun alanı",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "tarih sorusu: olayları doğru sıraya koy",
   "shot.brainiac.05_speed": "zamana karşı hız turu",
   "shot.brainiac.07_badges": "seviyeler ve rozetlerle ilerleme ekranı",
+  "shot.bloopsies.01_home": "Tek yolda 500 seviye",
+  "shot.bloopsies.02_sort": "Aynı türden dördü bir kuleye",
+  "shot.bloopsies.03_asleep": "Uykucuları uyandır",
+  "shot.bloopsies.04_picture": "Tek türe ayrılmış bir kule",
+  "shot.bloopsies.05_lock": "Dördünü topla, kilidi aç",
+  "shot.bloopsies.06_hard": "Zor seviyelere hazır mısın?",
 
   "guides.title": "Bulmaca rehberleri",
   "guides.more": "Diğer rehberler",
@@ -86,6 +96,8 @@
   "guide.how-to-solve-sliding-block-puzzles.summary": "Çıkıştan geriye doğru düşünün: blok kaydırma bulmacalarını çözmek için basit bir yöntem, hamle kazandıran ipuçları ve takılınca yapılacaklar.",
   "guide.block-puzzle-tips.title": "Blok bulmacada daha yüksek puan için ipuçları",
   "guide.block-puzzle-tips.summary": "Blok bulmacada daha çok puan: büyük parçalara yer bırakın, tek boşluklardan kaçının, birkaç çizgiyi aynı anda temizleyin ve kombo yapın.",
+  "guide.sort-puzzle-tips.title": "Sıralama bulmacası ipuçları",
+  "guide.sort-puzzle-tips.summary": "Sıralama bulmacaları nasıl çözülür: önce alta bakın, bir yeri boş tutun, sıradaki grubu seçin ve takılınca yapılacaklar.",
   "guide.offline-puzzle-games.title": "Çevrimdışı bulmaca oyunu nasıl seçilir?",
   "guide.offline-puzzle-games.summary": "Bir bulmaca oyununun Wi-Fi ve mobil veri olmadan gerçekten çalıştığı nasıl anlaşılır, nelere bakılır ve size hangi bulmaca türü uyar.",
 

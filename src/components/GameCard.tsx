@@ -32,8 +32,8 @@ export function GameCard({ game }: { game: Game }) {
         <div className="game-main">
           <p className="game-text">{t(game.descriptionKey)}</p>
 
-          <h4>{t('games.modesTitle')}</h4>
-          <GameModes game={game} />
+          {game.modes.length > 0 && <h4>{t('games.modesTitle')}</h4>}
+          {game.modes.length > 0 && <GameModes game={game} />}
 
           <ul className="checks">
             {game.featureKeys.map((key) => (

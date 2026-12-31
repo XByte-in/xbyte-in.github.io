@@ -65,6 +65,10 @@
   "br.mode.speed": "Eine Minute auf der Uhr. Wie viele schaffst du richtig?",
   "br.feature.subjects": "Zwölf Themen, ein Spiel",
   "br.feature.level": "Fragen auf deinem Niveau",
+  "bl.tagline": "Figuren sortieren, Schläfer wecken. 500 Level zum Knobeln, auch offline.",
+  "bl.description": "Ein gemütliches Sortier-Puzzle: Staple vier gleiche Figuren auf einem Turm, dann jubeln sie und hüpfen davon. Leicht zu lernen und kniffliger, als es aussieht.",
+  "bl.feature.levels": "500 Level auf einem Weg",
+  "bl.feature.sleepers": "Weck die Schläfer auf",
 
   "shot.block-unblock.01_home": "Startbildschirm mit den vier Spielweisen",
   "shot.block-unblock.02_block": "Spielfeld mit lächelnden Blöcken und drei Teilen zum Platzieren",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "Geschichtsfrage: Ereignisse in die richtige Reihenfolge bringen",
   "shot.brainiac.05_speed": "Schnellrunde gegen die Uhr",
   "shot.brainiac.07_badges": "Fortschrittsanzeige mit Leveln und Abzeichen",
+  "shot.bloopsies.01_home": "500 Level auf einem Weg",
+  "shot.bloopsies.02_sort": "Vier gleiche auf einen Turm",
+  "shot.bloopsies.03_asleep": "Weck die Schläfer auf",
+  "shot.bloopsies.04_picture": "Ein Turm nur für eine Figur",
+  "shot.bloopsies.05_lock": "Vier sammeln, Schloss öffnen",
+  "shot.bloopsies.06_hard": "Bereit für die schweren?",
 
   "guides.title": "Rätsel-Ratgeber",
   "guides.more": "Weitere Ratgeber",
@@ -86,6 +96,8 @@
   "guide.how-to-solve-sliding-block-puzzles.summary": "Denk vom Ausgang her: eine einfache Methode, um Schiebepuzzles zu lösen, Tipps für weniger Züge und was hilft, wenn du festhängst.",
   "guide.block-puzzle-tips.title": "Blockpuzzle-Tipps für mehr Punkte",
   "guide.block-puzzle-tips.summary": "Mehr Punkte im Blockpuzzle: Platz für große Teile lassen, einzelne Lücken vermeiden, mehrere Reihen auf einmal räumen und Combos aufbauen.",
+  "guide.sort-puzzle-tips.title": "Tipps für Sortierpuzzles: planen und Züge sparen",
+  "guide.sort-puzzle-tips.summary": "So löst du Sortierpuzzles: erst nach unten schauen, einen Platz frei halten, die nächste Gruppe wählen und was hilft, wenn du festhängst.",
   "guide.offline-puzzle-games.title": "So findest du ein gutes Offline-Rätselspiel",
   "guide.offline-puzzle-games.summary": "So prüfst du, ob ein Rätselspiel wirklich ohne WLAN und mobile Daten läuft, worauf du achten solltest und welche Rätselart zu dir passt.",
 

@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*Yayıncı: XByte · Yürürlük tarihi: 30 Aralık 2026*
+*Yayıncı: XByte · Yürürlük tarihi: 31 Aralık 2026*
 
 Bu politika, XByte'ın Android oyunlarından birini ("oyun") oynadığınızda veya XByte web sitesini (xbyte-in.github.io) ziyaret ettiğinizde hangi bilgilerin işlendiğini ve hangi seçeneklere sahip olduğunuzu açıklar. Genel bölümler her oyun için geçerlidir. Yalnızca bir oyunu ilgilendiren bilgiler, "Her oyunla ilgili bilgiler" altında o oyunun kendi bölümündedir; farklılık olduğunda oyunun bölümü geçerlidir.
 
@@ -34,6 +34,11 @@ Oyun, hatırlayabilmek için ilerlemenizi ve ayarlarınızı cihazınıza kayded
 - **Nerede saklanır:** yukarıda açıklandığı gibi cihazınızda ve kullanıyorsanız kendi Android yedeğinizde. Bu bilgiler bize hiçbir zaman ulaşmaz.
 - **Silme:** "Oyuncuyu sil" bir oyuncuyu kaldırır, Ayarlar'daki "İlerlemeyi sıfırla" ise ilerlemeyi siler. Uygulama verilerini temizlemek veya oyunu kaldırmak, paylaştığınız sonuç resimleri dışında her şeyi cihazınızdan siler.
 - **Sonuç paylaşma:** bu seçenek, kısa bir metin ve sonucunuzun resmiyle Android'in kendi paylaşım menüsünü açar. Android 10 ve sonraki sürümlerde resim, telefonunuzdaki Pictures/Brainiac klasörüne de kaydedilir ve siz silene kadar orada kalır. Uygulamayı ve kişiyi siz seçersiniz; bize hiçbir şey ulaşmaz.
+
+### Bloopsies
+
+- **İlerleme:** oyun, her seviyenin yıldızlarını, oynadığınız seviyeyi ve ayarlarınızı (ses, titreşim, tema, dil, ekranı açık tutma) cihazınızda saklar. Bu veriler bize gönderilmez: oyunun internet kullanma izni yoktur. Ayarlar'daki "İlerlemeyi sıfırla" yıldızları siler; uygulama verilerini temizlemek veya oyunu kaldırmak her şeyi siler.
+- **Titreşim:** oyun, kazandığınızda telefonunuzu kısa süreli titretebilir. Bunu Ayarlar'dan kapatabilirsiniz. Hiçbir veri toplanmaz.
 
 ## Reklamlar
 

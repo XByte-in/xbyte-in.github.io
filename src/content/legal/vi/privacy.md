@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư
 
-*Do XByte công bố · Có hiệu lực từ ngày 30 tháng 12 năm 2026*
+*Do XByte công bố · Có hiệu lực từ ngày 31 tháng 12 năm 2026*
 
 Chính sách này giải thích những thông tin nào được xử lý khi bạn chơi một trong các trò chơi của XByte trên Android ("trò chơi") hoặc truy cập trang web XByte (xbyte-in.github.io), cũng như các lựa chọn bạn có. Các mục chung áp dụng cho mọi trò chơi. Nội dung riêng của từng trò chơi nằm trong mục của trò chơi đó, dưới phần "Thông tin về từng trò chơi"; nếu có khác biệt, mục của trò chơi sẽ được áp dụng.
 
@@ -34,6 +34,11 @@ Trò chơi lưu tiến trình và cài đặt của bạn trên thiết bị c�
 - **Nơi lưu trữ:** trên thiết bị của bạn và, nếu bạn sử dụng, trong bản sao lưu Android của chính bạn, như mô tả ở trên. Chúng tôi không bao giờ nhận được dữ liệu này.
 - **Xóa dữ liệu:** "Xóa người chơi" xóa một người chơi, còn "Đặt lại tiến trình" trong Cài đặt xóa tiến trình. Xóa dữ liệu ứng dụng hoặc gỡ cài đặt trò chơi sẽ xóa mọi thứ khỏi thiết bị, trừ các hình ảnh kết quả bạn đã chia sẻ.
 - **Chia sẻ kết quả:** tính năng này mở bảng chia sẻ của chính Android kèm một đoạn văn bản ngắn và hình ảnh kết quả của bạn. Trên Android 10 trở lên, hình ảnh còn được lưu trong thư mục Pictures/Brainiac trên điện thoại và ở đó cho đến khi bạn xóa. Bạn chọn ứng dụng và người nhận; chúng tôi không nhận được gì.
+
+### Bloopsies
+
+- **Tiến trình:** trò chơi lưu trên thiết bị của bạn số sao của từng màn, màn đang chơi và các cài đặt (âm thanh, rung, giao diện, ngôn ngữ, giữ màn hình sáng). Dữ liệu này không được gửi cho chúng tôi: trò chơi không có quyền sử dụng internet. "Đặt lại tiến trình" trong Cài đặt sẽ xóa các sao; xóa dữ liệu ứng dụng hoặc gỡ cài đặt trò chơi sẽ xóa tất cả.
+- **Rung:** trò chơi có thể làm điện thoại của bạn rung nhẹ khi bạn thắng. Bạn có thể tắt tính năng này trong Cài đặt. Không có dữ liệu nào được thu thập.
 
 ## Quảng cáo
 

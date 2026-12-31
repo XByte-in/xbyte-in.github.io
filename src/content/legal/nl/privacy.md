@@ -1,6 +1,6 @@
 # Privacybeleid
 
-*Uitgegeven door XByte · Geldig vanaf 30 december 2026*
+*Uitgegeven door XByte · Geldig vanaf 31 december 2026*
 
 Dit beleid legt uit welke informatie wordt verwerkt wanneer u een van de games van XByte voor Android (de "game") speelt of de website van XByte (xbyte-in.github.io) bezoekt, en welke keuzes u hebt. De algemene gedeelten gelden voor elke game. Wat alleen voor één game geldt, staat in het eigen gedeelte van die game onder "Informatie per game"; bij verschillen geldt het gedeelte van de game.
 
@@ -34,6 +34,11 @@ De game slaat uw voortgang en instellingen op uw apparaat op om ze te kunnen ont
 - **Waar het wordt bewaard:** op uw apparaat en, als u die gebruikt, in uw eigen Android-back-up, zoals hierboven beschreven. Wij ontvangen het nooit.
 - **Verwijderen:** "Speler verwijderen" verwijdert een speler en "Voortgang resetten" in Instellingen wist de voortgang. Als u de app-gegevens wist of de game verwijdert, verdwijnt alles van uw apparaat, behalve resultaatafbeeldingen die u hebt gedeeld.
 - **Een resultaat delen:** dit opent het eigen deelmenu van Android met een korte tekst en een afbeelding van uw resultaat. Op Android 10 en hoger wordt de afbeelding ook opgeslagen in de map Pictures/Brainiac op uw telefoon, waar deze blijft staan tot u hem verwijdert. U kiest de app en de persoon; wij ontvangen niets.
+
+### Bloopsies
+
+- **Voortgang:** de game bewaart op uw apparaat de sterren van elk level, het level waarin u bezig bent en uw instellingen (geluid, trillen, thema, taal, scherm aan houden). Deze gegevens worden niet naar ons gestuurd: de game heeft geen toestemming om internet te gebruiken. "Voortgang resetten" in Instellingen wist de sterren; als u de app-gegevens wist of de game verwijdert, is alles weg.
+- **Trillen:** de game kan uw telefoon kort laten trillen wanneer u wint. U kunt dit uitzetten in Instellingen. Er worden geen gegevens verzameld.
 
 ## Advertenties
 

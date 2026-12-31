@@ -22,8 +22,13 @@ export const guides: Guide[] = [
     games: ['block-unblock'],
   },
   {
+    id: 'sort-puzzle-tips',
+    published: '2026-12-31',
+    games: ['bloopsies'],
+  },
+  {
     id: 'offline-puzzle-games',
     published: '2026-12-30',
-    games: ['block-unblock', 'brainiac'],
+    games: ['block-unblock', 'brainiac', 'bloopsies'],
   },
 ]

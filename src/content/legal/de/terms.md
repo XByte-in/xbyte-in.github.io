@@ -1,6 +1,6 @@
 # Nutzungsbedingungen
 
-*Veröffentlicht von XByte · Gültig ab 30. Dezember 2026*
+*Veröffentlicht von XByte · Gültig ab 31. Dezember 2026*
 
 Diese Bedingungen gelten für die XByte-Website (xbyte-in.github.io) und für die von XByte veröffentlichten Spiele und Apps (zusammen die „Dienste“). Mit der Installation oder Nutzung der Dienste stimmen Sie diesen Bedingungen zu. Wenn Sie nicht zustimmen, nutzen Sie die Dienste bitte nicht.
 
@@ -32,6 +32,12 @@ Unsere Spiele haben keine Konten. Ihr Fortschritt wird auf Ihrem Gerät gespeich
 - **Alter:** ab 13 Jahren. Das Spiel fragt dazu das Geburtsdatum jedes Spielers ab.
 - **Internet:** Sie können ohne Verbindung spielen.
 - **Fragen und Antworten:** Sie dienen der Unterhaltung und dem Lernen. Sie können Fehler enthalten und sind keine fachliche Beratung.
+
+### Bloopsies
+
+- **Preis:** kostenlos herunterzuladen und zu spielen. Derzeit gibt es keine In-App-Käufe und keine Werbung.
+- **Alter:** ab 13 Jahren.
+- **Internet:** Sie können ohne Verbindung spielen.
 
 ## Was Sie nicht tun dürfen
 

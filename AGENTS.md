@@ -96,6 +96,8 @@ release that changes how the game looks, what it does, its languages or what dat
 - **Brainiac** (its own private repository): its pictures and `br.*` texts come from the game's `StoreListing/` through
   `python3 scripts/brainiac.py <brainiac project>`; never edit them here. What it does differently with data is in the
   "Brainiac" section of the privacy policy.
+- **Bloopsies** (its own private repository): the same way, `bl.*` texts and pictures through
+  `python3 scripts/bloopsies.py <bloopsies project>`.
 - **Store page live:** set `published: true` for the game in `src/data/games.ts`.
 
 ## Wording rules

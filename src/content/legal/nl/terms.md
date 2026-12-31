@@ -1,6 +1,6 @@
 # Gebruiksvoorwaarden
 
-*Uitgegeven door XByte · Geldig vanaf 30 december 2026*
+*Uitgegeven door XByte · Geldig vanaf 31 december 2026*
 
 Deze voorwaarden zijn van toepassing op de website van XByte (xbyte-in.github.io) en op de games en apps die XByte uitgeeft (samen de "diensten"). Door de diensten te installeren of te gebruiken gaat u akkoord met deze voorwaarden. Als u niet akkoord gaat, gebruik de diensten dan niet.
 
@@ -32,6 +32,12 @@ Onze games hebben geen accounts. Uw voortgang wordt opgeslagen op uw apparaat en
 - **Leeftijd:** 13 jaar en ouder. De game vraagt de geboortedatum van elke speler om dit te controleren.
 - **Internet:** u kunt zonder verbinding spelen.
 - **Vragen en antwoorden:** ze zijn bedoeld voor plezier en om te leren. Ze kunnen fouten bevatten en zijn geen professioneel advies.
+
+### Bloopsies
+
+- **Prijs:** gratis te downloaden en te spelen. Er zijn momenteel geen in-app-aankopen en geen advertenties.
+- **Leeftijd:** 13 jaar en ouder.
+- **Internet:** u kunt zonder verbinding spelen.
 
 ## Wat u niet mag doen
 

@@ -65,6 +65,10 @@
   "br.mode.speed": "One minute on the clock. How many can you get right?",
   "br.feature.subjects": "Twelve subjects, one game",
   "br.feature.level": "Questions that match your level",
+  "bl.tagline": "Sort the characters, wake the sleepers. 500 offline logic levels, no timer.",
+  "bl.description": "A cosy sorting puzzle: put four of the same character on one tower and watch them cheer and jump away. Easy to learn, and harder than it looks.",
+  "bl.feature.levels": "500 levels, one winding path",
+  "bl.feature.sleepers": "Wake up the sleepers",
 
   "shot.block-unblock.01_home": "home screen with the four ways to play",
   "shot.block-unblock.02_block": "board with smiling blocks and three pieces to place",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "history question: put events in the right order",
   "shot.brainiac.05_speed": "speed round against the clock",
   "shot.brainiac.07_badges": "progress screen with levels and badges",
+  "shot.bloopsies.01_home": "500 levels, one winding path",
+  "shot.bloopsies.02_sort": "Four of a kind on one tower",
+  "shot.bloopsies.03_asleep": "Wake up the sleepers",
+  "shot.bloopsies.04_picture": "A tower for one kind only",
+  "shot.bloopsies.05_lock": "Collect four, open the lock",
+  "shot.bloopsies.06_hard": "Ready for the hard ones?",
 
   "guides.title": "Puzzle guides",
   "guides.more": "More guides",
@@ -86,6 +96,8 @@
   "guide.how-to-solve-sliding-block-puzzles.summary": "Work backwards from the exit: a simple method for solving sliding block puzzles, tips that save moves, and what to do when you are stuck.",
   "guide.block-puzzle-tips.title": "Block puzzle tips for a higher score",
   "guide.block-puzzle-tips.summary": "How to score higher in block puzzle games: keep room for big pieces, avoid single holes, clear several lines at once and build combos.",
+  "guide.sort-puzzle-tips.title": "Sort puzzle tips: plan ahead and save moves",
+  "guide.sort-puzzle-tips.summary": "How to solve sort puzzles: look underneath first, keep one place empty, choose which set to finish next, and what to do when you are stuck.",
   "guide.offline-puzzle-games.title": "How to choose an offline puzzle game",
   "guide.offline-puzzle-games.summary": "How to check that a puzzle game really works without Wi-Fi or mobile data, what to look for, and which kind of puzzle suits you.",
 

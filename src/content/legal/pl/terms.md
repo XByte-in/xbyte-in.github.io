@@ -1,6 +1,6 @@
 # Warunki korzystania
 
-*Wydawca: XByte · Obowiązuje od 30 grudnia 2026 r.*
+*Wydawca: XByte · Obowiązuje od 31 grudnia 2026 r.*
 
 Niniejsze warunki dotyczą strony internetowej XByte (xbyte-in.github.io) oraz gier i aplikacji wydawanych przez XByte (łącznie „usługi”). Instalując usługi lub korzystając z nich, akceptujesz te warunki. Jeśli ich nie akceptujesz, prosimy nie korzystać z usług.
 
@@ -32,6 +32,12 @@ Nasze gry nie mają kont. Twoje postępy są zapisywane na Twoim urządzeniu ora
 - **Wiek:** od 13 lat. Aby to sprawdzić, gra pyta o datę urodzenia każdego gracza.
 - **Internet:** możesz grać bez połączenia.
 - **Pytania i odpowiedzi:** służą zabawie i nauce. Mogą zawierać błędy i nie stanowią profesjonalnej porady.
+
+### Bloopsies
+
+- **Cena:** pobranie i gra są bezpłatne. Obecnie nie ma zakupów w aplikacji ani reklam.
+- **Wiek:** od 13 lat.
+- **Internet:** możesz grać bez połączenia.
 
 ## Czego nie wolno robić
 
