@@ -22,12 +22,14 @@ S'il s'ouvre, fonctionne et garde ta progression, il marche hors ligne. Fais ce 
 
 - **Les puzzles de blocs** sont calmes et sans fin. Voir nos [astuces pour les puzzles de blocs](/guides/block-puzzle-tips/).
 - **Les puzzles de blocs à glisser** ont un but clair et une fin. Voir [comment les résoudre](/guides/how-to-solve-sliding-block-puzzles/).
+- **Les puzzles de tri** sont calmes et récompensent l'anticipation. Lis nos [astuces pour les puzzles de tri](/guides/sort-puzzle-tips/).
 - **Les jeux de mémoire** conviennent bien aux toutes petites pauses.
 - **Les jeux de quiz** sont parfaits quand tu as envie d'apprendre quelque chose, seul ou à plusieurs.
 
 ## Nos propres jeux hors ligne
 
-Nous créons deux jeux de puzzle pour Android. Les deux marchent hors ligne, sont gratuits et ne demandent aucun compte :
+Nous créons trois jeux de puzzle pour Android. Tous marchent hors ligne, sont gratuits et ne demandent aucun compte :
 
 - [Block Unblock](/games/block-unblock/) réunit des puzzles de blocs, des blocs à glisser et un jeu de mémoire.
 - [Brainiac](/games/brainiac/) propose des questions de quiz et des puzzles de logique, de mémoire et de maths qui s'adaptent à ton niveau.
+- [Bloopsies](/games/bloopsies/) est un puzzle de tri avec 500 niveaux et des dormeurs à réveiller.

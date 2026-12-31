@@ -22,12 +22,14 @@ Als het opent, werkt en je voortgang bewaart, werkt het offline. Doe dit thuis, 
 
 - **Blokpuzzels** zijn rustig en eindeloos. Lees onze [blokpuzzeltips](/guides/block-puzzle-tips/).
 - **Schuifpuzzels** hebben een duidelijk doel en een einde. Lees [hoe je ze oplost](/guides/how-to-solve-sliding-block-puzzles/).
+- **Sorteerpuzzels** zijn rustig en belonen vooruitdenken. Lees onze [tips voor sorteerpuzzels](/guides/sort-puzzle-tips/).
 - **Geheugenspellen** werken goed als je maar heel even hebt.
 - **Quizspellen** zijn goed gezelschap als je iets wilt leren, alleen of met anderen.
 
 ## Onze eigen offline spellen
 
-Wij maken twee puzzelspellen voor Android. Beide werken offline, zijn gratis en hebben geen account nodig:
+Wij maken drie puzzelspellen voor Android. Ze werken allemaal offline, zijn gratis en hebben geen account nodig:
 
 - [Block Unblock](/games/block-unblock/) heeft blokpuzzels, schuifpuzzels en een geheugenspel in één.
 - [Brainiac](/games/brainiac/) heeft quizvragen en logica-, geheugen- en rekenpuzzels die zich aan je niveau aanpassen.
+- [Bloopsies](/games/bloopsies/) is een sorteerpuzzel met 500 levels en slapers die je wakker maakt.

@@ -22,12 +22,14 @@ Jika game terbuka, berjalan, dan menyimpan kemajuanmu, game itu bisa dimainkan o
 
 - **Puzzle balok** terasa tenang dan tidak ada habisnya. Lihat [tips puzzle balok](/guides/block-puzzle-tips/) kami.
 - **Puzzle geser balok** punya tujuan yang jelas dan akhir. Lihat [cara menyelesaikannya](/guides/how-to-solve-sliding-block-puzzles/).
+- **Puzzle menyortir** tenang dan menghargai perencanaan. Baca [tips puzzle menyortir](/guides/sort-puzzle-tips/) kami.
 - **Game memori** cocok untuk waktu yang sangat singkat.
 - **Game kuis** pas saat kamu ingin belajar sesuatu, sendiri atau bersama orang lain.
 
 ## Game offline buatan kami
 
-Kami membuat dua game puzzle untuk Android. Keduanya bisa dimainkan offline, gratis, dan tidak butuh akun:
+Kami membuat tiga game puzzle untuk Android. Semuanya bisa dimainkan offline, gratis, dan tidak butuh akun:
 
 - [Block Unblock](/games/block-unblock/) berisi puzzle balok, geser balok, dan game memori sekaligus.
 - [Brainiac](/games/brainiac/) berisi pertanyaan kuis serta teka-teki logika, memori, dan matematika yang menyesuaikan levelmu.
+- [Bloopsies](/games/bloopsies/) adalah puzzle menyortir dengan 500 level dan karakter tidur yang harus dibangunkan.

@@ -22,12 +22,14 @@ If it opens, plays and keeps your progress, it works offline. Do this at home, n
 
 - **Block puzzles** are calm and endless. See our [block puzzle tips](/guides/block-puzzle-tips/).
 - **Sliding block puzzles** have a clear goal and an ending. See [how to solve them](/guides/how-to-solve-sliding-block-puzzles/).
+- **Sort puzzles** are quiet and reward planning ahead. See our [sort puzzle tips](/guides/sort-puzzle-tips/).
 - **Memory games** work well in very short sessions.
 - **Quiz games** are good company when you would like to learn something, alone or with others.
 
 ## Our own offline games
 
-We make two puzzle games for Android. Both work offline, are free and need no account:
+We make three puzzle games for Android. All of them work offline, are free and need no account:
 
 - [Block Unblock](/games/block-unblock/) has block puzzles, sliding puzzles and a memory game in one.
 - [Brainiac](/games/brainiac/) has quiz questions, logic, memory and maths puzzles that adjust to your level.
+- [Bloopsies](/games/bloopsies/) is a sorting puzzle with 500 levels and characters to wake up.

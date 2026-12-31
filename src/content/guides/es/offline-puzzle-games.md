@@ -22,12 +22,14 @@ Si se abre, funciona y guarda tu progreso, sirve sin conexión. Haz la prueba en
 
 - **Los puzles de bloques** son tranquilos y no tienen fin. Mira nuestros [trucos de puzles de bloques](/guides/block-puzzle-tips/).
 - **Los puzles de bloques deslizantes** tienen un objetivo claro y un final. Mira [cómo resolverlos](/guides/how-to-solve-sliding-block-puzzles/).
+- **Los puzles de ordenar** son tranquilos y premian la planificación. Lee nuestros [trucos para puzles de ordenar](/guides/sort-puzzle-tips/).
 - **Los juegos de memoria** funcionan muy bien en ratos muy cortos.
 - **Los juegos de preguntas** son buena compañía cuando te apetece aprender algo, a solas o con más gente.
 
 ## Nuestros juegos sin conexión
 
-Hacemos dos juegos de puzles para Android. Los dos funcionan sin conexión, son gratis y no necesitan cuenta:
+Hacemos tres juegos de puzles para Android. Todos funcionan sin conexión, son gratis y no necesitan cuenta:
 
 - [Block Unblock](/games/block-unblock/) reúne puzles de bloques, puzles deslizantes y un juego de memoria.
 - [Brainiac](/games/brainiac/) tiene preguntas y puzles de lógica, memoria y matemáticas que se adaptan a tu nivel.
+- [Bloopsies](/games/bloopsies/) es un puzle de ordenar con 500 niveles y dormilones a los que despertar.
