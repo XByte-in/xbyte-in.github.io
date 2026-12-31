@@ -1,6 +1,6 @@
 # Ketentuan Penggunaan
 
-*Diterbitkan oleh XByte · Berlaku sejak 30 Desember 2026*
+*Diterbitkan oleh XByte · Berlaku sejak 31 Desember 2026*
 
 Ketentuan ini berlaku untuk situs web XByte (xbyte-in.github.io) serta game dan aplikasi yang diterbitkan oleh XByte (secara bersama-sama disebut "layanan"). Dengan memasang atau menggunakan layanan, Anda menyetujui ketentuan ini. Jika Anda tidak setuju, mohon jangan menggunakannya.
 
@@ -32,6 +32,12 @@ Game kami tidak memiliki akun. Kemajuan Anda disimpan di perangkat Anda dan, jik
 - **Usia:** 13 tahun ke atas. Game meminta tanggal lahir setiap pemain untuk memeriksanya.
 - **Internet:** Anda dapat bermain tanpa koneksi.
 - **Pertanyaan dan jawaban:** dibuat untuk hiburan dan belajar. Isinya mungkin mengandung kesalahan dan bukan nasihat profesional.
+
+### Bloopsies
+
+- **Harga:** gratis diunduh dan dimainkan. Saat ini tidak ada pembelian dalam aplikasi dan tidak ada iklan.
+- **Usia:** 13 tahun ke atas.
+- **Internet:** Anda dapat bermain tanpa koneksi.
 
 ## Hal yang tidak boleh Anda lakukan
 

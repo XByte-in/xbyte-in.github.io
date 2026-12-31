@@ -22,12 +22,14 @@ Se si apre, funziona e conserva i tuoi progressi, va bene offline. Fai la prova 
 
 - **I puzzle a blocchi** sono tranquilli e senza fine. Leggi i nostri [consigli per i puzzle a blocchi](/guides/block-puzzle-tips/).
 - **I puzzle a blocchi scorrevoli** hanno un obiettivo chiaro e una fine. Leggi [come risolverli](/guides/how-to-solve-sliding-block-puzzles/).
+- **I puzzle di ordine** sono tranquilli e premiano chi pianifica. Leggi i nostri [consigli per i puzzle di ordine](/guides/sort-puzzle-tips/).
 - **I giochi di memoria** funzionano bene nelle pause brevissime.
 - **I giochi a quiz** sono una buona compagnia quando vuoi imparare qualcosa, per conto tuo o con altri.
 
 ## I nostri giochi offline
 
-Realizziamo due puzzle game per Android. Entrambi funzionano offline, sono gratis e non richiedono un account:
+Realizziamo tre puzzle game per Android. Tutti funzionano offline, sono gratis e non richiedono un account:
 
 - [Block Unblock](/games/block-unblock/) riunisce puzzle a blocchi, blocchi scorrevoli e un gioco di memoria.
 - [Brainiac](/games/brainiac/) offre domande a quiz e puzzle di logica, memoria e matematica che si adattano al tuo livello.
+- [Bloopsies](/games/bloopsies/) è un puzzle di ordine con 500 livelli e dormiglioni da svegliare.

@@ -22,12 +22,14 @@ Nếu trò chơi mở được, chạy được và giữ lại tiến trình c�
 
 - **Xếp khối** nhẹ nhàng và không có hồi kết. Xem [mẹo xếp khối](/guides/block-puzzle-tips/) của chúng tôi.
 - **Trượt khối** có mục tiêu rõ ràng và có kết thúc. Xem [cách giải](/guides/how-to-solve-sliding-block-puzzles/).
+- **Câu đố sắp xếp** nhẹ nhàng và dành cho người thích tính trước. Đọc [mẹo giải đố sắp xếp](/guides/sort-puzzle-tips/) của chúng tôi.
 - **Trò chơi trí nhớ** hợp với những lúc rất ngắn.
 - **Trò chơi đố vui** thích hợp khi bạn muốn học thêm điều gì đó, một mình hoặc cùng người khác.
 
 ## Trò chơi offline của chúng tôi
 
-Chúng tôi làm hai trò chơi giải đố cho Android. Cả hai đều chơi được offline, miễn phí và không cần tài khoản:
+Chúng tôi làm ba trò chơi giải đố cho Android. Tất cả đều chơi được offline, miễn phí và không cần tài khoản:
 
 - [Block Unblock](/games/block-unblock/) có xếp khối, trượt khối và trò chơi trí nhớ trong một.
 - [Brainiac](/games/brainiac/) có câu hỏi đố vui cùng các câu đố logic, trí nhớ và toán học tự điều chỉnh theo trình độ của bạn.
+- [Bloopsies](/games/bloopsies/) là trò giải đố sắp xếp với 500 màn và những bạn ngủ cần đánh thức.

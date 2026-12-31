@@ -65,6 +65,10 @@
   "br.mode.speed": "Un minuto di tempo. Quante ne indovini?",
   "br.feature.subjects": "Dodici materie, un solo gioco",
   "br.feature.level": "Domande al tuo livello",
+  "bl.tagline": "Riordina i personaggi e sveglia i dormiglioni. 500 livelli, anche offline.",
+  "bl.description": "Un puzzle rilassante in cui mettere ordine: riunisci quattro personaggi uguali su una torre e guardali esultare e saltare via. Facile da imparare, più difficile di quanto sembri.",
+  "bl.feature.levels": "500 livelli su un sentiero",
+  "bl.feature.sleepers": "Sveglia i dormiglioni",
 
   "shot.block-unblock.01_home": "schermata iniziale con i quattro modi di giocare",
   "shot.block-unblock.02_block": "griglia con blocchi sorridenti e tre pezzi da posizionare",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "domanda di storia: metti gli eventi in ordine",
   "shot.brainiac.05_speed": "round veloce contro il tempo",
   "shot.brainiac.07_badges": "schermata dei progressi con livelli e distintivi",
+  "shot.bloopsies.01_home": "500 livelli su un sentiero",
+  "shot.bloopsies.02_sort": "Quattro uguali su una torre",
+  "shot.bloopsies.03_asleep": "Sveglia i dormiglioni",
+  "shot.bloopsies.04_picture": "Una torre per un solo tipo",
+  "shot.bloopsies.05_lock": "Riuniscine quattro, apri il lucchetto",
+  "shot.bloopsies.06_hard": "Pronto per i più difficili?",
 
   "guides.title": "Guide ai puzzle",
   "guides.more": "Altre guide",
@@ -86,6 +96,8 @@
   "guide.how-to-solve-sliding-block-puzzles.summary": "Parti dall'uscita: un metodo semplice per risolvere i puzzle a blocchi scorrevoli, consigli per fare meno mosse e cosa fare quando ti blocchi.",
   "guide.block-puzzle-tips.title": "Puzzle a blocchi: consigli per fare più punti",
   "guide.block-puzzle-tips.summary": "Più punti nei puzzle a blocchi: lascia spazio ai pezzi grandi, evita i buchi isolati, elimina più linee insieme e crea combo.",
+  "guide.sort-puzzle-tips.title": "Consigli per i puzzle di ordine",
+  "guide.sort-puzzle-tips.summary": "Come risolvere i puzzle di ordine: guarda prima cosa c'è sotto, tieni un posto vuoto, scegli il gruppo successivo e cosa fare se ti blocchi.",
   "guide.offline-puzzle-games.title": "Come scegliere un puzzle game offline",
   "guide.offline-puzzle-games.summary": "Come verificare che un puzzle game funzioni davvero senza Wi-Fi né dati mobili, a cosa fare attenzione e quale tipo di puzzle fa per te.",
 

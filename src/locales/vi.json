@@ -65,6 +65,10 @@
   "br.mode.speed": "Bạn có một phút. Bạn trả lời đúng được bao nhiêu câu?",
   "br.feature.subjects": "Mười hai chủ đề, một trò chơi",
   "br.feature.level": "Câu hỏi đúng trình độ của bạn",
+  "bl.tagline": "Sắp xếp nhân vật, đánh thức bạn ngủ. 500 màn giải đố, chơi không cần mạng.",
+  "bl.description": "Trò giải đố sắp xếp ấm áp: xếp bốn nhân vật giống nhau lên một tháp rồi xem các bạn ấy reo mừng và nhảy đi. Dễ học, nhưng khó hơn bạn nghĩ.",
+  "bl.feature.levels": "500 màn chơi trên một con đường",
+  "bl.feature.sleepers": "Đánh thức các bạn ngủ",
 
   "shot.block-unblock.01_home": "màn hình chính với bốn cách chơi",
   "shot.block-unblock.02_block": "bàn chơi với các khối mỉm cười và ba mảnh để đặt",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "câu hỏi lịch sử: xếp các sự kiện theo đúng thứ tự",
   "shot.brainiac.05_speed": "vòng tốc độ chạy đua với thời gian",
   "shot.brainiac.07_badges": "màn hình tiến độ với cấp độ và huy hiệu",
+  "shot.bloopsies.01_home": "500 màn chơi trên một con đường",
+  "shot.bloopsies.02_sort": "Bốn bạn giống nhau trên một tháp",
+  "shot.bloopsies.03_asleep": "Đánh thức các bạn ngủ",
+  "shot.bloopsies.04_picture": "Tháp chỉ dành cho một loại",
+  "shot.bloopsies.05_lock": "Gom đủ bốn, mở ổ khóa",
+  "shot.bloopsies.06_hard": "Sẵn sàng cho màn khó chưa?",
 
   "guides.title": "Hướng dẫn giải đố",
   "guides.more": "Hướng dẫn khác",
@@ -86,6 +96,8 @@
   "guide.how-to-solve-sliding-block-puzzles.summary": "Bắt đầu từ lối ra: cách đơn giản để giải câu đố trượt khối, mẹo tiết kiệm nước đi và việc nên làm khi bị bí.",
   "guide.block-puzzle-tips.title": "Mẹo xếp khối để đạt điểm cao hơn",
   "guide.block-puzzle-tips.summary": "Cách ghi nhiều điểm hơn khi xếp khối: chừa chỗ cho mảnh lớn, tránh ô trống lẻ, xóa nhiều hàng cùng lúc và tạo combo.",
+  "guide.sort-puzzle-tips.title": "Mẹo giải đố sắp xếp: tính trước, bớt nước đi",
+  "guide.sort-puzzle-tips.summary": "Cách giải câu đố sắp xếp: nhìn bên dưới trước, giữ một chỗ trống, chọn nhóm tiếp theo và việc nên làm khi bị bí.",
   "guide.offline-puzzle-games.title": "Cách chọn trò chơi giải đố offline",
   "guide.offline-puzzle-games.summary": "Cách kiểm tra một trò chơi giải đố có thật sự chạy khi không có Wi-Fi hay dữ liệu di động, cần để ý điều gì và loại câu đố nào hợp với bạn.",
 

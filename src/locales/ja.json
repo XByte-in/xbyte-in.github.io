@@ -65,6 +65,10 @@
   "br.mode.speed": "制限時間は1分。何問正解できるかな？",
   "br.feature.subjects": "12ジャンルがひとつのゲームに",
   "br.feature.level": "あなたのレベルに合った問題",
+  "bl.tagline": "キャラクターを仲間ごとにそろえて、眠っている子を起こそう。オフラインで遊べる全500レベル。",
+  "bl.description": "ほのぼのとしたならべかえパズルです。同じキャラクターを4つ、1つのタワーに集めると、よろこんでジャンプしていきます。ルールはかんたん、でも見た目より手ごわいパズルです。",
+  "bl.feature.levels": "ひとつの道に500レベル",
+  "bl.feature.sleepers": "眠っている子を起こそう",
 
   "shot.block-unblock.01_home": "4つの遊び方が並ぶホーム画面",
   "shot.block-unblock.02_block": "笑顔のブロックが並ぶ盤面と、置く3つのピース",
@@ -79,6 +83,12 @@
   "shot.brainiac.04_order": "歴史の問題：出来事を正しい順に並べる",
   "shot.brainiac.05_speed": "時間と競うスピードラウンド",
   "shot.brainiac.07_badges": "レベルとバッジが並ぶ進み具合の画面",
+  "shot.bloopsies.01_home": "ひとつの道に500レベル",
+  "shot.bloopsies.02_sort": "同じなかま4つを1つのタワーに",
+  "shot.bloopsies.03_asleep": "眠っている子を起こそう",
+  "shot.bloopsies.04_picture": "1種類だけの専用タワー",
+  "shot.bloopsies.05_lock": "4つ集めてカギを開けよう",
+  "shot.bloopsies.06_hard": "難しいレベルに挑戦しよう",
 
   "guides.title": "パズルのコツ",
   "guides.more": "ほかのガイド",
@@ -86,6 +96,8 @@
   "guide.how-to-solve-sliding-block-puzzles.summary": "出口から逆に考えるのがコツ。スライドパズルのかんたんな解き方、手数を減らすヒント、行きづまったときの対処法を紹介します。",
   "guide.block-puzzle-tips.title": "ブロックパズルでハイスコアを出すコツ",
   "guide.block-puzzle-tips.summary": "大きなピースの場所を残す、1マスの穴を作らない、複数のラインを同時に消す、コンボをつなぐ。ブロックパズルのスコアを伸ばすコツを紹介します。",
+  "guide.sort-puzzle-tips.title": "ならべかえパズルのコツ",
+  "guide.sort-puzzle-tips.summary": "ならべかえパズルの解き方。まず下を見る、空きをひとつ残す、次にそろえる種類を選ぶ、行きづまったときの対処法を紹介します。",
   "guide.offline-puzzle-games.title": "オフラインで遊べるパズルゲームの選び方",
   "guide.offline-puzzle-games.summary": "Wi-Fi やモバイル通信なしで本当に遊べるかを確かめる方法、選ぶときのポイント、自分に合うパズルの種類を紹介します。",
 

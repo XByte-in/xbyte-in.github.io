@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-*Veröffentlicht von XByte · Gültig ab 30. Dezember 2026*
+*Veröffentlicht von XByte · Gültig ab 31. Dezember 2026*
 
 Diese Erklärung beschreibt, welche Informationen verarbeitet werden, wenn Sie eines der Android-Spiele von XByte (das „Spiel“) spielen oder die XByte-Website (xbyte-in.github.io) besuchen, und welche Wahlmöglichkeiten Sie haben. Die allgemeinen Abschnitte gelten für jedes Spiel. Was nur ein bestimmtes Spiel betrifft, steht in dessen eigenem Abschnitt unter „Informationen zu den einzelnen Spielen“; bei Abweichungen gilt der Abschnitt des Spiels.
 
@@ -34,6 +34,11 @@ Das Spiel speichert Ihren Fortschritt und Ihre Einstellungen auf Ihrem Gerät, d
 - **Speicherort:** auf Ihrem Gerät und, falls Sie sie nutzen, in Ihrer eigenen Android-Sicherung, wie oben beschrieben. Wir erhalten diese Daten nie.
 - **Löschen:** „Spieler löschen“ entfernt einen Spieler, und „Fortschritt zurücksetzen“ in den Einstellungen löscht den Fortschritt. Wenn Sie die App-Daten löschen oder das Spiel deinstallieren, wird alles von Ihrem Gerät entfernt, außer Ergebnisbildern, die Sie geteilt haben.
 - **Ergebnis teilen:** Dies öffnet das Teilen-Menü von Android mit einem kurzen Text und einem Bild Ihres Ergebnisses. Ab Android 10 wird das Bild außerdem im Ordner Pictures/Brainiac auf Ihrem Telefon gespeichert und bleibt dort, bis Sie es löschen. Sie wählen die App und die Person aus; wir erhalten nichts davon.
+
+### Bloopsies
+
+- **Fortschritt:** Das Spiel speichert auf Ihrem Gerät die Sterne jedes Levels, das begonnene Level und Ihre Einstellungen (Ton, Vibration, Design, Sprache, Bildschirm anlassen). Diese Daten werden nicht an uns gesendet: Das Spiel hat keine Berechtigung, das Internet zu nutzen. „Fortschritt zurücksetzen“ in den Einstellungen löscht die Sterne; wenn Sie die App-Daten löschen oder das Spiel deinstallieren, wird alles entfernt.
+- **Vibration:** Das Spiel kann Ihr Handy bei Siegen kurz vibrieren lassen. Sie können das in den Einstellungen ausschalten. Es werden keine Daten erfasst.
 
 ## Werbung
 

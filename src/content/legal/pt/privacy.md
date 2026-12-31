@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-*Publicada pela XByte · Em vigor a partir de 30 de dezembro de 2026*
+*Publicada pela XByte · Em vigor a partir de 31 de dezembro de 2026*
 
 Esta política explica quais informações são tratadas quando você joga um dos jogos da XByte para Android (o "jogo") ou visita o site da XByte (xbyte-in.github.io), e quais são as suas opções. As seções gerais valem para todos os jogos. O que é próprio de um jogo está na seção dele, em "Informações sobre cada jogo"; se houver diferença, vale a seção do jogo.
 
@@ -34,6 +34,11 @@ O jogo salva seu progresso e suas configurações no seu aparelho para poder lem
 - **Onde fica guardado:** no seu aparelho e, se você o usar, no seu próprio backup do Android, como descrito acima. Nós nunca recebemos esses dados.
 - **Como excluir:** "Excluir jogador" remove um jogador, e "Redefinir progresso" nas Configurações apaga o progresso. Limpar os dados do app ou desinstalar o jogo remove tudo do seu aparelho, exceto as imagens de resultados que você compartilhou.
 - **Compartilhar um resultado:** abre o menu de compartilhamento do próprio Android com um texto curto e uma imagem do seu resultado. No Android 10 e versões posteriores, a imagem também é salva na pasta Pictures/Brainiac do seu celular e fica lá até você excluí-la. Você escolhe o app e a pessoa; nós não recebemos nada.
+
+### Bloopsies
+
+- **Progresso:** o jogo salva no seu aparelho as estrelas de cada nível, o nível em andamento e suas configurações (som, vibração, tema, idioma, manter a tela ligada). Esses dados não são enviados para nós: o jogo não tem permissão para usar a internet. "Redefinir progresso", nas Configurações, apaga as estrelas; limpar os dados do app ou desinstalar o jogo remove tudo.
+- **Vibração:** o jogo pode fazer seu celular vibrar brevemente quando você vence. Você pode desativar isso nas Configurações. Nenhum dado é coletado.
 
 ## Publicidade
 

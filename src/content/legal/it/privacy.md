@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-*Pubblicata da XByte · In vigore dal 30 dicembre 2026*
+*Pubblicata da XByte · In vigore dal 31 dicembre 2026*
 
 La presente informativa spiega quali informazioni vengono trattate quando l'utente gioca a uno dei giochi di XByte per Android (il "gioco") o visita il sito web di XByte (xbyte-in.github.io), e quali scelte ha a disposizione. Le sezioni generali valgono per tutti i giochi. Ciò che riguarda un solo gioco si trova nella sua sezione, sotto "Informazioni sui singoli giochi"; in caso di differenze, vale la sezione del gioco.
 
@@ -34,6 +34,11 @@ Il gioco salva i progressi e le impostazioni dell'utente sul suo dispositivo per
 - **Dove sono conservati:** sul dispositivo dell'utente e, se utilizzato, nel suo backup Android, come descritto sopra. Noi non li riceviamo mai.
 - **Eliminazione:** "Elimina giocatore" rimuove un giocatore e "Azzera i progressi" nelle Impostazioni cancella i progressi. Cancellando i dati dell'app o disinstallando il gioco si rimuove tutto dal dispositivo, tranne le immagini dei risultati condivisi.
 - **Condividere un risultato:** questa funzione apre il menu di condivisione di Android con un breve testo e un'immagine del risultato. Su Android 10 e versioni successive l'immagine viene anche salvata nella cartella Pictures/Brainiac del telefono e vi rimane finché l'utente non la elimina. L'utente sceglie l'app e il destinatario; noi non riceviamo nulla.
+
+### Bloopsies
+
+- **Progressi:** il gioco salva sul dispositivo le stelle di ogni livello, il livello in corso e le impostazioni (suono, vibrazione, tema, lingua, schermo sempre acceso). Questi dati non ci vengono inviati: il gioco non ha l'autorizzazione a usare internet. "Azzera i progressi", nelle Impostazioni, cancella le stelle; cancellando i dati dell'app o disinstallando il gioco si elimina tutto.
+- **Vibrazione:** il gioco può far vibrare brevemente il telefono in caso di vittoria. L'utente può disattivare questa funzione nelle Impostazioni. Non viene raccolto alcun dato.
 
 ## Pubblicità
 

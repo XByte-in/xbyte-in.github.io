@@ -22,12 +22,14 @@ Se ele abre, funciona e guarda o seu progresso, serve para jogar offline. Faça 
 
 - **Puzzles de blocos** são calmos e sem fim. Veja nossas [dicas de puzzle de blocos](/guides/block-puzzle-tips/).
 - **Puzzles de blocos deslizantes** têm um objetivo claro e um final. Veja [como resolvê-los](/guides/how-to-solve-sliding-block-puzzles/).
+- **Puzzles de organizar** são tranquilos e recompensam o planejamento. Leia nossas [dicas para puzzles de organizar](/guides/sort-puzzle-tips/).
 - **Jogos da memória** funcionam bem em momentos bem curtos.
 - **Jogos de perguntas** são boa companhia quando você quer aprender algo, por conta própria ou em grupo.
 
 ## Nossos jogos offline
 
-Fazemos dois jogos de puzzle para Android. Os dois funcionam offline, são grátis e não precisam de conta:
+Fazemos três jogos de puzzle para Android. Todos funcionam offline, são grátis e não precisam de conta:
 
 - [Block Unblock](/games/block-unblock/) reúne puzzles de blocos, blocos deslizantes e um jogo da memória.
 - [Brainiac](/games/brainiac/) tem perguntas e puzzles de lógica, memória e matemática que se ajustam ao seu nível.
+- [Bloopsies](/games/bloopsies/) é um puzzle de organizar com 500 níveis e dorminhocos para acordar.

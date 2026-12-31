@@ -22,12 +22,14 @@ Wenn es startet, läuft und deinen Fortschritt behält, funktioniert es offline.
 
 - **Blockpuzzles** sind ruhig und endlos. Sieh dir unsere [Blockpuzzle-Tipps](/guides/block-puzzle-tips/) an.
 - **Schiebepuzzles** haben ein klares Ziel und ein Ende. Hier steht, [wie du sie löst](/guides/how-to-solve-sliding-block-puzzles/).
+- **Sortierpuzzles** sind ruhig und belohnen gutes Planen. Lies unsere [Tipps für Sortierpuzzles](/guides/sort-puzzle-tips/).
 - **Gedächtnisspiele** eignen sich gut für ganz kurze Pausen.
 - **Quizspiele** sind richtig, wenn du etwas lernen möchtest, allein oder mit anderen.
 
 ## Unsere eigenen Offline-Spiele
 
-Wir machen zwei Rätselspiele für Android. Beide laufen offline, sind gratis und brauchen kein Konto:
+Wir machen drei Rätselspiele für Android. Alle laufen offline, sind gratis und brauchen kein Konto:
 
 - [Block Unblock](/games/block-unblock/) vereint Blockpuzzles, Schiebepuzzles und ein Gedächtnisspiel.
 - [Brainiac](/games/brainiac/) hat Quizfragen sowie Logik-, Gedächtnis- und Matherätsel, die sich an dein Niveau anpassen.
+- [Bloopsies](/games/bloopsies/) ist ein Sortier-Puzzle mit 500 Leveln und Schläfern, die du aufweckst.

@@ -1,6 +1,6 @@
 # Kullanım Koşulları
 
-*Yayıncı: XByte · Yürürlük tarihi: 30 Aralık 2026*
+*Yayıncı: XByte · Yürürlük tarihi: 31 Aralık 2026*
 
 Bu koşullar, XByte web sitesi (xbyte-in.github.io) ile XByte tarafından yayınlanan oyunlar ve uygulamalar (birlikte "hizmetler") için geçerlidir. Hizmetleri yükleyerek veya kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen hizmetleri kullanmayın.
 
@@ -32,6 +32,12 @@ Oyunlarımızda hesap yoktur. İlerlemeniz cihazınıza ve kullanıyorsanız tel
 - **Yaş:** 13 ve üzeri. Oyun bunu kontrol etmek için her oyuncunun doğum tarihini sorar.
 - **İnternet:** bağlantı olmadan oynayabilirsiniz.
 - **Sorular ve cevaplar:** eğlence ve öğrenme amaçlıdır. Hata içerebilir ve profesyonel tavsiye değildir.
+
+### Bloopsies
+
+- **Fiyat:** indirmesi ve oynaması ücretsizdir. Şu anda uygulama içi satın alma ve reklam yoktur.
+- **Yaş:** 13 ve üzeri.
+- **İnternet:** bağlantı olmadan oynayabilirsiniz.
 
 ## Yapmamanız gerekenler
 
