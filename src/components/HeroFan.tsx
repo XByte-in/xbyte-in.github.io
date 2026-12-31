@@ -1,5 +1,5 @@
 import { useRef, useState, type CSSProperties } from 'react'
-import { games, heroScreens } from '../data/games'
+import { games, heroScreens, screenSizes } from '../data/games'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 
@@ -22,7 +22,8 @@ function Fan({ screens, theme }: { screens: { id: string; src: string }[]; theme
   return (
     <div className={`fan only-${theme}`} onPointerLeave={(event) => event.pointerType === 'mouse' && setTop(null)}>
       {screens.map(({ src }, n) => (
-        <img key={src} className={n === top ? 'fan-card top' : 'fan-card'} style={place(n)} src={src} alt="" width={540} height={875} loading="lazy" />
+        <img key={src} className={n === top ? 'fan-card top' : 'fan-card'} style={place(n)} alt="" width={540} height={875} loading="lazy"
+          sizes="(max-width: 860px) min(31vw, 143px), 180px" srcSet={screenSizes(src)} src={src} />
       ))}
       {screens.map(({ id, src }, n) => (
         // Not in the tab order: the same games are links and buttons just below, in the list of games.

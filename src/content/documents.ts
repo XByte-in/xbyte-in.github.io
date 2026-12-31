@@ -11,14 +11,15 @@ export interface PageDocument {
 }
 
 const documents = import.meta.glob<string>('./{legal,games,guides}/*/*.md', { query: '?raw', import: 'default' })
-const file = (route: DocumentRoute, locale: string) =>
+/** Where a page's text is, relative to this folder. */
+export const documentFile = (route: DocumentRoute, locale: string) =>
   route.includes('/') ? `./${route.replace('/', `/${locale}/`)}.md` : `./legal/${locale}/${route}.md`
 
 export const hasDocument = (route: Route): route is DocumentRoute => route !== 'home' && route !== 'work-with-us' && route !== 'notFound'
 
 /** Loads a page's text in the given language; a language without one gets the English page. */
 export async function loadDocument(route: DocumentRoute, locale: string): Promise<PageDocument> {
-  const own = documents[file(route, locale)]
+  const own = documents[documentFile(route, locale)]
   if (own) {
     try {
       return { route, locale, source: await own() }
@@ -26,5 +27,5 @@ export async function loadDocument(route: DocumentRoute, locale: string): Promis
       /* fall through to English */
     }
   }
-  return { route, locale: FALLBACK, source: await documents[file(route, FALLBACK)]() }
+  return { route, locale: FALLBACK, source: await documents[documentFile(route, FALLBACK)]() }
 }

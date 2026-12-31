@@ -111,6 +111,13 @@ export function screenshotUrls(game: Game, locale: string, theme: 'dark' | 'ligh
   return game.screenshots[theme].map((name) => `/images/${game.id}/screens/${locale}/${theme}/${name}.webp`)
 }
 
+/** Each screen also exists in these widths (scripts/small-pictures.py). */
+export const SCREEN_WIDTHS = [240, 360]
+
+/** Every size of a screen, for an image's `srcSet`: the browser downloads only the one that fits. */
+export const screenSizes = (src: string) =>
+  [...SCREEN_WIDTHS.map((width) => `${src.replace(/\.webp$/, `-${width}.webp`)} ${width}w`), `${src} 540w`].join(', ')
+
 /** The most screens the home page's hand of cards holds, unless there are more games. More than this look crowded. */
 export const HERO_CARDS = 8
 

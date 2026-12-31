@@ -87,7 +87,8 @@ missed once.
 The game project (Block Unblock, a private Unity repository) is the source for the site's game content. After a
 release that changes how the game looks, what it does, its languages or what data it handles:
 
-- **Look:** rerun the game's screenshot capture, then `python3 scripts/game-screens.py <game project>`.
+- **Look:** rerun the game's screenshot capture, then `python3 scripts/game-screens.py <game project>` and
+  `python3 scripts/small-pictures.py` (the small copies phones download; needed after `brainiac.py` and `logo.py` too).
 - **Features or modes:** update the `bu.*` texts in all 18 languages, from the game's `StoreListing/text/` files.
 - **Data, ads or permissions:** update the privacy policy here in all 18 languages, with a new effective date.
 - **Languages:** the list in `src/i18n/locales.ts` must match the game's `Languages.cs`, with the same matching

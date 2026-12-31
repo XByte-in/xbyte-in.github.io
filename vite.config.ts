@@ -5,5 +5,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   base: '/',
   plugins: [react()],
+  // Read by scripts/prerender.mjs, which then deletes it.
+  build: { manifest: true },
   test: { environment: 'node' },
 })

@@ -1,4 +1,4 @@
-import { screenshotUrls, type Game } from '../data/games'
+import { screenshotUrls, screenSizes, type Game } from '../data/games'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { GameActions, GameChips, GameModes, GameShots } from './GameParts'
@@ -21,7 +21,8 @@ export function GameCard({ game }: { game: Game }) {
         <span className="game-peek" aria-hidden="true" dir="ltr">
           {(['dark', 'light'] as const).flatMap((theme) =>
             screenshotUrls(game, locale, theme).slice(1, 4).map((src) => (
-              <img key={src} className={`only-${theme}`} src={src} alt="" width={540} height={game.screenHeight} loading="lazy" />
+              <img key={src} className={`only-${theme}`} alt="" width={540} height={game.screenHeight} loading="lazy"
+                sizes="66px" srcSet={screenSizes(src)} src={src} />
             )),
           )}
         </span>

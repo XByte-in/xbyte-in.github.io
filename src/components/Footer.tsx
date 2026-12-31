@@ -12,8 +12,8 @@ export function Footer() {
       <div className="container footer-grid">
         <div className="footer-about">
           <Link href="/" className="brand" aria-label={t('nav.home')}>
-            <img className="only-light" src="/images/logo.png" alt="" width={36} height={36} loading="lazy" />
-          <img className="only-dark" src="/images/logo-dark.png" alt="" width={36} height={36} loading="lazy" />
+            <img className="only-light" src="/images/logo-108.webp" alt="" width={36} height={36} loading="lazy" />
+          <img className="only-dark" src="/images/logo-dark-108.webp" alt="" width={36} height={36} loading="lazy" />
             <span>{company.name}</span>
           </Link>
           <p>{t('footer.tagline')}</p>

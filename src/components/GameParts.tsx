@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { screenshotUrls, type Game } from '../data/games'
+import { screenshotUrls, screenSizes, type Game } from '../data/games'
 import { useI18n } from '../i18n/I18nProvider'
 import { Link } from '../router'
 import { PlayIcon } from './icons'
@@ -61,7 +61,8 @@ export function GameShots({ game }: { game: Game }) {
           image is never downloaded. */}
       {(['dark', 'light'] as const).flatMap((theme) =>
         screenshotUrls(game, locale, theme).map((src, index) => (
-          <img key={src} className={`only-${theme}`} src={src} width={540} height={game.screenHeight} loading="lazy"
+          <img key={src} className={`only-${theme}`} width={540} height={game.screenHeight} loading="lazy"
+            sizes="(max-width: 940px) clamp(150px, 42vw, 200px), clamp(170px, 20vw, 230px)" srcSet={screenSizes(src)} src={src}
             alt={`${game.name}: ${t(`shot.${game.id}.${game.screenshots[theme][index]}`)}`} />
         )),
       )}
